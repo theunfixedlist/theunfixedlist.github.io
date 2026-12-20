@@ -1,15 +1,5 @@
 [
  {
-  "title": "Drug Laws Make It Harder To Fill a Prescription—and Easier To Break the Law",
-  "url": "https://reason.com/2026/12/19/drug-laws-make-it-harder-to-fill-a-prescription-and-easier-to-break-the-law/",
-  "date": "2026-12-19",
-  "source": "Reason",
-  "role": "news",
-  "themes": [
-   "health"
-  ]
- },
- {
   "title": "Texas data centers to receive $6.6 billion in sales tax breaks over the next two years",
   "url": "https://feeds.texastribune.org/link/16799/17572976/texas-data-centers-sales-tax-exemption-estimate-2027-2028",
   "date": "2026-12-19",
@@ -19,7 +9,48 @@
   "themes": [
    "tax",
    "corporate"
-  ]
+  ],
+  "entry": "texas-data-center-sales-tax-exemption",
+  "investigation": false
+ },
+ {
+  "title": "TCS Urges EPA to Not Weaken Methane Waste Requirements for Oil and Gas Operators",
+  "url": "https://www.taxpayer.net/energy-natural-resources/tcs-urges-epa-to-not-weaken-methane-waste-requirements-for-oil-and-gas-operators/",
+  "date": "2026-12-18",
+  "source": "Taxpayers for Common Sense",
+  "role": "proposal",
+  "region": "us",
+  "themes": [
+   "environment",
+   "corporate"
+  ],
+  "entry": "federal-well-cleanup-bonds"
+ },
+ {
+  "title": "TCS Comments to EPA on its Proposal to Weaken Methane Requirements for Oil and Gas Operators",
+  "url": "https://www.taxpayer.net/energy-natural-resources/tcs-comments-to-epa-on-its-proposal-to-weaken-methane-requirements-for-oil-and-gas-operators/",
+  "date": "2026-12-18",
+  "source": "Taxpayers for Common Sense",
+  "role": "proposal",
+  "region": "us",
+  "themes": [
+   "environment",
+   "corporate"
+  ],
+  "entry": "federal-well-cleanup-bonds"
+ },
+ {
+  "title": "Lawmakers Calling on the Administration to Reject Arctic Development Protect Taxpayers",
+  "url": "https://www.taxpayer.net/energy-natural-resources/lawmakers-calling-on-the-administration-to-reject-arctic-development-protect-taxpayers/",
+  "date": "2026-12-18",
+  "source": "Taxpayers for Common Sense",
+  "role": "proposal",
+  "region": "us",
+  "themes": [
+   "environment",
+   "corporate"
+  ],
+  "entry": "federal-well-cleanup-bonds"
  },
  {
   "title": "Small Business Contracting: Staff Levels in Selected Agency Advocacy Offices Decreased but Some Plan Hiring to Rebuild Capacity",
@@ -27,8 +58,9 @@
   "date": "2026-12-18",
   "source": "GAO",
   "role": "evidence",
+  "region": "us",
   "themes": [
-   "spending"
+   "competition"
   ]
  },
  {
@@ -37,7 +69,9 @@
   "date": "2026-12-18",
   "source": "GAO",
   "role": "evidence",
+  "region": "us",
   "themes": [
+   "spending",
    "health"
   ]
  },
@@ -47,88 +81,101 @@
   "date": "2026-12-18",
   "source": "GAO",
   "role": "evidence",
+  "region": "us",
   "themes": [
    "spending",
-   "health"
+   "corporate"
   ]
  },
  {
-  "title": "School Districts Sue To Stop a Federal Tax Credit That Could Cost Them Students",
-  "url": "https://reason.com/2026/12/18/school-districts-sue-to-stop-a-federal-tax-credit-that-could-cost-them-students/",
+  "title": "Congress Votes To Ban Chinese Cars for 15 Years, or Longer",
+  "url": "https://reason.com/2026/12/18/congress-votes-to-ban-chinese-cars-for-15-years-or-longer/",
   "date": "2026-12-18",
   "source": "Reason",
   "role": "news",
+  "region": "us",
   "themes": [
-   "tax"
-  ]
+   "competition"
+  ],
+  "investigation": false
  },
  {
-  "title": "Four Years Ago, Public Health Watch Unearthed One of America’s Biggest Occupational Health Disasters. Today, California Acted.",
-  "url": "https://publichealthwatch.org/2026/12/17/silicosis-stone-countertops-california-ban/",
+  "title": "Commercial Deep-Sea Mining Moves One Step Closer to Reality",
+  "url": "https://insideclimatenews.org/news/18122026/noaa-approves-commercial-deep-sea-mining-plan/",
   "date": "2026-12-18",
-  "source": "Public Health Watch",
+  "source": "Inside Climate News",
   "role": "news",
+  "region": "us",
+  "themes": [
+   "environment",
+   "corporate"
+  ],
+  "entry": "federal-well-cleanup-bonds",
+  "investigation": false
+ },
+ {
+  "title": "Alabama Regulators Wrote New Data Center Rules. Average Alabamians Had Little Say.",
+  "url": "https://insideclimatenews.org/news/18122026/alabama-residents-left-out-of-new-data-center-rules/",
+  "date": "2026-12-18",
+  "source": "Inside Climate News",
+  "role": "news",
+  "region": "us",
+  "themes": [
+   "corporate",
+   "spending"
+  ],
+  "entry": "texas-data-center-sales-tax-exemption",
+  "investigation": false
+ },
+ {
+  "title": "Colorado utility commission OKs tariff on data centers to prevent raising Xcel customers’ bills",
+  "url": "https://coloradosun.com/2026/12/18/colorado-utility-commission-oks-xcel-energy-tariff-on-data-centers/",
+  "date": "2026-12-18",
+  "source": "Colorado Sun",
+  "role": "news",
+  "region": "states",
+  "themes": [
+   "spending",
+   "corporate"
+  ],
+  "entry": "texas-data-center-sales-tax-exemption",
+  "investigation": false
+ },
+ {
+  "title": "FCC Eases Local Ownership Rules for Broadcasters",
+  "url": "https://www.wsj.com/business/media/fcc-eases-local-ownership-rules-for-broadcasters-1d26a871?mod=pls_whats_news_us_business_f",
+  "date": "2026-12-17",
+  "source": "Wall Street Journal",
+  "role": "news",
+  "region": "us",
+  "themes": [
+   "competition"
+  ],
+  "investigation": false
+ },
+ {
+  "title": "STAT+: Trump administration will restrict 340B eligibility for clinics serving people with STDs and tuberculosis",
+  "url": "https://www.statnews.com/pharmalot/2026/12/17/trump-administration-will-restrict-340b-eligibility-for-clinics-serving-people-with-stds-and-tb/?utm_campaign=rss",
+  "date": "2026-12-17",
+  "source": "STAT",
+  "role": "news",
+  "region": "us",
   "themes": [
    "health"
   ],
-  "investigation": true,
-  "records": [
-   "https://www.cdph.ca.gov/chc/deodc/ohb/essdashboard/"
-  ]
+  "investigation": false
  },
  {
-  "title": "Action can be taken in new Congress to end child poverty in U.S., professor says",
-  "url": "https://mississippitoday.org/2026/12/18/chilld-poverty-tax-credit-new-congress/?utm_medium=rss",
-  "date": "2026-12-18",
-  "source": "Mississippi Today",
+  "title": "Millions of Renters Could Benefit From $360M in Settlements Over Alleged Price-Fixing Scheme",
+  "url": "https://www.propublica.org/article/realpage-yieldstar-rent-landlord-price-fixing-settlement",
+  "date": "2026-12-17",
+  "source": "ProPublica",
   "role": "news",
-  "region": "states",
+  "region": "us",
   "themes": [
-   "tax"
-  ]
- },
- {
-  "title": "Inside Deloitte’s ‘Wizard of Oz’ Playbook To Deploy AI in Tennessee Medicaid",
-  "url": "https://kffhealthnews.org/medicaid/ai-artificial-intelligence-medicaid-deloitte-run-eligibility-systems-wizard-of-oz-tennessee/",
-  "date": "2026-12-18",
-  "source": "KFF Health News",
-  "role": "news",
-  "themes": [
-   "spending",
-   "health"
-  ]
- },
- {
-  "title": "Democrats Who Hyped ‘Medicare for All’ Now Face Financial and Political Hurdles",
-  "url": "https://kffhealthnews.org/health-care-costs/medicare-for-all-m4a-democrats-midterms-legislation-obstacles/",
-  "date": "2026-12-18",
-  "source": "KFF Health News",
-  "role": "news",
-  "themes": [
-   "spending",
-   "health"
-  ]
- },
- {
-  "title": "Legislation to improve IRS customer service heads to the White House",
-  "url": "https://federalnewsnetwork.com/federal-newscast/2026/12/legislation-to-improve-irs-customer-service-heads-to-the-white-house/",
-  "date": "2026-12-18",
-  "source": "Federal News Network",
-  "role": "news",
-  "themes": [
-   "tax"
-  ]
- },
- {
-  "title": "Lamont, teacher unions at odds over Trump scholarship tax credit",
-  "url": "https://ctmirror.org/2026/12/18/lamont-teacher-unions-at-odds-over-trump-scholarship-tax-credit/",
-  "date": "2026-12-18",
-  "source": "CT Mirror",
-  "role": "news",
-  "region": "states",
-  "themes": [
-   "tax"
-  ]
+   "competition"
+  ],
+  "investigation": false
  },
  {
   "title": "The EPA Spent $273M on Lead Cleanup in Omaha. Our New Test Results Suggest There’s More Work to Be Done.",
@@ -136,8 +183,14 @@
   "date": "2026-12-17",
   "source": "ProPublica",
   "role": "news",
+  "region": "us",
   "themes": [
-   "environment"
+   "environment",
+   "health"
+  ],
+  "investigation": true,
+  "records": [
+   "https://cumulis.epa.gov/supercpad/SiteProfiles/index.cfm?fuseaction=second.cleanup&id=0703481"
   ]
  },
  {
@@ -146,51 +199,107 @@
   "date": "2026-12-17",
   "source": "The Lever",
   "role": "news",
+  "region": "us",
   "themes": [
-   "spending",
    "tax",
    "corporate"
   ],
-  "investigation": true,
-  "records": [
-   "https://www.cbo.gov/budget-options/62993",
-   "https://www.cbo.gov/budget-options/60946"
-  ]
+  "investigation": false
  },
  {
-  "title": "Year-end money moves federal employees and retirees should make now",
-  "url": "https://www.govexec.com/pay-benefits/2026/12/year-end-money-moves-federal-employees-and-retirees-should-make-now/417860/",
+  "title": "Retirement Accounts: Wealth Accumulation Strategies and International Policies on Lifetime Limits",
+  "url": "https://www.gao.gov/products/gao-27-107838",
   "date": "2026-12-17",
-  "source": "Government Executive",
-  "role": "news",
+  "source": "GAO",
+  "role": "evidence",
+  "region": "us",
   "themes": [
-   "spending",
-   "health"
+   "tax",
+   "corporate"
   ]
  },
  {
-  "title": "Spanberger’s budget plans include $150M to extend state-level ACA subsidies after federal lapse",
-  "url": "https://virginiamercury.com/2026/12/17/spanbergers-budget-plans-include-150m-to-extend-state-level-aca-subsidies-after-federal-lapse/",
+  "title": "Ohio lawmakers send sweeping data center bill to governor",
+  "url": "https://ohiocapitaljournal.com/2026/12/17/ohio-lawmakers-send-sweeping-data-center-bill-to-governor/",
   "date": "2026-12-17",
-  "source": "Virginia Mercury",
+  "source": "Ohio Capital Journal",
+  "role": "news",
+  "region": "states",
+  "themes": [
+   "tax",
+   "corporate"
+  ],
+  "entry": "texas-data-center-sales-tax-exemption",
+  "investigation": false,
+  "same_as": "https://ohiocapitaljournal.com/2026/12/15/ohio-state-senators-introduce-new-data-center-legislation/"
+ },
+ {
+  "title": "Trump Aims to Cement Lax Methane Rules for Oil and Gas",
+  "url": "https://insideclimatenews.org/news/17122026/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+  "date": "2026-12-17",
+  "source": "Inside Climate News",
+  "role": "news",
+  "region": "us",
+  "themes": [
+   "environment",
+   "corporate"
+  ],
+  "entry": "federal-well-cleanup-bonds",
+  "investigation": false
+ },
+ {
+  "title": "Georgia Regulators Are Beginning to Push Back on Data Center Boom",
+  "url": "https://insideclimatenews.org/news/17122026/georgia-regulators-consider-data-center-moratorium/",
+  "date": "2026-12-17",
+  "source": "Inside Climate News",
+  "role": "news",
+  "region": "us",
+  "themes": [
+   "spending"
+  ],
+  "investigation": false,
+  "same_as": "https://georgiarecorder.com/2026/12/16/georgia-power-deal-shifts-more-energy-costs-onto-data-centers/"
+ },
+ {
+  "title": "After the Year of Billion-Dollar Subsidy Costs, 2027 Could Be the Year States End Data Center Giveaways",
+  "url": "https://goodjobsfirst.org/after-the-year-of-billion-dollar-subsidy-costs-2027-could-be-the-year-states-end-data-center-giveaways/",
+  "date": "2026-12-17",
+  "source": "Good Jobs First",
+  "role": "proposal",
+  "region": "us",
+  "themes": [
+   "tax"
+  ],
+  "entry": "texas-data-center-sales-tax-exemption"
+ },
+ {
+  "title": "Georgia Power deal shifts more energy costs onto data centers",
+  "url": "https://georgiarecorder.com/2026/12/16/georgia-power-deal-shifts-more-energy-costs-onto-data-centers/",
+  "date": "2026-12-17",
+  "source": "Georgia Recorder",
   "role": "news",
   "region": "states",
   "themes": [
    "spending",
    "corporate"
-  ]
+  ],
+  "entry": "texas-data-center-sales-tax-exemption",
+  "investigation": false
  },
  {
-  "title": "States look to fine Walmart, Amazon for low-wage workers on Medicaid",
-  "url": "https://stateline.org/2026/12/17/states-look-to-fine-walmart-amazon-for-low-wage-workers-on-medicaid/",
+  "title": "We built a 3D model of a data center to illustrate how they use water",
+  "url": "https://feeds.texastribune.org/link/16799/17571648/data-centers-water-use-3d-model-closed-loop",
   "date": "2026-12-17",
-  "source": "Stateline",
+  "source": "Texas Tribune",
   "role": "news",
+  "region": "tx",
   "themes": [
-   "spending",
-   "tax",
-   "health"
-  ]
+   "environment",
+   "corporate"
+  ],
+  "entry": "texas-data-center-sales-tax-exemption",
+  "investigation": false,
+  "same_as": "https://feeds.texastribune.org/link/16799/17571647/texas-data-center-water-use-power-closed-loop-cooling-caldwell"
  },
  {
   "title": "Four data centers are coming to this drought-prone Texas county. How much water will they need?",
@@ -200,8 +309,11 @@
   "role": "news",
   "region": "tx",
   "themes": [
-   "environment"
-  ]
+   "environment",
+   "corporate"
+  ],
+  "entry": "texas-data-center-sales-tax-exemption",
+  "investigation": false
  },
  {
   "title": "Lamont opts CT into Federal Scholarship Tax Credit",
@@ -212,28 +324,56 @@
   "region": "states",
   "themes": [
    "tax"
-  ]
+  ],
+  "investigation": false,
+  "same_as": "https://www.spotlightpa.org/news/2026/12/education-shapiro-trump-school-scholarships-tax-credits-hed/"
  },
  {
-  "title": "Federal scholarship tax credit faces lawsuit 2 weeks before launch",
-  "url": "https://ctmirror.org/2026/12/17/federal-scholarship-tax-credit-faces-lawsuit-2-weeks-before-launch/",
+  "title": "CT needs a data center moratorium now",
+  "url": "https://ctmirror.org/2026/12/17/ct-must-place-a-moratorium-on-data-centers-now/",
   "date": "2026-12-17",
   "source": "CT Mirror",
   "role": "news",
   "region": "states",
   "themes": [
-   "tax"
+   "corporate",
+   "spending"
+  ],
+  "entry": "texas-data-center-sales-tax-exemption",
+  "investigation": false
+ },
+ {
+  "title": "Bill Analysis: HB 872",
+  "url": "https://www.texaspolicy.com/bill-analysis-hb-872/",
+  "date": "2026-12-16",
+  "source": "Texas Public Policy Foundation",
+  "role": "proposal",
+  "region": "tx",
+  "themes": [
+   "tax",
+   "spending"
   ]
  },
  {
-  "title": "CT’s new caregiver tax credit pays least to the caregivers who earn least",
-  "url": "https://ctmirror.org/2026/12/17/cts-new-caregiver-tax-credit-pays-least-to-the-caregivers-who-earn-least/",
-  "date": "2026-12-17",
-  "source": "CT Mirror",
-  "role": "news",
-  "region": "states",
+  "title": "Bill Analysis: HB 117",
+  "url": "https://www.texaspolicy.com/bill-analysis-hb-117/",
+  "date": "2026-12-16",
+  "source": "Texas Public Policy Foundation",
+  "role": "proposal",
+  "region": "tx",
   "themes": [
-   "tax"
+   "spending"
+  ]
+ },
+ {
+  "title": "Bill Analysis: HB 1043",
+  "url": "https://www.texaspolicy.com/bill-analysis-hb-1043/",
+  "date": "2026-12-16",
+  "source": "Texas Public Policy Foundation",
+  "role": "proposal",
+  "region": "tx",
+  "themes": [
+   "spending"
   ]
  },
  {
@@ -244,51 +384,47 @@
   "role": "news",
   "region": "tx",
   "themes": [
+   "health",
    "environment"
   ],
-  "investigation": true,
-  "records": [
-   "https://pmc.ncbi.nlm.nih.gov/articles/PMC1569348/",
-   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10779931/",
-   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13629621/",
-   "https://www.documentcloud.org/documents/28981475-garland-et-al-v-westlake-2nd-amended-complaint/",
-   "https://19january2025snapshot.epa.gov/system/files/documents/2024-01/calvert-city-air-monitoring-study-fact-sheet-final.pdf",
-   "https://www.documentcloud.org/documents/28981476-fratzke-complaint/"
-  ]
+  "investigation": false
  },
  {
-  "title": "Trump Just Turned Your 401k Into Wall Street's New Bailout",
-  "url": "https://www.levernews.com/trump-just-turned-your-401k-into-wall-streets-new-bailout/",
+  "title": "Backdoor Earmarks Persist Despite Massive Pentagon Budget Request",
+  "url": "https://www.taxpayer.net/national-security/backdoor-earmarks-persist-despite-massive-pentagon-budget-request/",
   "date": "2026-12-16",
-  "source": "The Lever",
-  "role": "news",
-  "themes": [
-   "corporate"
-  ],
-  "investigation": true,
-  "records": []
- },
- {
-  "title": "Federal contractors could gain new rights when they report government wrongdoing",
-  "url": "https://www.govexec.com/management/2026/12/federal-contractors-whistleblower-bill/417848/",
-  "date": "2026-12-16",
-  "source": "Government Executive",
-  "role": "news",
-  "themes": [
-   "spending"
-  ]
- },
- {
-  "title": "Oil and Gas: BLM Uses Various Procedures to Ensure Compliance with Acreage Limits, Which Are Rarely Exceeded",
-  "url": "https://www.gao.gov/products/gao-27-108893",
-  "date": "2026-12-16",
-  "source": "GAO",
-  "role": "evidence",
+  "source": "Taxpayers for Common Sense",
+  "role": "proposal",
+  "region": "us",
   "themes": [
    "spending",
-   "corporate",
-   "competition"
+   "corporate"
   ]
+ },
+ {
+  "title": "Taxpayers Should Not Be Forced to Underwrite Loans That Are Too Risky for Private Lenders",
+  "url": "https://www.ntu.org/publications/detail/taxpayers-should-not-be-forced-to-underwrite-loans-that-are-too-risky-for-private-lenders",
+  "date": "2026-12-16",
+  "source": "National Taxpayers Union",
+  "role": "proposal",
+  "region": "us",
+  "themes": [
+   "spending",
+   "corporate"
+  ]
+ },
+ {
+  "title": "Illinois’ POWER Act stalls again. What’s next for data center regulations?",
+  "url": "https://www.investigatemidwest.org/illinois-power-act-stalls-again-whats-next-for-data-center-regulations/",
+  "date": "2026-12-16",
+  "source": "Investigate Midwest",
+  "role": "news",
+  "region": "us",
+  "themes": [
+   "spending",
+   "environment"
+  ],
+  "investigation": false
  },
  {
   "title": "Security of Taxpayer Information: ICE Needs to Take Immediate Action to Address Inadequate Oversight of Safeguards",
@@ -296,9 +432,9 @@
   "date": "2026-12-16",
   "source": "GAO",
   "role": "evidence",
+  "region": "us",
   "themes": [
-   "spending",
-   "tax"
+   "spending"
   ]
  },
  {
@@ -307,9 +443,21 @@
   "date": "2026-12-16",
   "source": "GAO",
   "role": "evidence",
+  "region": "us",
   "themes": [
-   "spending",
-   "tax"
+   "spending"
+  ]
+ },
+ {
+  "title": "Sysco Buying Restaurant Depot Is the Enshittification of American Food: Statement from Economic Liberties",
+  "url": "https://www.economicliberties.us/press-release/sysco-buying-restaurant-depot-is-the-enshittification-of-american-food-statement-from-economic-liberties/",
+  "date": "2026-12-16",
+  "source": "American Economic Liberties Project",
+  "role": "proposal",
+  "region": "us",
+  "themes": [
+   "corporate",
+   "competition"
   ]
  },
  {
@@ -320,20 +468,49 @@
   "role": "news",
   "region": "states",
   "themes": [
-   "environment"
+   "environment",
+   "corporate"
   ],
   "investigation": true,
-  "records": []
+  "records": [],
+  "same_as": "https://wisconsinwatch.org/2026/12/wisconsin-dairy-farms-california-climate-program-manure-digesters-water-pollution-contamination-environment/"
  },
  {
-  "title": "Court settlement safeguards AmeriCorps from funding cuts, layoffs",
-  "url": "https://rollcall.com/2026/12/16/court-settlement-safeguards-americorps-from-funding-cuts-layoffs",
+  "title": "National healthcare spending in 2025 outpaced economy for third year, researchers say",
+  "url": "https://stateline.org/2026/12/16/national-healthcare-spending-in-2025-outpaced-economy-for-third-year-researchers-say/",
+  "date": "2026-12-16",
+  "source": "Stateline",
+  "role": "news",
+  "region": "us",
+  "themes": [
+   "spending"
+  ],
+  "investigation": false
+ },
+ {
+  "title": "Hill would add nearly $54B for work not in military's plans",
+  "url": "https://rollcall.com/2026/12/16/hill-would-add-nearly-54b-for-work-not-in-militarys-plans",
   "date": "2026-12-16",
   "source": "Roll Call",
   "role": "news",
+  "region": "us",
   "themes": [
    "spending"
-  ]
+  ],
+  "investigation": false
+ },
+ {
+  "title": "Black Lung Groups Express ‘Deep Outrage’ at Federal Hearing on Toxic Silica Dust Rules",
+  "url": "https://publichealthwatch.org/2026/12/16/black-lung-groups-express-deep-outrage-at-federal-hearing-on-toxic-silica-dust-rules/",
+  "date": "2026-12-16",
+  "source": "Public Health Watch",
+  "role": "news",
+  "region": "us",
+  "themes": [
+   "health",
+   "environment"
+  ],
+  "investigation": false
  },
  {
   "title": "Ohio lawmakers want to trade data center tax breaks for property tax relief",
@@ -345,7 +522,22 @@
   "themes": [
    "tax",
    "corporate"
-  ]
+  ],
+  "entry": "texas-data-center-sales-tax-exemption",
+  "investigation": false,
+  "same_as": "https://ohiocapitaljournal.com/2026/12/15/ohio-state-senators-introduce-new-data-center-legislation/"
+ },
+ {
+  "title": "New Maternity Billing System Rollout Is No Bundle of Joy",
+  "url": "https://kffhealthnews.org/health-industry/maternity-pregnancy-care-billing-coding-change-january-2027/",
+  "date": "2026-12-16",
+  "source": "KFF Health News",
+  "role": "news",
+  "region": "us",
+  "themes": [
+   "health"
+  ],
+  "investigation": false
  },
  {
   "title": "The Santa Ana Wildlife Refuge Is a Construction Site Now",
@@ -357,10 +549,8 @@
   "themes": [
    "environment"
   ],
-  "investigation": true,
-  "records": [
-   "https://www.whitehouse.gov/releases/2025/04/promises-made-promises-kept-border-security-achieved-in-fewer-than-100-days/"
-  ]
+  "entry": "federal-well-cleanup-bonds",
+  "investigation": false
  },
  {
   "title": "Shapiro opts Pa. into federal program offering tax breaks for private school donations",
@@ -370,22 +560,91 @@
   "role": "news",
   "region": "states",
   "themes": [
-   "spending",
    "tax",
    "corporate"
   ],
-  "investigation": true,
-  "records": []
+  "entry": "donor-advised-funds-no-deadline",
+  "investigation": false
  },
  {
-  "title": "IRS In-Person Services: Staffing Reductions Limit Availability but Demand Remains",
-  "url": "https://www.gao.gov/products/gao-27-108593",
+  "title": "This Telecom Giant Charges Some Alaska Schools $80,000 or More Per Student for Internet",
+  "url": "https://www.propublica.org/article/alaska-schools-internet-gci",
+  "date": "2026-12-15",
+  "source": "ProPublica",
+  "role": "news",
+  "region": "us",
+  "themes": [
+   "spending",
+   "corporate"
+  ],
+  "investigation": true,
+  "records": [
+   "https://www.fcc.gov/document/carr-opens-e-rate-program-review-ensure-it-meets-congresss-vision",
+   "https://www.sec.gov/Archives/edgar/data/808461/000080846113000055/gci09302013exhibit10-205.htm",
+   "https://rca.alaska.gov/RCAWeb/ViewFile.aspx?id=FA564E7C-6D21-4CC4-A48A-7C4A0476BE2F",
+   "https://www.akleg.gov/pdf/22/M/SJUD2002-06-131010.pdf",
+   "https://education.alaska.gov/schoolfinance/pdf/bag/BAG_FY2021_byDistrict.pdf",
+   "https://education.alaska.gov/schoolfinance/pdf/bag/BAG_FY2024_byDistrict.pdf"
+  ]
+ },
+ {
+  "title": "House Should Reject 2027 Defense Bill, Pay for Spending Increases with Offsets",
+  "url": "https://www.ntu.org/publications/detail/house-should-reject-2027-defense-bill-pay-for-spending-increases-with-offsets",
+  "date": "2026-12-15",
+  "source": "National Taxpayers Union",
+  "role": "proposal",
+  "region": "us",
+  "themes": [
+   "spending"
+  ]
+ },
+ {
+  "title": "GAOverview: Online Fraud-Promoting Activities",
+  "url": "https://www.gao.gov/products/gao-27-109489",
   "date": "2026-12-15",
   "source": "GAO",
   "role": "evidence",
+  "region": "us",
   "themes": [
-   "spending",
-   "tax"
+   "spending"
+  ]
+ },
+ {
+  "title": "Data center development shines light on nondisclosure agreements, more headlines",
+  "url": "https://virginiamercury.com/2026/12/15/data-center-development-shines-light-on-nondisclosure-agreements-more-headlines/",
+  "date": "2026-12-15",
+  "source": "Virginia Mercury",
+  "role": "news",
+  "region": "states",
+  "themes": [
+   "tax",
+   "corporate"
+  ],
+  "entry": "texas-data-center-sales-tax-exemption",
+  "investigation": false
+ },
+ {
+  "title": "Rental Housing Investment Act Would Add 640,000 New Homes and Grow the Economy",
+  "url": "https://taxfoundation.org/blog/rental-housing-investment-act-rhia-housing-supply-analysis/",
+  "date": "2026-12-15",
+  "source": "Tax Foundation",
+  "role": "proposal",
+  "region": "us",
+  "themes": [
+   "tax",
+   "corporate"
+  ]
+ },
+ {
+  "title": "If AI Rapidly Automates Production Tasks, Expensing Will Grow the Economy Even More",
+  "url": "https://taxfoundation.org/blog/ai-automation-effects-full-expensing/",
+  "date": "2026-12-15",
+  "source": "Tax Foundation",
+  "role": "proposal",
+  "region": "us",
+  "themes": [
+   "tax",
+   "corporate"
   ]
  },
  {
@@ -394,24 +653,26 @@
   "date": "2026-12-15",
   "source": "Stateline",
   "role": "news",
+  "region": "us",
   "themes": [
-   "health"
-  ]
+   "health",
+   "spending"
+  ],
+  "investigation": false
  },
  {
-  "title": "12 Republican-led states pass on grace period to begin new Medicaid work requirements",
-  "url": "https://www.spotlightpa.org/news/2026/12/medicaid-work-requirements-trump-administration-health/",
-  "date": "2026-12-14",
-  "source": "Spotlight PA",
+  "title": "Ohio state senators introduce new data center legislation",
+  "url": "https://ohiocapitaljournal.com/2026/12/15/ohio-state-senators-introduce-new-data-center-legislation/",
+  "date": "2026-12-15",
+  "source": "Ohio Capital Journal",
   "role": "news",
   "region": "states",
   "themes": [
-   "spending",
    "tax",
-   "health"
+   "corporate"
   ],
-  "investigation": true,
-  "records": []
+  "entry": "texas-data-center-sales-tax-exemption",
+  "investigation": false
  },
  {
   "title": "How a California Climate Program Benefited Wisconsin Dairies With a History of Water Pollution",
@@ -419,21 +680,50 @@
   "date": "2026-12-14",
   "source": "ProPublica",
   "role": "news",
+  "region": "us",
   "themes": [
-   "environment"
+   "environment",
+   "corporate"
+  ],
+  "investigation": false,
+  "same_as": "https://wisconsinwatch.org/2026/12/wisconsin-dairy-farms-california-climate-program-manure-digesters-water-pollution-contamination-environment/"
+ },
+ {
+  "title": "Senate Should Vote No on 2026 Farm Bill",
+  "url": "https://www.ntu.org/publications/detail/senate-should-vote-no-on-2026-farm-bill",
+  "date": "2026-12-14",
+  "source": "National Taxpayers Union",
+  "role": "proposal",
+  "region": "us",
+  "themes": [
+   "spending",
+   "corporate"
+  ],
+  "entry": "crop-insurance-company-returns"
+ },
+ {
+  "title": "Corn Ethanol Mandate Elimination Act Promotes Fuel Affordability",
+  "url": "https://www.ntu.org/publications/detail/corn-ethanol-mandate-elimination-act-promotes-fuel-affordability",
+  "date": "2026-12-14",
+  "source": "National Taxpayers Union",
+  "role": "proposal",
+  "region": "us",
+  "themes": [
+   "tax",
+   "corporate"
   ]
  },
  {
-  "title": "Next Up, Oligarchs Want Your Social Security As Their Bailout",
-  "url": "https://www.levernews.com/next-up-oligarchs-want-your-social-security-as-their-bailout/",
+  "title": "The farm bureau says its health plans save cash-strapped farmers money. Some pay more than they bargained for.",
+  "url": "https://www.investigatemidwest.org/the-farm-bureau-says-its-health-plans-save-cash-strapped-farmers-money-some-pay-more-than-they-bargained-for/",
   "date": "2026-12-14",
-  "source": "The Lever",
+  "source": "Investigate Midwest",
   "role": "news",
+  "region": "us",
   "themes": [
-   "corporate"
+   "health"
   ],
-  "investigation": true,
-  "records": []
+  "investigation": false
  },
  {
   "title": "How a California climate program benefited Wisconsin dairies with a history of water pollution",
@@ -443,10 +733,37 @@
   "role": "news",
   "region": "states",
   "themes": [
-   "environment"
+   "environment",
+   "corporate"
   ],
   "investigation": true,
   "records": []
+ },
+ {
+  "title": "Data Center Coalition promises environmental protections; lawmakers, advocacy groups don’t buy it.",
+  "url": "https://virginiamercury.com/2026/12/14/data-center-coalition-promises-environmental-protections-lawmakers-advocacy-groups-arent-buying-it/",
+  "date": "2026-12-14",
+  "source": "Virginia Mercury",
+  "role": "news",
+  "region": "states",
+  "themes": [
+   "environment",
+   "corporate"
+  ],
+  "entry": "texas-data-center-sales-tax-exemption",
+  "investigation": false
+ },
+ {
+  "title": "Extending the Expiring OBBBA Tax Cuts in 2028 Would Cost Over Half a Trillion Dollars",
+  "url": "https://taxfoundation.org/blog/obbba-tax-cuts-expiring-2028/",
+  "date": "2026-12-14",
+  "source": "Tax Foundation",
+  "role": "proposal",
+  "region": "us",
+  "themes": [
+   "tax",
+   "corporate"
+  ]
  },
  {
   "title": "Data center tax breaks face repeal as lawmakers cite voter anger",
@@ -458,6 +775,36 @@
   "themes": [
    "tax",
    "corporate"
+  ],
+  "entry": "texas-data-center-sales-tax-exemption",
+  "investigation": false,
+  "same_as": "https://stateline.org/2026/12/11/data-center-tax-breaks-face-repeal-as-lawmakers-cite-voter-anger/"
+ },
+ {
+  "title": "Ohio stakeholders discuss data centers’ impact on power bills",
+  "url": "https://ohiocapitaljournal.com/2026/12/14/ohio-stakeholders-discuss-data-centers-impact-on-power-bills/",
+  "date": "2026-12-14",
+  "source": "Ohio Capital Journal",
+  "role": "news",
+  "region": "states",
+  "themes": [
+   "spending",
+   "corporate"
+  ],
+  "entry": "texas-data-center-sales-tax-exemption",
+  "investigation": false,
+  "same_as": "https://ohiocapitaljournal.com/2026/12/11/repub/pjm-power-auction-proceeds-despite-pleas-for-delay-from-maryland-other-states/"
+ },
+ {
+  "title": "Pacific Research Institute: Land of OZ: Expanding ‘Opportunity’ or Reinforcing Failure?",
+  "url": "https://itep.org/pacific-research-institute-land-of-oz-expanding-opportunity-or-reinforcing-failure/",
+  "date": "2026-12-14",
+  "source": "Institute on Taxation and Economic Policy",
+  "role": "proposal",
+  "region": "us",
+  "themes": [
+   "tax",
+   "corporate"
   ]
  },
  {
@@ -466,50 +813,59 @@
   "date": "2026-12-14",
   "source": "Floodlight",
   "role": "news",
+  "region": "us",
   "themes": [
-   "environment"
+   "environment",
+   "spending"
   ],
   "investigation": true,
   "records": []
  },
  {
-  "title": "Rooftop solar, other clean energy efforts top environmental priorities for Pa. Democrats",
-  "url": "https://www.spotlightpa.org/news/2026/12/rooftop-solar-strategy-pennsylvania-democrats-schools-pjm-affordability-environment/",
+  "title": "The Sugar Program Costs Americans Billions of Dollars a Year. Don’t Make It Even Worse",
+  "url": "https://www.ntu.org/publications/detail/the-sugar-program-costs-americans-billions-of-dollars-a-year-dont-make-it-even-worse",
   "date": "2026-12-11",
-  "source": "Spotlight PA",
-  "role": "news",
-  "region": "states",
-  "themes": [
-   "tax",
-   "environment"
-  ],
-  "investigation": true,
-  "records": [
-   "https://www.eia.gov/electricity/annual/table.php?t=epa_03_07.html"
-  ]
- },
- {
-  "title": "Sellers of hemp products in Pa. and beyond adjust to new federal ban taking effect",
-  "url": "https://www.spotlightpa.org/news/2026/12/hemp-ban-impact-pennsylvania-federal-government/",
-  "date": "2026-12-11",
-  "source": "Spotlight PA",
-  "role": "news",
-  "region": "states",
+  "source": "National Taxpayers Union",
+  "role": "proposal",
+  "region": "us",
   "themes": [
    "tax"
   ],
-  "investigation": true,
-  "records": []
+  "entry": "crop-insurance-company-returns"
  },
  {
-  "title": "Majority of states need to delay enforcing work requirements on Medicaid populations",
-  "url": "https://stateline.org/2026/12/11/majority-of-states-need-to-delay-enforcing-work-requirements-on-medicaid-populations/",
+  "title": "National Flood Insurance Program Should Work to Reduce Taxpayer Exposure",
+  "url": "https://www.ntu.org/publications/detail/national-flood-insurance-program-should-work-to-reduce-taxpayer-exposure",
   "date": "2026-12-11",
-  "source": "Stateline",
-  "role": "news",
+  "source": "National Taxpayers Union",
+  "role": "proposal",
+  "region": "us",
+  "themes": [
+   "spending"
+  ],
+  "entry": "flood-insurance-waits-for-collapse"
+ },
+ {
+  "title": "This Week In Waste – December 11, 2026",
+  "url": "https://www.cagw.org/this-week-in-waste-december-11-2026/",
+  "date": "2026-12-11",
+  "source": "Citizens Against Government Waste",
+  "role": "proposal",
+  "region": "us",
+  "themes": [
+   "spending"
+  ]
+ },
+ {
+  "title": "The Sun Sets Again on Solar Subsidies",
+  "url": "https://www.cagw.org/the-sun-sets-again-on-solar-subsidies/",
+  "date": "2026-12-11",
+  "source": "Citizens Against Government Waste",
+  "role": "proposal",
+  "region": "us",
   "themes": [
    "spending",
-   "health"
+   "corporate"
   ]
  },
  {
@@ -518,46 +874,88 @@
   "date": "2026-12-11",
   "source": "Stateline",
   "role": "news",
+  "region": "us",
   "themes": [
    "tax",
    "corporate"
-  ]
+  ],
+  "entry": "texas-data-center-sales-tax-exemption",
+  "investigation": false
  },
  {
-  "title": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says",
-  "url": "https://www.spotlightpa.org/news/2026/12/ai-attacks-unemployment-systems-17-states-capitol/",
-  "date": "2026-12-10",
-  "source": "Spotlight PA",
+  "title": "PJM power auction proceeds, despite pleas for delay from Maryland, other states",
+  "url": "https://ohiocapitaljournal.com/2026/12/11/repub/pjm-power-auction-proceeds-despite-pleas-for-delay-from-maryland-other-states/",
+  "date": "2026-12-11",
+  "source": "Ohio Capital Journal",
   "role": "news",
   "region": "states",
   "themes": [
    "spending",
-   "tax"
+   "corporate"
   ],
-  "investigation": true,
-  "records": []
+  "entry": "texas-power-plant-fund-batteries-secrecy",
+  "investigation": false
  },
  {
-  "title": "State Medicaid spending expected to grow even as enrollment declines, survey finds",
-  "url": "https://stateline.org/2026/12/10/state-medicaid-spending-expected-to-grow-even-as-enrollment-declines-survey-finds/",
-  "date": "2026-12-10",
-  "source": "Stateline",
+  "title": "Ohio Gov. DeWine calls some data center companies ‘arrogant,’ lawmakers yet to pass data center bill",
+  "url": "https://ohiocapitaljournal.com/2026/12/11/ohio-gov-mike-dewine-calls-some-data-center-companies-arrogant-lawmakers-have-yet-to-pass-data-center-legislation/",
+  "date": "2026-12-11",
+  "source": "Ohio Capital Journal",
   "role": "news",
-  "themes": [
-   "spending",
-   "health"
-  ]
- },
- {
-  "title": "Movie stars, skeptics square off over federal film tax credit",
-  "url": "https://rollcall.com/2026/12/10/movie-stars-skeptics-square-off-over-federal-film-tax-credit",
-  "date": "2026-12-10",
-  "source": "Roll Call",
-  "role": "news",
+  "region": "states",
   "themes": [
    "tax",
    "corporate"
+  ],
+  "entry": "texas-data-center-sales-tax-exemption",
+  "investigation": false
+ },
+ {
+  "title": "Debt-Service Scoring Reform Gets Its First Standalone Senate Bill",
+  "url": "https://www.ntu.org/foundation/detail/debt-service-scoring-reform-gets-its-first-standalone-senate-bill",
+  "date": "2026-12-10",
+  "source": "National Taxpayers Union",
+  "role": "proposal",
+  "region": "us",
+  "themes": [
+   "spending"
   ]
+ },
+ {
+  "title": "Campaign Launches to Block Kroger-Giant Eagle Merger",
+  "url": "https://www.economicliberties.us/press-release/campaign-launches-to-block-kroger-giant-eagle-merger/",
+  "date": "2026-12-10",
+  "source": "American Economic Liberties Project",
+  "role": "proposal",
+  "region": "us",
+  "themes": [
+   "competition"
+  ]
+ },
+ {
+  "title": "Farm Bill Would Balloon Spending, Repeal Anti-Fraud Measures",
+  "url": "https://www.ntu.org/publications/detail/farm-bill-would-balloon-spending-repeal-anti-fraud-measures",
+  "date": "2026-12-09",
+  "source": "National Taxpayers Union",
+  "role": "proposal",
+  "region": "us",
+  "themes": [
+   "spending",
+   "corporate"
+  ],
+  "entry": "crop-insurance-company-returns"
+ },
+ {
+  "title": "Make primary care pay again: A CMS roadmap to overhaul doctor payment",
+  "url": "https://www.niskanencenter.org/make-primary-care-pay-again-a-cms-roadmap-to-overhaul-doctor-payment/?utm_source=rss&utm_medium=rss&utm_campaign=make-primary-care-pay-again-a-cms-roadmap-to-overhaul-doctor-payment",
+  "date": "2026-12-09",
+  "source": "Niskanen Center",
+  "role": "proposal",
+  "region": "us",
+  "themes": [
+   "spending"
+  ],
+  "entry": "medicare-relative-values"
  },
  {
   "title": "Trump Just Turned Your 401k Into His Donors’ Bailout",
@@ -565,18 +963,13 @@
   "date": "2026-12-09",
   "source": "The Lever",
   "role": "news",
+  "region": "us",
   "themes": [
+   "tax",
    "corporate"
   ],
-  "investigation": true,
-  "records": [
-   "https://beta.dol.gov/system/files/media/policy-regulations/pay-benefits/retirement-savings/selecting-designated-investment-alternatives/investment-final-rule_1.pdf",
-   "https://www.whitehouse.gov/presidential-actions/2025/08/democratizing-access-to-alternative-assets-for-401k-investors/",
-   "https://www.banking.senate.gov/newsroom/minority/fw-ranking-members-scott-sanders-and-warren-slam-trump-administration-plan-to-open-americans-hard-earned-retirement-savings-to-private-equity-and-cryptocurrency",
-   "https://www.congress.gov/bill/119th-congress/senate-bill/5512",
-   "https://www.congress.gov/bill/119th-congress/house-bill/3339/all-actions",
-   "https://lda.gov/filings/public/filing/a0c4d850-bc52-4f4d-ae4e-584cb05aa943/print/"
-  ]
+  "investigation": false,
+  "same_as": "https://popular.info/p/trumps-christmas-gift-to-private"
  },
  {
   "title": "Nevada officials want to reform data center tax breaks. The state just gave out $137M more.",
@@ -588,55 +981,121 @@
   "themes": [
    "tax",
    "corporate"
-  ]
+  ],
+  "entry": "texas-data-center-sales-tax-exemption",
+  "investigation": false
  },
  {
-  "title": "Sanders, Wyden lay out joint effort to enact ‘Medicare for All’",
-  "url": "https://rollcall.com/2026/12/09/sanders-wyden-lay-out-joint-effort-to-enact-medicare-for-all",
+  "title": "Trump’s Christmas gift to private equity: Your 401(k)",
+  "url": "https://popular.info/p/trumps-christmas-gift-to-private",
   "date": "2026-12-09",
-  "source": "Roll Call",
+  "source": "Popular Information",
   "role": "news",
+  "region": "us",
   "themes": [
-   "spending",
+   "spending"
+  ],
+  "investigation": false
+ },
+ {
+  "title": "IMPACT: Dow will pay to test Louisiana tap water for likely cancer-causing toxin after Floodlight investigation",
+  "url": "https://floodlightnews.org/dow-pay-test-louisiana-tap-water-dioxane/",
+  "date": "2026-12-09",
+  "source": "Floodlight",
+  "role": "news",
+  "region": "us",
+  "themes": [
+   "environment",
    "health"
-  ]
- },
- {
-  "title": "With deep budget cuts looming, one Jacksonville developer has landed $200 million in taxpayer incentives",
-  "url": "https://floridatrib.org/2026/12/09/with-deep-budget-cuts-looming-one-developer-has-landed-200-million-in-taxpayer-incentives/",
-  "date": "2026-12-09",
-  "source": "Florida Trib",
-  "role": "news",
-  "region": "states",
-  "themes": [
-   "spending",
-   "tax"
   ],
   "investigation": true,
-  "records": []
+  "records": [
+   "https://www.documentcloud.org/documents/28981487-notice-of-intent-to-sue-dow-120826/",
+   "https://troycarter.house.gov/media/press-releases/congressman-carter-releases-statement-dow-chemical-plant-release-likely",
+   "https://www.epa.gov/newsreleases/epa-adds-gelman-sciences-inc-ann-arbor-michigan-superfund-national-priorities-list"
+  ],
+  "same_as": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/"
  },
  {
-  "title": "Rule: Sunlamp Products; Amendment to Performance Standard",
-  "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24834/sunlamp-products-amendment-to-performance-standard",
-  "date": "2026-12-08",
-  "source": "Federal Register",
-  "role": "evidence",
+  "title": "Support Sound Fiscal Policy By Making Your Voice Heard by Dec. 20 Deadline",
+  "url": "https://everytexan.org/2026/12/09/support-sound-fiscal-policy-by-making-your-voice-heard-by-dec-20-deadline/?utm_source=rss&utm_medium=rss&utm_campaign=support-sound-fiscal-policy-by-making-your-voice-heard-by-dec-20-deadline",
+  "date": "2026-12-09",
+  "source": "Every Texan",
+  "role": "proposal",
+  "region": "tx",
   "themes": [
-   "health"
-  ]
+   "tax",
+   "corporate"
+  ],
+  "entry": "texas-data-center-sales-tax-exemption"
  },
  {
-  "title": "Overtime Nation: Out-Earning the President on Taxpayer Dime",
-  "url": "https://openthebooks.substack.com/p/overtime-nation-out-earning-the-president",
-  "date": "2026-12-06",
-  "source": "OpenTheBooks",
+  "title": "Latest farm bill includes more E15 sales, conservation efforts, but cuts Save our Bacon Act",
+  "url": "https://stateline.org/2026/12/08/repub/latest-farm-bill-includes-more-e15-sales-conservation-efforts-but-cuts-save-our-bacon-act/",
+  "date": "2026-12-08",
+  "source": "Stateline",
   "role": "news",
   "region": "us",
   "themes": [
    "spending",
-   "tax"
+   "environment"
+  ],
+  "entry": "crop-insurance-company-returns",
+  "investigation": false
+ },
+ {
+  "title": "Thousands of Pa. homes, businesses could wait longer for high-speed internet as companies turn down grants",
+  "url": "https://www.spotlightpa.org/news/2026/12/broadband-federal-pennsylvania-uncertainty-trump-administration-rural-issues/",
+  "date": "2026-12-07",
+  "source": "Spotlight PA",
+  "role": "news",
+  "region": "states",
+  "themes": [
+   "spending"
+  ],
+  "investigation": false
+ },
+ {
+  "title": "The No Surprises Act is raising healthcare costs. Here’s how Congress can come together to fix it.",
+  "url": "https://www.niskanencenter.org/the-no-surprises-act-is-raising-healthcare-costs-heres-how-congress-can-come-together-to-fix-it/?utm_source=rss&utm_medium=rss&utm_campaign=the-no-surprises-act-is-raising-healthcare-costs-heres-how-congress-can-come-together-to-fix-it",
+  "date": "2026-12-07",
+  "source": "Niskanen Center",
+  "role": "proposal",
+  "region": "us",
+  "themes": [
+   "spending"
+  ],
+  "entry": "medicare-relative-values"
+ },
+ {
+  "title": "Pesticides found far beyond Iowa's farm fields",
+  "url": "https://www.investigatemidwest.org/pesticides-found-far-beyond-iowas-farm-fields/",
+  "date": "2026-12-07",
+  "source": "Investigate Midwest",
+  "role": "news",
+  "region": "us",
+  "themes": [
+   "environment",
+   "health"
+  ],
+  "investigation": false
+ },
+ {
+  "title": "REVEALED: Dow quietly dumped record amount of likely cancer-causing toxin into Mississippi River",
+  "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+  "date": "2026-12-07",
+  "source": "Floodlight",
+  "role": "news",
+  "region": "us",
+  "themes": [
+   "environment",
+   "health"
   ],
   "investigation": true,
-  "records": []
+  "records": [
+   "https://www.documentcloud.org/documents/28981487-notice-of-intent-to-sue-dow-120826/",
+   "https://www.epa.gov/chemicals-under-tsca/epa-finalizes-solvent-14-dioxane-tsca-risk-evaluation",
+   "https://edms.deq.louisiana.gov/app/doc/view?doc=14852192"
+  ]
  }
 ]
