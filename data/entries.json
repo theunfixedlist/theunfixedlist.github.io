@@ -1,0 +1,2080 @@
+[
+ {
+  "id": "texas-power-plant-fund-batteries-secrecy",
+  "region": "tx",
+  "title": "Texas’s power plant fund shuts out batteries and keeps company applications secret",
+  "summary": "Texas lends and grants public money to companies that build “dispatchable” power plants, meaning plants whose output people can control. Batteries fit that meaning, but the law bars them by name. So far all of the money for new plants on the main state grid has gone to natural gas. What companies told the state to get it is confidential.",
+  "themes": [
+   "corporate",
+   "spending",
+   "competition"
+  ],
+  "known_since": 2023,
+  "status": {
+   "label": "open",
+   "text": "House Bill 589, filed for the coming regular session, would count geothermal and hydroelectric plants as dispatchable. It would still bar batteries, and it does not change the secrecy rule.",
+   "as_of": "2026-12-19",
+   "source": "hb589",
+   "quote": "petroleum, natural gas, coal, geothermal energy, hydroelectric energy, or nuclear energy as the primary energy source is considered to be dispatchable. ... An electric energy storage facility is not eligible for a loan under this section."
+  },
+  "mechanism": "The Texas Energy Fund was created after the February 2021 winter blackouts. It offers low-interest loans and bonus grants for new plants on the grid that serves most of the state. The law says a plant qualifies if people can control its output, and then adds a separate sentence that excludes energy storage. It also makes everything an applicant submits confidential, even after the money is awarded.",
+  "claims": [
+   {
+    "text": "The fund was one of the Legislature’s answers to the deadly power outages of Winter Storm Uri in February 2021.",
+    "source": "hro",
+    "quote": "widespread and ultimately deadly power outages caused by Winter Storm Uri in February 2021. ... SB 2627 and SJR 93 established the Texas Energy Fund to finance the construction of dispatchable generation facilities."
+   },
+   {
+    "text": "All nine loans signed so far are for natural gas plants, by our count of the state’s own table.",
+    "source": "puc",
+    "quote": "Kerrville Public Utility Board Natural Gas Power ... NRG Energy, Inc. Natural Gas Power ... NRG Energy, Inc. Natural Gas Power ... Constellation Energy Generation, LLC Natural Gas Power ... Competitive Power Ventures Natural Gas Power ... NRG Energy, Inc. Natural Gas Power ... Rayburn Country Electric Cooperative, Inc. Natural Gas Power ... Vistra Corp. Natural Gas Power ... Mercuria Investments U.S., Inc. and Continental Resources, Inc Natural Gas Power"
+   },
+   {
+    "text": "All five bonus grants, worth up to $172.56 million over 10 years, are also for natural gas plants.",
+    "source": "puc",
+    "quote": "CBG Agreements to Date ... Lower Colorado River Authority Natural Gas Power ... Lower Colorado River Authority Natural Gas Power ... Calpine Natural Gas Power ... NRG Energy, Inc. Natural Gas Power ... Tejas Power Generation, LLC Natural Gas Power ... $172,560,000 (up to $17,256,000 per year for 10 years)"
+   },
+   {
+    "text": "The law says a plant is dispatchable if people can control its output. Batteries are barred from the loans anyway.",
+    "source": "law",
+    "quote": "a generating facility is considered to be dispatchable if the facility's output can be controlled primarily by forces under human control. An electric energy storage facility is not eligible for a loan under this section."
+   },
+   {
+    "text": "The grants have the same ban.",
+    "source": "law",
+    "quote": "An electric energy storage facility is not eligible for a grant under this section."
+   },
+   {
+    "text": "The Texas House’s own research office lists batteries as dispatchable, along with coal and natural gas.",
+    "source": "hro",
+    "quote": "Coal, natural gas, and batteries are dispatchable, while wind and solar are intermittent."
+   },
+   {
+    "text": "What a company submits to win a loan is confidential, with no end date. The grants have the same rule.",
+    "source": "law",
+    "quote": "Information submitted to the commission at any time for the purpose of enabling the commission to make a determination on the award of a loan under this section is confidential and not subject to disclosure under Chapter 552, Government Code. ... Information submitted to the commission at any time for the purpose of enabling the commission to make a determination on the award of a grant under this section is confidential"
+   },
+   {
+    "text": "Each loan can cover up to 60 percent of a plant’s cost, for 20 years at 3 percent interest.",
+    "source": "puc",
+    "quote": "Loan amounts may not exceed 60% of total project costs. ... The program provides 20-year loans at a fixed 3% interest rate."
+   },
+   {
+    "text": "That rate is below recent inflation. Prices rose 3.7 percent in the year ending November 2026.",
+    "source": "bls",
+    "quote": "Over the last 12 months, the all items index increased 3.7 percent before seasonal adjustment."
+   },
+   {
+    "text": "It is also below what the U.S. government pays to borrow for that long: 5.41 percent on December 18, 2026.",
+    "source": "treasury",
+    "quote": "12/18/2026,4.31,4.35,4.44,4.42,4.52,4.61,4.74,4.81,4.82,4.82,4.88,4.98,5.41,5.37",
+    "percents": [
+     "5.41"
+    ],
+    "columns": "Date,\"1 Mo\",\"1.5 Month\",\"2 Mo\",\"3 Mo\",\"4 Mo\",\"6 Mo\",\"1 Yr\",\"2 Yr\",\"3 Yr\",\"5 Yr\",\"7 Yr\",\"10 Yr\",\"20 Yr\",\"30 Yr\""
+   },
+   {
+    "text": "A company starts paying back the loan itself three years after the plant’s planned opening date.",
+    "source": "law",
+    "quote": "be payable ratably starting on the third anniversary of the estimated commercial operation date of the facility"
+   },
+   {
+    "text": "A plant can get both. One 460-megawatt plant has a $278.3 million loan and can also receive up to $55.2 million in grants.",
+    "source": "cbg3",
+    "quote": "its 460-megawatt (MW) power plant ... eligible to receive a maximum total grant award of $55.2 million. ... also received a low-interest, twenty-year loan of $278.3 million"
+   },
+   {
+    "text": "Bonus grants are paid only for good performance. The first plant to sign a grant agreement can’t be paid until its first test period ends on May 31, 2027.",
+    "source": "cbg1",
+    "quote": "Annual payments are contingent upon the performance of the power plant. ... 1, 2026 to May 31, 2027, after which LCRA may receive its first grant payment."
+   },
+   {
+    "text": "When lawmakers passed the fund in 2023, their budget office said it could not determine the cost.",
+    "source": "lbb23",
+    "quote": "The fiscal implications of the bill cannot be determined at this time."
+   },
+   {
+    "text": "The commission can spend the money on loans without asking lawmakers again.",
+    "source": "law",
+    "quote": "The commission may use money in the fund without further appropriation to provide loans"
+   }
+  ],
+  "cost": {
+   "amount": "$4.1 billion",
+   "label": "in low-interest state loans awarded so far for new gas plants. Companies must repay the loans, so the cost to taxpayers is lower. We found no official estimate of it, so we made our own.",
+   "source": "puc",
+   "quote": "the TxEF has allocated $4.1 billion for loans and $172.56 million for bonus grants to date."
+  },
+  "counterargument": {
+   "text": "Batteries run down. The state’s independent market monitor says they help in summer, but may be of limited use in a storm that lasts for days, like the one that led to this fund. On secrecy, applications can contain financial details that competitors could use.",
+   "source": "imm",
+   "quote": "While ESRs provide important reliability benefits during summer peak periods, they remain less effective for managing reliability risks associated with extreme winter conditions. For prolonged events like Winter Storm Uri, ESRs may have limited usefulness if they deplete their state of charge early into the event."
+  },
+  "fixes": [
+   {
+    "text": "Replace the ban on batteries with a test any technology can take, such as how many hours it can run in winter."
+   },
+   {
+    "text": "Make applications public once an award is signed, except for real trade secrets. Texas already ends the secrecy of local tax break applications at signing.",
+    "source": "tax312",
+    "quote": "is confidential and not subject to public disclosure until the tax abatement agreement is executed. That information in the custody of a taxing unit after the agreement is executed is not confidential under this section."
+   },
+   {
+    "text": "Publish how much loan money has been paid out, and what the low interest rate costs the state."
+   },
+   {
+    "text": "Ask each applicant to show that the plant would not be built without the money, and publish the answer."
+   }
+  ],
+  "who_can_fix": [
+   "Texas Legislature: Senate Business and Commerce Committee and House State Affairs Committee",
+   "Texas Energy Fund Advisory Committee, made up of six legislators",
+   "Public Utility Commission of Texas, for reporting"
+  ],
+  "law": [
+   {
+    "cite": "Texas Utilities Code 34.0104 and 34.0105",
+    "url": "https://statutes.capitol.texas.gov/Docs/UT/htm/UT.34.htm",
+    "what": "The loans and bonus grants, the exclusion of energy storage, and the secrecy rules"
+   }
+  ],
+  "confidence": {
+   "level": "high",
+   "why": "The exclusion and the secrecy rule are in the law itself, and the awards come from the state’s own list. The state lists loans awarded, but we found no public total of loan money paid out. We can’t say whether these plants would have been built without the fund."
+  },
+  "sources": {
+   "puc": {
+    "title": "The Texas Energy Fund",
+    "publisher": "Public Utility Commission of Texas",
+    "date": "2026-12-19",
+    "url": "https://www.puc.texas.gov/industry/electric/business/texas-energy-fund/"
+   },
+   "law": {
+    "title": "Texas Utilities Code, Chapter 34",
+    "publisher": "Texas Legislature",
+    "date": "2026-12-19",
+    "url": "https://tcss.legis.texas.gov/resources/UT/htm/UT.34.htm"
+   },
+   "hro": {
+    "title": "Addressing grid reliability and oversight after Winter Storm Uri",
+    "publisher": "House Research Organization, Texas House of Representatives",
+    "date": "2026-02-18",
+    "url": "https://hro.house.texas.gov/pdf/focus/gridreliability.pdf"
+   },
+   "cbg3": {
+    "title": "PUCT Executes Agreement for Third Texas Energy Fund Completion Bonus Grant",
+    "publisher": "Public Utility Commission of Texas",
+    "date": "2026-06-01",
+    "url": "https://ftp.puc.texas.gov/public/puct-info/agency/resources/pubs/news/2026/PUCT-Executes-Agreement-for-Third-Texas-Energy-Fund-Completion-Bonus-Grant.pdf"
+   },
+   "cbg1": {
+    "title": "PUCT Executes Agreement for First Texas Energy Fund Completion Bonus Grant",
+    "publisher": "Public Utility Commission of Texas",
+    "date": "2025-11-10",
+    "url": "https://ftp.puc.texas.gov/public/puct-info/agency/resources/pubs/news/2025/PUCT_Executes_Agreement_for_First_Texas_Energy_Fund_Completion_Bonus_Grant.pdf"
+   },
+   "lbb23": {
+    "title": "Fiscal note for Senate Bill 2627, 88th Legislature",
+    "publisher": "Texas Legislative Budget Board",
+    "date": "2023-05-28",
+    "url": "https://capitol.texas.gov/tlodocs/88R/fiscalnotes/html/SB02627F.htm"
+   },
+   "hb589": {
+    "title": "House Bill 589, 90th Legislature, as introduced",
+    "publisher": "Texas Legislature",
+    "date": "2026-11-09",
+    "url": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB00589I.htm"
+   },
+   "imm": {
+    "title": "2024 State of the Market Report for the ERCOT Electricity Markets",
+    "publisher": "Independent Market Monitor for ERCOT",
+    "date": "2025-05-30",
+    "url": "https://potomaceconomics.com/wp-content/uploads/2025/06/2024-State-of-the-Market-Report.pdf"
+   },
+   "tax312": {
+    "title": "Texas Tax Code, Chapter 312",
+    "publisher": "Texas Legislature",
+    "date": "2026-12-19",
+    "url": "https://tcss.legis.texas.gov/resources/TX/htm/TX.312.htm"
+   },
+   "tribune": {
+    "title": "Texas’ $7.2 billion loan program for gas power plants has approved two projects in two years",
+    "publisher": "Texas Tribune",
+    "date": "2025-08-26",
+    "url": "https://www.texastribune.org/2025/08/26/texas-energy-fund-natural-gas-power-plants/",
+    "kind": "journalism"
+   },
+   "citizen": {
+    "title": "A Post-Legislative Session Update on the Texas Energy Fund",
+    "publisher": "Public Citizen",
+    "date": "2025-10-16",
+    "url": "https://www.citizen.org/news/a-post-legislative-session-update-on-the-texas-energy-fund/",
+    "kind": "think-tank"
+   },
+   "tppf": {
+    "title": "Fool Me Twice: Why the Texas Grid is Still Vulnerable to Winter Storms, Part 3",
+    "publisher": "Texas Public Policy Foundation",
+    "date": "2026-02-12",
+    "url": "https://www.texaspolicy.com/wp-content/uploads/2026/02/2026-02-Texas-Grid-Winter-Resiliency-Part-3-Bennett.pdf",
+    "kind": "think-tank"
+   },
+   "bls": {
+    "title": "Consumer Price Index, November 2026",
+    "publisher": "U.S. Bureau of Labor Statistics",
+    "date": "2026-12-10",
+    "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm"
+   },
+   "treasury": {
+    "title": "Daily Treasury Par Yield Curve Rates, 2026",
+    "publisher": "U.S. Department of the Treasury",
+    "date": "2026-12-18",
+    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+    "text_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv"
+   }
+  },
+  "reporting": [
+   {
+    "text": "The Texas Tribune reported in August 2025 that seven of the 25 loan applications in final review had been withdrawn. Companies cited supply problems or lower expected profits.",
+    "source": "tribune",
+    "quote": "of the 25 total loan applications that have advanced to the fund’s due diligence review stage, seven have been pulled from consideration by the companies that filed them, citing supply chain issues or forecasts that the projects would not be as profitable as expected."
+   }
+  ],
+  "proposals": [
+   {
+    "view": "alternative",
+    "text": "Spend the money on backup power and on repairing old equipment, not on new gas plants.",
+    "source": "citizen",
+    "quote": "More effective ways to improve reliability on the grid quickly, and for the average ratepayer, come from the other two aspects of the Texas Energy Fund: funding backup power and modernizing equipment outside of ERCOT but within Texas."
+   },
+   {
+    "view": "alternative",
+    "text": "Add many more plants that can run through a long storm. Batteries can help, but can’t fully replace them.",
+    "source": "tppf",
+    "quote": "reversing the bias toward intermittent resources and adding significant amounts of new reliable generation ... batteries can be an effective complement to reliable capacity during a winter storm— akin to how they can cover the few hours after sunset during hot summer days—but they cannot fully replace that capacity."
+   }
+  ],
+  "needs_review": [],
+  "estimates": [
+   {
+    "question": "What is the low interest rate worth to the companies?",
+    "shows": "Value of the discount today, all loans together",
+    "billions": true,
+    "inputs": {
+     "loans": {
+      "label": "Loans awarded so far, in billions of dollars",
+      "value": "4.1",
+      "source": "puc",
+      "quote": "the TxEF has allocated $4.1 billion for loans and $172.56 million for bonus grants to date."
+     },
+     "rate": {
+      "label": "Interest rate on the loans, in percent",
+      "value": "3",
+      "source": "puc",
+      "quote": "Loan amounts may not exceed 60% of total project costs. ... The program provides 20-year loans at a fixed 3% interest rate."
+     },
+     "years": {
+      "label": "Length of each loan, in years",
+      "value": "20",
+      "source": "puc",
+      "quote": "Loan amounts may not exceed 60% of total project costs. ... The program provides 20-year loans at a fixed 3% interest rate."
+     },
+     "market": {
+      "label": "What the U.S. government pays to borrow for 20 years, in percent",
+      "value": "5.41",
+      "source": "treasury",
+      "quote": "12/18/2026,4.31,4.35,4.44,4.42,4.52,4.61,4.74,4.81,4.82,4.82,4.88,4.98,5.41,5.37",
+      "percents": [
+       "5.41"
+      ],
+      "columns": "Date,\"1 Mo\",\"1.5 Month\",\"2 Mo\",\"3 Mo\",\"4 Mo\",\"6 Mo\",\"1 Yr\",\"2 Yr\",\"3 Yr\",\"5 Yr\",\"7 Yr\",\"10 Yr\",\"20 Yr\",\"30 Yr\""
+     }
+    },
+    "assumptions": {
+     "first": {
+      "label": "Year of the loan in which the company starts paying back what it borrowed",
+      "value": "5"
+     }
+    },
+    "formula": "loan_discount(loans * 1000000000, rate, market, years, first)",
+    "says": "We compare what the state lends with what all the payments are worth today, if the money could instead earn the U.S. government’s rate. We assume all the money goes out at once, interest is paid every year, and the loan is paid back in equal yearly parts.",
+    "cases": [
+     {
+      "label": "Companies start paying back the loan in year 4",
+      "set": {
+       "first": "4"
+      }
+     },
+     {
+      "label": "Companies start paying back the loan in year 5",
+      "set": {
+       "first": "5"
+      }
+     },
+     {
+      "label": "Companies start paying back the loan in year 6",
+      "set": {
+       "first": "6"
+      }
+     }
+    ],
+    "limits": "This is a rough figure. It uses the interest rate on December 18, 2026, not the rate on the day each loan was signed. Most companies pay more than the U.S. government to borrow, so the discount is probably worth more to them. We did not count the risk that a company fails to repay, or any benefit to the public from the new plants."
+   }
+  ],
+  "approved": "2026-12-19",
+  "short": "Texas power plant fund",
+  "brief": {
+   "tried": [
+    {
+     "text": "House Bill 589, now filed, would let geothermal and hydroelectric plants qualify. It would still bar batteries, and it does not change the secrecy rule.",
+     "source": "hb589",
+     "quote": "petroleum, natural gas, coal, geothermal energy, hydroelectric energy, or nuclear energy as the primary energy source is considered to be dispatchable. ... An electric energy storage facility is not eligible for a loan under this section."
+    }
+   ],
+   "ask": [
+    {
+     "to": "Public Utility Commission",
+     "text": "How much loan money has been paid out so far, and to which projects?"
+    },
+    {
+     "to": "Public Utility Commission",
+     "text": "What does the low interest rate cost the state over the life of these loans?"
+    },
+    {
+     "to": "Public Utility Commission",
+     "text": "Which of these plants would not have been built without the loan, and what shows that?"
+    },
+    {
+     "to": "ERCOT, the grid operator",
+     "text": "How many hours must a plant run in a winter emergency, and could any battery project meet that test?"
+    },
+    {
+     "to": "Companies",
+     "text": "Which parts of a winning application would still do harm if they became public after the award?"
+    }
+   ],
+   "request": [
+    {
+     "from": "Public Utility Commission",
+     "text": "The amount, payout dates and repayment schedule of each signed loan."
+    },
+    {
+     "from": "Public Utility Commission",
+     "text": "A breakdown of the Texas Energy Fund spending listed in its latest budget request."
+    },
+    {
+     "from": "Public Utility Commission",
+     "text": "The number of applications turned down or withdrawn, by type of plant."
+    }
+   ],
+   "approved": "2026-12-19"
+  }
+ },
+ {
+  "id": "texas-online-sales-tax-diversion",
+  "region": "tx",
+  "title": "Texas cities can collect other towns’ online sales tax and hand most of it to the retailer",
+  "summary": "When Texans shop online, the local part of the sales tax can go to a distant city where the retailer says it takes orders. Some of those cities have agreed to give much of the money back to the company. The buyer’s own town gets nothing.",
+  "themes": [
+   "corporate",
+   "tax",
+   "spending"
+  ],
+  "known_since": 2020,
+  "status": {
+   "label": "partly-fixed",
+   "text": "Texas now requires cities and counties to report these agreements. A court blocked key parts of a state rule meant to limit the practice, and a later bill to restrict the rebates did not become law. The ruling was appealed, and we could not confirm how the appeal ended.",
+   "as_of": "2026-12-19",
+   "source": "rr",
+   "quote": "The court largely ruled in favor of the cities, permanently blocking the enforcement of key portions of the rule."
+  },
+  "mechanism": "Texas generally assigns local sales tax to the seller’s place of business, not the buyer’s address. A retailer can name one office as the place that receives its online orders, which moves the local tax on those sales to that city. The city keeps a share and rebates the rest to the retailer. Both gain, and the loss is spread over every other town, where few people notice it.",
+  "claims": [
+   {
+    "text": "The Texas Comptroller said some cities and businesses made deals that send local tax on internet sales to particular cities, with the business getting back as much as 75 percent in some cases.",
+    "source": "oped",
+    "quote": "some cities and businesses have cut deals to source local sales tax on sales made over the internet solely to particular cities. In exchange, a business may be rebated those tax dollars — in some cases 75%"
+   },
+   {
+    "text": "One facility can capture the local tax on a retailer’s online sales across the whole state.",
+    "source": "oped",
+    "quote": "all the local online sales tax revenue from across the state ends up in the community with the “customer service center,” regardless of where the item is delivered or picked up in Texas."
+   },
+   {
+    "text": "Cities without such deals, which are most Texas cities, lose revenue.",
+    "source": "oped",
+    "quote": "cities that aren’t party to these deals ― which is the large majority of Texas cities ― are losing revenue they need to provide services to the taxpayers who actually made the purchases."
+   },
+   {
+    "text": "A 2025 Texas Senate bill analysis said these large rebates no longer benefit the public.",
+    "source": "sb2747",
+    "quote": "These large rebate agreements no longer benefit taxpayers or the general public, as they represent a direct reduction in available funds for public safety and infrastructure investment."
+   }
+  ],
+  "counterargument": {
+   "text": "Cities with these agreements say they follow long-standing state law and that the revenue pays for local services. Some say the deals kept or attracted large employers that would otherwise have gone elsewhere.",
+   "source": "rr",
+   "quote": "This ruling protects critical funding that helps us provide public safety, infrastructure and other essential services for our residents."
+  },
+  "fixes": [
+   {
+    "text": "Send local sales tax to the place where the buyer receives the item, with exceptions for small businesses. A 2025 House bill proposed this but also exempted businesses with active agreements.",
+    "source": "hb134",
+    "quote": "establishing destination sourcing as the state's default sourcing method, with exceptions for certain small businesses and businesses with active local economic development agreements."
+   },
+   {
+    "text": "Ban rebates for moving sales on paper, while still allowing incentives for real local growth.",
+    "source": "sb2747",
+    "quote": "S.B. 2747 would still permit cities to utilize Section 380 rebates when the intent is genuinely to promote economic growth within their jurisdictions."
+   },
+   {
+    "text": "Publish how much each agreement has paid out and how much of the tax came from buyers elsewhere."
+   }
+  ],
+  "who_can_fix": [
+   "Texas Legislature: House Ways and Means Committee and Senate Economic Development Committee",
+   "Texas Comptroller, within the limits set by the court"
+  ],
+  "law": [
+   {
+    "cite": "Texas Local Government Code chapters 380 and 381",
+    "url": "https://statutes.capitol.texas.gov/Docs/LG/htm/LG.380.htm",
+    "what": "City and county economic development agreements"
+   },
+   {
+    "cite": "Texas Tax Code chapter 321",
+    "url": "https://statutes.capitol.texas.gov/Docs/TX/htm/TX.321.htm",
+    "what": "Where a sale counts as taking place for city sales tax"
+   }
+  ],
+  "confidence": {
+   "level": "medium",
+   "why": "State officials describe the practice clearly, and contracts and payment records back it up. No official total exists, and the case was appealed, so the rule’s status could change."
+  },
+  "sources": {
+   "oped": {
+    "title": "How some Texas cities and retailers are using a tax loophole to snatch sales tax revenue from other communities",
+    "publisher": "Texas Comptroller of Public Accounts",
+    "date": "2020-02-04",
+    "url": "https://comptroller.texas.gov/about/media-center/op-eds/2020/ftd-20-02-12.php"
+   },
+   "sb2747": {
+    "title": "Bill analysis, Senate Bill 2747, 89th Legislature",
+    "publisher": "Texas Senate Research Center",
+    "date": "2025-05-05",
+    "url": "https://capitol.texas.gov/tlodocs/89R/analysis/html/SB02747S.htm"
+   },
+   "hb134": {
+    "title": "Bill analysis, House Bill 134, 89th Legislature",
+    "publisher": "Texas House Ways and Means Committee",
+    "date": "2025-03-24",
+    "url": "https://capitol.texas.gov/tlodocs/89R/analysis/html/HB00134H.htm"
+   },
+   "rr": {
+    "title": "Court rules against Texas Comptroller in Round Rock sales tax case",
+    "publisher": "City of Round Rock, which won the case",
+    "date": "2024-12-11",
+    "url": "https://www.roundrocktexas.gov/news/court-rules-against-texas-comptroller-in-round-rock-sales-tax-case/"
+   },
+   "chron": {
+    "title": "Unfair Burden: Taxation by diversion",
+    "publisher": "Houston Chronicle",
+    "kind": "journalism",
+    "date": "2021-11-22",
+    "url": "https://www.houstonchronicle.com/projects/2021/unfair-burden-taxation-by-diversion/"
+   },
+   "hb134h": {
+    "title": "History of House Bill 134, 89th Legislature",
+    "publisher": "Texas Legislature",
+    "date": "2025-04-09",
+    "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB134"
+   },
+   "sb2747h": {
+    "title": "History of Senate Bill 2747, 89th Legislature",
+    "publisher": "Texas Legislature",
+    "date": "2025-05-26",
+    "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB2747"
+   },
+   "gov403": {
+    "title": "Texas Government Code, Chapter 403",
+    "publisher": "Texas Legislature",
+    "date": "2026-12-19",
+    "url": "https://tcss.legis.texas.gov/resources/GV/htm/GV.403.htm"
+   }
+  },
+  "reporting": [
+   {
+    "text": "The Houston Chronicle found at least 15 online sales tax deals and more than $220 million paid to retailers.",
+    "source": "chron",
+    "quote": "Records reviewed by the Houston Chronicle show that at least 15 deals have been signed, although some haven’t yet paid rebates. ... Overall, e-commerce deals reviewed by the Chronicle generated more than $220 million in corporate incentives in Texas."
+   }
+  ],
+  "needs_review": [],
+  "approved": "2026-12-19",
+  "short": "Texas online sales tax deals",
+  "brief": {
+   "tried": [
+    {
+     "text": "House Bill 134 would have sent the tax to the buyer’s town. Its last recorded step was a House Calendars Committee meeting on April 9, 2025.",
+     "source": "hb134h",
+     "quote": "04/09/2025 H Considered in Calendars"
+    },
+    {
+     "text": "Senate Bill 2747 would have limited the rebates. The Senate passed it, and its last recorded step was a place on the House calendar on May 26, 2025.",
+     "source": "sb2747h",
+     "quote": "05/26/2025 H Placed on General State Calendar"
+    },
+    {
+     "text": "Already law: the Comptroller must keep a public database of these agreements, including the total value of each one.",
+     "source": "gov403",
+     "quote": "The comptroller shall create and make accessible on the Internet a consolidated searchable data tool, to be known as the Local Development Agreement Database, that contains information regarding all local development agreements in this state."
+    }
+   ],
+   "ask": [
+    {
+     "to": "Comptroller",
+     "text": "How much sales tax is rebated under these agreements each year, statewide?"
+    },
+    {
+     "to": "Cities with agreements",
+     "text": "How much of the rebated tax came from buyers in other towns, and how many new jobs did each agreement bring?"
+    },
+    {
+     "to": "Comptroller",
+     "text": "Which towns would gain and which would lose if the tax went to the buyer’s town?"
+    },
+    {
+     "to": "Comptroller",
+     "text": "Which local governments have not reported their agreements?"
+    }
+   ],
+   "request": [
+    {
+     "from": "Comptroller",
+     "text": "A full copy of the Local Development Agreement Database, with the value, dates and type of tax for each agreement."
+    },
+    {
+     "from": "Cities with agreements",
+     "text": "Yearly rebate payments under each agreement, and any fees paid to consultants."
+    }
+   ],
+   "approved": "2026-12-19"
+  }
+ },
+ {
+  "id": "texas-groundwater-rule-of-capture",
+  "region": "tx",
+  "title": "Texas is using up its aquifers, and the law lets most landowners keep pumping",
+  "summary": "Texas landowners can generally pump the water under their land without owing anything to neighbors whose wells go dry. Aquifers are shrinking, and the state expects to have less water to rely on in a drought.",
+  "themes": [
+   "environment",
+   "spending"
+  ],
+  "known_since": 1949,
+  "status": {
+   "label": "no-clear-fix",
+   "text": "The 2027 State Water Plan recommends better modeling and drought planning for aquifers. It leaves the basic pumping rule in place.",
+   "as_of": "2026-12-19",
+   "source": "swp",
+   "quote": "groundwater is still governed by the rule of capture, unless under the authority of a groundwater conservation district."
+  },
+  "mechanism": "Under the “rule of capture,” each landowner gains by pumping and no one gains by saving, because a neighbor can draw from the same aquifer. Local groundwater districts can limit wells, but not every area has one, and a limit that goes too far can bring a property rights lawsuit.",
+  "claims": [
+   {
+    "text": "Texas landowners, with few exceptions, may pump as much groundwater as they choose without being liable for the effects.",
+    "source": "swp",
+    "quote": "landowners, with few exceptions, may pump as much water as they choose without liability."
+   },
+   {
+    "text": "The state says Texas is the only western state that still follows this rule.",
+    "source": "swp",
+    "quote": "Today, Texas is the only western state that continues to follow the rule of capture."
+   },
+   {
+    "text": "Lawmakers allowed local groundwater districts in 1949 because the supply was limited. The pumping rule still applies outside them.",
+    "source": "swp",
+    "quote": "In 1949, in an attempt to balance landowner interests with limited groundwater resources, the legislature authorized the creation of groundwater conservation districts to manage groundwater locally."
+   },
+   {
+    "text": "Water supplies Texas can count on in a drought are expected to fall about 10 percent between 2030 and 2080, mainly because aquifers are being used up.",
+    "source": "swp",
+    "quote": "projected to decline by approximately 10 percent between 2030 and 2080. This comprises a decline from 15.5 million to nearly 14 million acre-feet per year primarily due to depletion of aquifers"
+   },
+   {
+    "text": "Carrying out the projects in the state’s water plan would cost $174 billion, more than double the previous plan.",
+    "source": "swp",
+    "quote": "Total nominal costs to implement recommended projects in this plan are $174 billion (2023 dollars), more than double the cost of the 2022 State Water Plan."
+   }
+  ],
+  "cost": {
+   "amount": "$91 billion",
+   "label": "in possible economic damage from a severe drought in 2030 if the plan’s projects are not built. This covers all water shortages, not only groundwater.",
+   "source": "swp",
+   "quote": "a severe drought could cause an estimated $91 billion in economic damages in 2030"
+  },
+  "counterargument": {
+   "text": "Landowners and some water experts say the rule protects property rights and keeps neighbors from suing each other over every well. Farms and towns have also invested on the basis of the current rule."
+  },
+  "tradeoff": {
+   "text": "Limiting pumping protects future supply but cuts farm income and property rights now, and the state or a local district may have to pay landowners for the loss. Leaving the rule alone protects those rights but lets the aquifers keep shrinking. Some aquifers refill so slowly that limits would only buy time."
+  },
+  "fixes": [
+   {
+    "text": "Give groundwater districts standard state forecasts of how each aquifer responds to heavy pumping and low rainfall.",
+    "source": "swp",
+    "quote": "The Legislature should consider requiring groundwater conservation districts to consider predictive modeling scenarios provided by the TWDB in joint planning."
+   },
+   {
+    "text": "Require every district to plan for drought when it sets long-term goals for an aquifer.",
+    "source": "swp",
+    "quote": "The legislature should consider requiring all groundwater conservation districts to explicitly evaluate drought conditions for each aquifer in establishing desired future conditions"
+   },
+   {
+    "text": "Pay landowners who agree to pump less in the areas that are falling fastest."
+   }
+  ],
+  "who_can_fix": [
+   "Texas Legislature",
+   "Local groundwater conservation districts",
+   "Texas Supreme Court, which adopted the rule"
+  ],
+  "law": [
+   {
+    "cite": "Texas Water Code chapter 36",
+    "url": "https://statutes.capitol.texas.gov/Docs/WA/htm/WA.36.htm",
+    "what": "Groundwater conservation districts and landowners’ rights"
+   }
+  ],
+  "confidence": {
+   "level": "medium",
+   "why": "The supply, cost and legal statements come from the state’s adopted water plan. The plan does not say how much of the decline the rule itself causes, and its forecasts depend on assumptions about growth and drought."
+  },
+  "sources": {
+   "swp": {
+    "title": "2027 State Water Plan, Phase I",
+    "publisher": "Texas Water Development Board",
+    "date": "2026-07-23",
+    "url": "https://www.twdb.texas.gov/waterplanning/swp/2027/docs/SWP27-Water-For-Texas.pdf"
+   },
+   "tribune": {
+    "title": "The one thing Texas won’t do to save its water supply",
+    "publisher": "Texas Tribune",
+    "kind": "journalism",
+    "date": "2025-05-29",
+    "url": "https://www.texastribune.org/2025/05/29/texas-water-crisis-groundwater-rights/"
+   },
+   "hb27a": {
+    "title": "Bill analysis, House Bill 27, 89th Legislature, 2nd Called Session",
+    "publisher": "Texas Legislature",
+    "date": "2025-08-23",
+    "url": "https://capitol.texas.gov/tlodocs/892/analysis/html/HB00027H.htm"
+   },
+   "hb27h": {
+    "title": "History of House Bill 27, 89th Legislature, 2nd Called Session",
+    "publisher": "Texas Legislature",
+    "date": "2025-09-03",
+    "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=892&Bill=HB27"
+   }
+  },
+  "reporting": [
+   {
+    "text": "The Texas Tribune reports that a former chairman of the state water board favors working within the rule, while saying it causes problems.",
+    "source": "tribune",
+    "quote": "And respect the rule of capture, yet also recognize that, in and of itself, it causes problems."
+   }
+  ],
+  "needs_review": [],
+  "approved": "2026-12-19",
+  "short": "Texas groundwater pumping",
+  "brief": {
+   "tried": [
+    {
+     "text": "House Bill 27 would have studied the aquifers under one East Texas district and paused new permits to pump water out of it.",
+     "source": "hb27a",
+     "quote": "The bill places a temporary moratorium on the district's issuance of new permits or permit amendments for producing and transferring groundwater out of the district"
+    },
+    {
+     "text": "The Senate changed it, the House did not accept the changes, and the last recorded step was the House naming negotiators on September 3, 2025.",
+     "source": "hb27h",
+     "quote": "09/03/2025 S House appoints conferees-reported"
+    }
+   ],
+   "ask": [
+    {
+     "to": "Water Development Board",
+     "text": "Which aquifers are falling fastest, and which of those areas have no groundwater district?"
+    },
+    {
+     "to": "Groundwater districts",
+     "text": "How much pumping could each aquifer support in a repeat of the worst drought on record?"
+    },
+    {
+     "to": "Water Development Board",
+     "text": "What would it cost to pay landowners to pump less in the areas that are falling fastest?"
+    },
+    {
+     "to": "Groundwater districts",
+     "text": "How many nearby wells have gone dry after large pumping projects began, and who paid to replace them?"
+    }
+   ],
+   "request": [
+    {
+     "from": "Water Development Board",
+     "text": "Water level trends by aquifer and county, and a map of areas with no district."
+    },
+    {
+     "from": "Groundwater districts",
+     "text": "Permitted and actual pumping by the largest permit holders."
+    }
+   ],
+   "approved": "2026-12-19"
+  }
+ },
+ {
+  "id": "texas-data-center-sales-tax-exemption",
+  "region": "tx",
+  "title": "Texas’s sales tax break for data centers has grown from millions to billions",
+  "summary": "Texas does not charge state sales tax on the servers, electricity and cooling equipment that qualifying data centers buy. Lawmakers were told in 2013 that it would cost a few million dollars a year. It is now expected to cost billions.",
+  "themes": [
+   "corporate",
+   "tax",
+   "spending"
+  ],
+  "known_since": 2025,
+  "status": {
+   "label": "open",
+   "text": "A bill to repeal both data center exemptions, Senate Bill 293, has been filed for the coming regular session.",
+   "as_of": "2026-12-19",
+   "source": "sb293",
+   "quote": "relating to the repeal of the exemptions from sales and use taxes for property used in certain data centers and large data center projects."
+  },
+  "mechanism": "A data center that meets size, job and investment tests is certified by the Comptroller. Its owner, operator and occupant then buy equipment and electricity free of state sales tax for years. The tax break grows with whatever they buy, so its cost follows the industry’s spending and not a budget set by lawmakers.",
+  "claims": [
+   {
+    "text": "In 2013, the Legislative Budget Board estimated the exemption would cost $14.6 million through August 2015.",
+    "source": "lbb13",
+    "quote": "a negative impact of ($14,600,000) through the biennium ending August 31, 2015."
+   },
+   {
+    "text": "The Comptroller now expects it to cost about $2.6 billion in fiscal 2027 and $4.0 billion in fiscal 2028.",
+    "source": "comp26",
+    "quote": "Property used in certain data centers; temporary exemption *** 2,615.0 3,971.0 1,866.0 2,349.0 2,649.0 2,272.0",
+    "millions": [
+     "2,615.0",
+     "3,971.0"
+    ],
+    "columns": "Value of Sales Tax Exemptions Fiscal 2027 to 2032 – In millions of dollars"
+   },
+   {
+    "text": "Two years earlier, in January 2025, the Comptroller’s highest yearly estimate in the same table was about $1.8 billion.",
+    "source": "comp25",
+    "quote": "Property used in certain data centers; temporary exemption 1,015.6 1,305.1 1,598.0 1,600.9 1,692.9 1,753.3",
+    "millions": [
+     "1,753.3"
+    ]
+   },
+   {
+    "text": "The estimate leaves out planned data centers, so it could rise.",
+    "source": "comp26",
+    "quote": "planned data centers may not be built in the future or not built to originally planned scale and are therefore not included."
+   },
+   {
+    "text": "The benefit goes to the companies that own, run or occupy a certified data center.",
+    "source": "compdc",
+    "quote": "An owner, operator and/or occupant of a data center can apply to the Comptroller's office for certification of the facility as a qualified data center"
+   }
+  ],
+  "cost": {
+   "amount": "$6.6 billion",
+   "label": "in state sales tax not collected over fiscal 2027 and 2028, as estimated in December 2026.",
+   "source": "comp26",
+   "quote": "Property used in certain data centers; temporary exemption *** 2,615.0 3,971.0 1,866.0 2,349.0 2,649.0 2,272.0",
+   "millions": [
+    "2,615.0",
+    "3,971.0"
+   ],
+   "columns": "Value of Sales Tax Exemptions Fiscal 2027 to 2032 – In millions of dollars"
+  },
+  "counterargument": {
+   "text": "Supporters say sales tax should not fall on what businesses buy to make their product, and that manufacturers already get similar exemptions. They add that the full amount is not a true cost, because repeal would drive some projects to other states.",
+   "source": "reason",
+   "quote": "describing this figure as a cost is misleading on its own, since repeal would now place Texas in the minority of states that don’t offer similar exemptions, likely leading to at least some loss of new activity in the state."
+  },
+  "fixes": [
+   {
+    "text": "Repeal the exemptions, as Senate Bill 293 proposes.",
+    "source": "sb293",
+    "quote": "relating to the repeal of the exemptions from sales and use taxes for property used in certain data centers and large data center projects."
+   },
+   {
+    "text": "Keep the exemption but cap its yearly cost, or require the Legislature to renew it each budget."
+   },
+   {
+    "text": "Publish what each certified data center actually saved and what it delivered in jobs and investment."
+   }
+  ],
+  "who_can_fix": [
+   "Texas Legislature: Senate Finance Committee and House Ways and Means Committee",
+   "Texas Comptroller, for reporting"
+  ],
+  "law": [
+   {
+    "cite": "Texas Tax Code 151.359 and 151.3595",
+    "url": "https://statutes.capitol.texas.gov/Docs/TX/htm/TX.151.htm",
+    "what": "The sales tax exemptions for data centers and large data center projects"
+   }
+  ],
+  "confidence": {
+   "level": "high",
+   "why": "The figures come from the state’s own estimates. They are forecasts, not audited totals, and they do not subtract the taxes and jobs that data centers bring."
+  },
+  "sources": {
+   "comp26": {
+    "title": "Tax Exemptions & Tax Incidence, December 2026",
+    "publisher": "Texas Comptroller of Public Accounts",
+    "date": "2026-12-18",
+    "url": "https://comptroller.texas.gov/transparency/reports/tax-exemptions-and-incidence/2026/96-463.pdf"
+   },
+   "comp25": {
+    "title": "Tax Exemptions & Tax Incidence, January 2025",
+    "publisher": "Texas Comptroller of Public Accounts",
+    "date": "2025-01-17",
+    "url": "https://comptroller.texas.gov/transparency/reports/tax-exemptions-and-incidence/2025/96-463.pdf"
+   },
+   "compdc": {
+    "title": "State Sales Tax Exemption for Qualifying Data Centers",
+    "publisher": "Texas Comptroller of Public Accounts",
+    "date": "2026-12-19",
+    "url": "https://comptroller.texas.gov/taxes/data-centers/"
+   },
+   "lbb13": {
+    "title": "Fiscal note for House Bill 1223, 83rd Legislature",
+    "publisher": "Texas Legislative Budget Board",
+    "date": "2013-05-22",
+    "url": "https://capitol.texas.gov/tlodocs/83R/fiscalnotes/html/HB01223F.htm"
+   },
+   "sb293": {
+    "title": "Senate Bill 293, 90th Legislature, as introduced",
+    "publisher": "Texas Legislature",
+    "date": "2026-11-09",
+    "url": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00293I.htm"
+   },
+   "tribune": {
+    "title": "Texas data centers to receive $6.6 billion in sales tax breaks over the next two years",
+    "publisher": "Texas Tribune",
+    "kind": "journalism",
+    "date": "2026-12-18",
+    "url": "https://www.texastribune.org/2026/12/18/texas-data-centers-sales-tax-exemption-estimate-2027-2028/"
+   },
+   "everytx": {
+    "title": "Testimony to Senate Finance Committee on Data Centers",
+    "publisher": "Every Texan",
+    "kind": "think-tank",
+    "date": "2026-07-27",
+    "url": "https://everytexan.org/2026/07/27/testimony-to-senate-finance-committee-on-data-centers/"
+   },
+   "reason": {
+    "title": "Texas’ data center tax exemptions are good tax policy",
+    "publisher": "Reason Foundation",
+    "kind": "think-tank",
+    "date": "2026-07-26",
+    "url": "https://reason.org/testimony/texas-data-center-tax-exemptions-are-good-tax-policy/"
+   }
+  },
+  "reporting": [
+   {
+    "text": "The Texas Tribune reports that 230 data centers had qualified by December 18, up from 121 in April.",
+    "source": "tribune",
+    "quote": "As of Friday afternoon, 230 data centers in Texas have qualified for the tax exemption. There were just 121 data centers qualifying for the exemption in April"
+   }
+  ],
+  "proposals": [
+   {
+    "view": "supports",
+    "text": "End the state sales tax exemption for data centers.",
+    "source": "everytx",
+    "quote": "The Legislature should eliminate the state sales tax exemption for data centers."
+   },
+   {
+    "view": "opposes",
+    "text": "Keep the exemptions, because taxing business purchases is poor tax policy.",
+    "source": "reason",
+    "quote": "singling them out for repeal would be a step in the wrong direction."
+   }
+  ],
+  "needs_review": [],
+  "approved": "2026-12-19",
+  "short": "Texas data center tax break",
+  "chart": {
+   "title": "State sales tax Texas expected to give up over two years, by the date of each official estimate",
+   "bars": [
+    {
+     "amount": "$14.6 million",
+     "label": "estimated in 2013",
+     "source": "lbb13",
+     "quote": "a negative impact of ($14,600,000) through the biennium ending August 31, 2015."
+    },
+    {
+     "amount": "$2.3 billion",
+     "label": "estimated in January 2025",
+     "source": "comp25",
+     "quote": "Property used in certain data centers; temporary exemption 1,015.6 1,305.1 1,598.0 1,600.9 1,692.9 1,753.3",
+     "millions": [
+      "1,015.6",
+      "1,305.1"
+     ]
+    },
+    {
+     "amount": "$6.6 billion",
+     "label": "estimated in December 2026",
+     "source": "comp26",
+     "quote": "Property used in certain data centers; temporary exemption *** 2,615.0 3,971.0 1,866.0 2,349.0 2,649.0 2,272.0",
+     "millions": [
+      "2,615.0",
+      "3,971.0"
+     ],
+     "columns": "Value of Sales Tax Exemptions Fiscal 2027 to 2032 – In millions of dollars"
+    }
+   ]
+  },
+  "brief": {
+   "tried": [
+    {
+     "text": "Senate Bill 293, now filed, would end the break for data centers that already have it and turn down pending applications.",
+     "source": "sb293",
+     "quote": "An exemption from sales and use taxes under Section 151.359 or 151.3595, Tax Code, to which a qualifying data center or qualifying large data center project is entitled on the effective date of this Act expires on that date. ... An application submitted to the comptroller of public accounts for certification as a qualifying data center or qualifying large data center project that is pending on the effective date of this Act is considered to be denied"
+    }
+   ],
+   "ask": [
+    {
+     "to": "Comptroller",
+     "text": "How much has each certified data center saved so far, and how much of the total goes to the largest ones?"
+    },
+    {
+     "to": "Comptroller",
+     "text": "The estimate leaves out planned data centers. How much higher could the cost go if they are built?"
+    },
+    {
+     "to": "Companies",
+     "text": "Which projects would have gone to another state without the exemption, and what shows that?"
+    },
+    {
+     "to": "Comptroller",
+     "text": "Did the promised jobs and investment arrive at each certified site?"
+    }
+   ],
+   "request": [
+    {
+     "from": "Comptroller",
+     "text": "Tax saved, jobs and investment for each certified data center, by year, next to what was promised. If company details are confidential, ask for totals by size of project."
+    },
+    {
+     "from": "Comptroller",
+     "text": "The assumptions behind the latest cost estimate, including which data centers it counts."
+    }
+   ],
+   "approved": "2026-12-19"
+  }
+ },
+ {
+  "id": "nonprofit-hospital-tax-exemption",
+  "region": "us",
+  "title": "Nonprofit hospitals get billions in tax breaks under a standard auditors call vague",
+  "summary": "Nonprofit hospitals pay no income tax and get other tax breaks in return for helping their communities. Federal law does not say how much help is enough, and the IRS relies on a list of factors from 1969.",
+  "themes": [
+   "tax",
+   "health"
+  ],
+  "known_since": 2020,
+  "status": {
+   "label": "open",
+   "text": "GAO asked Congress in 2020 to spell out what counts as enough community benefit. GAO still lists that as open. A 2025 House bill would set a spending minimum, and a House committee approved a reporting bill in July 2026. We found no full House vote on either.",
+   "as_of": "2026-12-19",
+   "source": "gao",
+   "quote": "Congress should consider specifying in the IRC what services and activities it considers sufficient community benefit. (Matter for Consideration 1) Open"
+  },
+  "mechanism": "To keep its exemption, a hospital has to show that it benefits its community. The IRS weighs factors such as running an emergency room open to all, which taxed hospitals commonly do too. Hospitals must also have a financial aid policy and study local health needs. But no federal rule sets a minimum amount of free care or other community spending.",
+  "claims": [
+   {
+    "text": "The current test dates from a 1969 IRS ruling, which dropped an earlier requirement to provide charity care.",
+    "source": "crs",
+    "quote": "Its 1969 ruling initiated the community benefit standard, while dropping a previous requirement to provide charity care."
+   },
+   {
+    "text": "The Treasury’s inspector general found the standard too vague for hospitals or the IRS to tell whether a hospital has earned its exemption.",
+    "source": "tigta",
+    "quote": "the vague definition of community benefit makes it difficult for both hospitals and the IRS to determine if hospitals are providing sufficient community benefits to justify their tax exemption."
+   },
+   {
+    "text": "The IRS cannot tell hospitals which community benefit activities they must do.",
+    "source": "gao",
+    "quote": "IRS does not have authority to specify activities hospitals must undertake and makes determinations based on facts and circumstances."
+   },
+   {
+    "text": "GAO found 30 hospitals that reported spending nothing on community benefits in 2016.",
+    "source": "gao",
+    "quote": "GAO's analysis of IRS data identified 30 hospitals that reported no spending on community benefits in 2016, indicating potential noncompliance with providing community benefits."
+   },
+   {
+    "text": "After the IRS narrowed its hospital reviews in 2022, the number it sent on for a full examination fell 98 percent by 2024.",
+    "source": "tigta",
+    "quote": "In April 2022, the IRS revised the scope of its CBARs to focus solely on the PPACA’s statutorily required community benefit standard. As a result, examination referrals dropped 98 percent from Fiscal Years 2022 through 2024."
+   },
+   {
+    "text": "On July 1, 2026, the House tax committee voted 25 to 15 to approve a bill requiring hospitals to report more. It would not set a minimum.",
+    "source": "st9504",
+    "quote": "Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 25 - 15."
+   },
+   {
+    "text": "A peer-reviewed study of 2011 to 2018 compared what hospitals gave, beyond what for-profit hospitals give, with their tax breaks. It found 86% did not give more in charity care than their tax break was worth. Counting all community benefits, 38.5% did not.",
+    "source": "zare",
+    "quote": "A total of 38.5% of non-profit hospitals did not provide more community benefit and 86% did not provide more charity care than the value of their tax exemption.",
+    "columns": "over the 2011 to 2018 period"
+   }
+  ],
+  "cost": {
+   "amount": "$37.4 billion",
+   "label": "in tax benefits for 2021, as estimated by academic researchers. Of that, $17 billion was federal and $20.4 billion was state and local. This is the value of the tax breaks, not an amount wasted.",
+   "source": "crs",
+   "quote": "An estimate by academic researchers for all four benefits for 2021 indicated the following total benefits ... These total $17 billion. The authors also indicate that adding benefits of state and local tax exemptions for income, sales, and property resulted in additional state and local benefits of $20.4 billion, for a total benefit to hospitals of $37.4 billion."
+  },
+  "counterargument": {
+   "text": "Hospitals help in ways that charity care does not count, such as training doctors and treating Medicaid patients at a loss. In the same study, most hospitals gave more in total community benefits than their tax break was worth. A strict minimum could hurt hospitals that serve poor or rural areas and have little money to spare.",
+   "source": "crs",
+   "quote": "Some stakeholders express concerns that minimum standards will cause safety-net hospitals (hospitals that serve low-income, uninsured, and vulnerable patients) and hospitals in underserved communities to fail."
+  },
+  "fixes": [
+   {
+    "text": "Write into law which services count as community benefit.",
+    "source": "gao",
+    "quote": "Congress should consider specifying in the IRC what services and activities it considers sufficient community benefit."
+   },
+   {
+    "text": "Set a minimum. A 2025 House bill would require spending worth at least 100 percent of a hospital’s tax breaks on free care, training, research and facilities.",
+    "source": "hr3019",
+    "quote": "the term `expenditure threshold' means 100 percent of the value of the Federal, State, and local tax exemptions of the hospital organization for the taxable year."
+   },
+   {
+    "text": "Follow Texas. One way hospitals can meet its law is to spend five percent of patient revenue on community benefits, including four percent on care for people who can’t pay.",
+    "source": "tx",
+    "quote": "charity care and community benefits are provided in a combined amount equal to at least five percent of the hospital's or hospital system's net patient revenue, provided that charity care and government-sponsored indigent health care are provided in an amount equal to at least four percent of net patient revenue."
+   },
+   {
+    "text": "Limit any minimum to hospitals that can afford it, to protect those serving poor areas.",
+    "source": "crs",
+    "quote": "To protect these hospitals, minimum standards could apply only to hospitals with sufficient profits to cover them."
+   },
+   {
+    "text": "Make hospitals report more. A 2026 House bill would have them report the cost of the financial aid they give and how many applications they receive.",
+    "source": "jct",
+    "quote": "the value, at cost, of the financial assistance provided during the taxable year pursuant to the organization’s financial assistance policy"
+   }
+  ],
+  "who_can_fix": [
+   "Congress: House Ways and Means and Senate Finance committees",
+   "Treasury Department and IRS, for reporting and reviews",
+   "State legislatures, for state and local tax breaks"
+  ],
+  "law": [
+   {
+    "cite": "26 U.S.C. 501(r)",
+    "url": "https://www.law.cornell.edu/uscode/text/26/501",
+    "what": "Extra rules for tax-exempt hospitals"
+   }
+  ],
+  "confidence": {
+   "level": "high",
+   "why": "GAO and the Treasury’s inspector general agree that the standard is unclear. Whether hospitals give enough is debated, and the answer depends on what is counted. Studies also disagree on whether nonprofit hospitals give more charity care than for-profit ones."
+  },
+  "sources": {
+   "tigta": {
+    "title": "Vague and Outdated Guidance Creates Challenges for Tax-Exempt Hospital Oversight (2025-100-019)",
+    "publisher": "Treasury Inspector General for Tax Administration",
+    "date": "2025-05-15",
+    "url": "https://www.tigta.gov/sites/default/files/reports/2025-05/2025100019fr.pdf"
+   },
+   "gao": {
+    "title": "Tax Administration: Opportunities Exist to Improve Oversight of Hospitals’ Tax-Exempt Status (GAO-20-679)",
+    "publisher": "GAO",
+    "date": "2020-09-17",
+    "url": "https://www.gao.gov/products/gao-20-679"
+   },
+   "crs": {
+    "title": "Nonprofit Hospitals, Tax Benefits, and Charity Care (IF13192)",
+    "publisher": "Congressional Research Service, via EveryCRSReport",
+    "date": "2026-03-30",
+    "url": "https://www.everycrsreport.com/reports/IF13192.html"
+   },
+   "zare": {
+    "title": "Comparing the value of community benefit and tax-exemption in non-profit hospitals",
+    "publisher": "Health Services Research",
+    "date": "2021-05-09",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33966271/",
+    "text_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=33966271&rettype=abstract&retmode=text"
+   },
+   "hr3019": {
+    "title": "H.R. 3019, Holding Nonprofit Hospitals Accountable Act, as introduced",
+    "publisher": "U.S. House, Government Publishing Office",
+    "date": "2025-04-24",
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr3019ih/html/BILLS-119hr3019ih.htm"
+   },
+   "jct": {
+    "title": "Description of H.R. 9504, the Tax Exempt Hospital Transparency Act",
+    "publisher": "Joint Committee on Taxation",
+    "date": "2026-06-29",
+    "url": "https://waysandmeans.house.gov/wp-content/uploads/2026/06/JCT-Description-of-HR-9504.pdf"
+   },
+   "st9504": {
+    "title": "H.R. 9504 bill status",
+    "publisher": "Congress.gov, via Government Publishing Office",
+    "date": "2026-07-01",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/9504",
+    "text_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9504.xml"
+   },
+   "tx": {
+    "title": "Texas Health and Safety Code, Chapter 311",
+    "publisher": "Texas Legislature",
+    "date": "2026-12-19",
+    "url": "https://tcss.legis.texas.gov/resources/HS/htm/HS.311.htm"
+   }
+  },
+  "needs_review": [],
+  "approved": "2026-12-19",
+  "short": "Nonprofit hospital tax breaks"
+ },
+ {
+  "id": "nonprofit-contractor-pay-and-leases",
+  "region": "us",
+  "title": "Limits on taxpayer-funded nonprofit pay depend on which agency writes the check",
+  "summary": "Many nonprofits run public services with government money. Some federal grants cap the pay that money can cover, and others ask only that it be reasonable. Audits have also found public money paying improper rent to landlords tied to the nonprofit.",
+  "themes": [
+   "spending"
+  ],
+  "known_since": 2020,
+  "status": {
+   "label": "open",
+   "text": "The White House budget office proposed new grant rules in May 2026. Congress has blocked them from being finalized until March 19, 2027.",
+   "as_of": "2026-12-19",
+   "source": "cr",
+   "quote": "in section 157, by striking ``December 11, 2026'' each place it appears and inserting ``March 19, 2027''"
+  },
+  "mechanism": "Nonprofits that win grants can charge part of their executives’ pay and their rent to the government. The general federal rule asks whether pay is reasonable, and Congress adds dollar limits only for some programs. Rent paid to a related landlord is limited, but someone has to notice the connection. Problems often come out in audits, years after the money is spent.",
+  "claims": [
+   {
+    "text": "The general rule for federal grants is that pay must be reasonable.",
+    "source": "cfr",
+    "quote": "Is reasonable for the services rendered and conforms to the established written policy of the recipient or subrecipient consistently applied to both Federal and non-Federal activities"
+   },
+   {
+    "text": "The 2026 law funding the health department limits salary paid through its grants. It does not mention bonuses.",
+    "source": "pl",
+    "quote": "None of the funds appropriated in this title shall be used to pay the salary of an individual, through a grant or other extramural mechanism, at a rate in excess of Executive Level II"
+   },
+   {
+    "text": "The same law covers both salary and bonuses for Labor Department job training grants.",
+    "source": "pl",
+    "quote": "to pay the salary and bonuses of an individual, either as direct costs or indirect costs, at a rate in excess of Executive Level II."
+   },
+   {
+    "text": "Justice Department grants have their own limit. On awards over $250,000, salary plus cash bonuses cannot pass 110 percent of top federal career pay.",
+    "source": "ojp",
+    "quote": "With respect to any award of more than $250,000 made under a NOFO, a recipient may not use federal funds to pay total cash compensation (salary plus cash bonuses) to any employee of the recipient at a rate that exceeds 110 percent of the maximum annual salary payable to a member of the federal government's Senior Executive Service (SES)"
+   },
+   {
+    "text": "In 2020, federal auditors told one shelter operator to repay $10,529,446 in direct costs, $1,246,973 in related overhead and $1,354,429 in executive pay.",
+    "source": "oig",
+    "quote": "refund to the Federal Government $10,529,446 in unallowable direct costs and $1,246,973 in associated indirect costs; (2) refund to the Federal Government $1,354,429 in unallowable executive compensation"
+   },
+   {
+    "text": "In 2021, a federal appeals board upheld the government’s refusal to cover costs from another operator. They included $851,756.35 in excess executive pay and $8,111,360.35 in rent to related landlords.",
+    "source": "dab",
+    "quote": "disallowances of $851,756.35 in excess executive compensation, $217,500 in depreciation costs on related-party leases, $8,111,360.35 (of $10,070,736 disallowed) for related-party lease costs"
+   },
+   {
+    "text": "New York City investigators found some shelter executives received more than $700,000 a year from the nonprofits and related groups, paid largely or partly by the city.",
+    "source": "doi",
+    "quote": "DOI identified multiple shelter executives who received more than $500,000 per year, and in some cases, more than $700,000 per year, from providers and related organizations. Executive compensation in these cases is funded either largely or in part through City funds."
+   },
+   {
+    "text": "The yearly audits that many grant recipients must get do not reach everyone.",
+    "source": "gao",
+    "quote": "While single audits are an important component of oversight, they do not cover all recipients of federal funds, all federal programs, or all funding types."
+   },
+   {
+    "text": "Congress first barred the budget office from finalizing its new grant rules in a September 2026 funding law. A December law moved the end date to March 2027.",
+    "source": "cr1",
+    "quote": "which was published in the Federal Register on May 29, 2026, or a substantially similar rule, shall not be issued or finalized"
+   },
+   {
+    "text": "New York State’s pay limit is gone. A 2024 state notice says the order behind it was discontinued.",
+    "source": "nyreg",
+    "quote": "As EO 38 has been discontinued, the purpose of this rule is to repeal regulations implementing EO 38."
+   }
+  ],
+  "counterargument": {
+   "text": "Nonprofits run services governments depend on, and large ones need skilled managers. Strict caps can be hard to run. New York State set a $199,000 limit on pay covered by state money, and later dropped it. These cases also show that audits can catch misuse.",
+   "source": "eo",
+   "quote": "shall not be provided for compensation paid or given to any executive by such provider in an amount greater than $199,000 per annum"
+  },
+  "fixes": [
+   {
+    "text": "Use one pay limit for all federal grants to nonprofits, covering both salary and bonuses, as Labor’s job training grants and Justice’s larger grants do. Nonprofits could still pay more from private money."
+   },
+   {
+    "text": "Require nonprofits to report each year how much of their top executives’ pay comes from public money. New York City’s investigators found this was often unclear.",
+    "source": "doi",
+    "quote": "because shelter providers are not required to consistently report how much of their executives’ total compensation is funded by the City, it often was not clear what percentage of these compensation packages have been publicly-funded"
+   },
+   {
+    "text": "Require nonprofits to tell the agency about any lease with a related landlord before they charge rent to a grant."
+   }
+  ],
+  "who_can_fix": [
+   "Congress: House and Senate Appropriations committees",
+   "White House Office of Management and Budget, which writes the grant rules",
+   "States and cities, for their own contracts"
+  ],
+  "law": [
+   {
+    "cite": "2 CFR 200.430",
+    "url": "https://www.law.cornell.edu/cfr/text/2/200.430",
+    "what": "Pay that can be charged to federal grants"
+   },
+   {
+    "cite": "2 CFR 200.465",
+    "url": "https://www.law.cornell.edu/cfr/text/2/200.465",
+    "what": "Rent that can be charged, including to related landlords"
+   }
+  ],
+  "confidence": {
+   "level": "medium",
+   "why": "The rules and the audit findings are official. But the audits cover a small number of shelter operators, and they do not show how common the problem is among nonprofits in general."
+  },
+  "sources": {
+   "cfr": {
+    "title": "2 CFR 200.430, Compensation for personal services",
+    "publisher": "Code of Federal Regulations, via Cornell Law School",
+    "date": "2026-12-19",
+    "url": "https://www.law.cornell.edu/cfr/text/2/200.430"
+   },
+   "pl": {
+    "title": "Consolidated Appropriations Act, 2026 (Public Law 119-75)",
+    "publisher": "U.S. Congress, Government Publishing Office",
+    "date": "2026-02-03",
+    "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ75/html/PLAW-119publ75.htm"
+   },
+   "oig": {
+    "title": "Audit of a grantee in the Unaccompanied Alien Children Program (A-06-17-07004)",
+    "publisher": "HHS Office of Inspector General",
+    "date": "2020-09-16",
+    "url": "https://oig.hhs.gov/reports/all/2020/southwest-key-programs-failed-to-protect-federal-funds-intended-for-the-care-and-placement-of-unaccompanied-alien-children"
+   },
+   "dab": {
+    "title": "Departmental Appeals Board Decision No. 3055",
+    "publisher": "U.S. Department of Health and Human Services",
+    "date": "2021-12-30",
+    "url": "https://www.hhs.gov/about/agencies/dab/decisions/board-decisions/2021/board-dab-3055/index.html"
+   },
+   "doi": {
+    "title": "Examination of compliance risks at city-funded homeless shelter providers",
+    "publisher": "New York City Department of Investigation",
+    "date": "2024-10-17",
+    "url": "https://www.nyc.gov/assets/doi/press-releases/2024/October/39DHSRptRelease10.17.2024.pdf"
+   },
+   "gao": {
+    "title": "Grants Management: Recent Guidance Could Enhance Subaward Oversight (GAO-25-107315)",
+    "publisher": "GAO",
+    "date": "2025-03-26",
+    "url": "https://files.gao.gov/reports/GAO-25-107315/index.html"
+   },
+   "cr1": {
+    "title": "H.R. 6500, Continuing Appropriations and Extensions Act, 2027 (Public Law 119-103)",
+    "publisher": "U.S. Congress, Government Publishing Office",
+    "date": "2026-09-02",
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr6500enr/html/BILLS-119hr6500enr.htm"
+   },
+   "cr": {
+    "title": "H.R. 1520, December 2026 funding law (Public Law 119-163)",
+    "publisher": "U.S. Congress, Government Publishing Office",
+    "date": "2026-12-12",
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr1520enr/html/BILLS-119hr1520enr.htm"
+   },
+   "eo": {
+    "title": "9 NYCRR 8.38, Executive Order 38",
+    "publisher": "New York State, via Cornell Law School",
+    "date": "2012-01-18",
+    "url": "https://www.law.cornell.edu/regulations/new-york/9-NYCRR-8.38"
+   },
+   "nyreg": {
+    "title": "New York State Register, October 16, 2024",
+    "publisher": "New York Department of State",
+    "date": "2024-10-16",
+    "url": "https://dos.ny.gov/system/files/documents/2024/10/101624.pdf"
+   },
+   "ojp": {
+    "title": "OJP Grant Application Resource Guide",
+    "publisher": "U.S. Department of Justice, Office of Justice Programs",
+    "date": "2026-12-19",
+    "url": "https://www.ojp.gov/funding/apply/ojp-grant-application-resource-guide"
+   }
+  },
+  "needs_review": [],
+  "approved": "2026-12-19",
+  "short": "Pay limits at nonprofit contractors"
+ },
+ {
+  "id": "medicare-relative-values",
+  "title": "Medicare sets doctors’ pay using surveys from the doctors being paid",
+  "summary": "Medicare’s prices for physician services lean on recommendations from a committee of medical specialty societies, based on surveys of clinicians who may have conflicts of interest. GAO asked for independent input and better documentation in 2015, and neither recommendation has been fully carried out.",
+  "themes": [
+   "spending",
+   "health"
+  ],
+  "known_since": 2015,
+  "status": {
+   "label": "partly-fixed",
+   "text": "Medicare began applying an efficiency adjustment in 2026, but two of GAO’s 2015 recommendations are still not fully implemented.",
+   "as_of": "2026-12-19",
+   "source": "gao27",
+   "quote": "However, CMS has not fully implemented two of the recommendations in GAO’s 2015 report."
+  },
+  "mechanism": "Each service has a relative value that is meant to reflect the resources it takes, and that value drives the Medicare payment. The people with the best information about a service are often the people paid for it. If a survey overstates the work involved, the price is too high, and because other payers copy Medicare’s rates, the error can spread beyond Medicare.",
+  "claims": [
+   {
+    "text": "In 2024, Medicare relied on the specialty-society committee’s recommendations for 70 of the 89 services it reviewed.",
+    "source": "gao27",
+    "quote": "GAO’s analysis of agency data shows that in 2024, CMS relied on relative value recommendations from the RUC for 70 of the 89 services it reviewed."
+   },
+   {
+    "text": "Those recommendations come from surveys of clinicians who may have conflicts of interest, which may make the values inaccurate.",
+    "source": "gao27",
+    "quote": "RUC recommendations are based on surveys of clinicians who may have conflicts of interest, which may lead to inaccurate relative values."
+   },
+   {
+    "text": "Inaccurate values can push providers to deliver too much or too little of a service, which can lead to unnecessarily high spending.",
+    "source": "gao27",
+    "quote": "payment rates based on inaccurate values can create distorted incentives for providers to over or underprovide services that can lead to unnecessarily high spending."
+   },
+   {
+    "text": "Medicare agreed with GAO’s earlier recommendations for independent input and better documentation.",
+    "source": "gao27",
+    "quote": "Second, GAO recommended that CMS better document the process and methods the agency uses to set relative values for specific services to ensure consistent reviews and establish accurate relative values. CMS agreed with these recommendations."
+   }
+  ],
+  "cost": {
+   "amount": "$94 billion",
+   "label": "in Medicare physician payments in 2024 depend on these values. This is the total priced this way, not the amount overpaid, which GAO did not estimate.",
+   "source": "gao27",
+   "quote": "Payments for Medicare physicians’ services totaled nearly $94 billion in 2024, roughly 15 percent of traditional Medicare spending."
+  },
+  "counterargument": {
+   "text": "Practicing specialists know better than anyone how long a procedure takes and how hard it is, and independent data would cost money to collect. Medicare makes the final decision, and it has already started adjusting some services for efficiency gains."
+  },
+  "fixes": [
+   {
+    "text": "Bring in data and expertise from physicians and others who are independent of the committee.",
+    "source": "gao27",
+    "quote": "GAO reiterates its 2015 recommendations that CMS incorporate data and expertise from physicians and stakeholders that are independent of the RUC into its relative value process and that CMS better document its process for establishing relative values."
+   },
+   {
+    "text": "Publish, for each service, the evidence used and the reason for the final value."
+   }
+  ],
+  "who_can_fix": [
+   "Centers for Medicare & Medicaid Services",
+   "House Ways and Means Committee",
+   "House Energy and Commerce Committee",
+   "Senate Finance Committee"
+  ],
+  "law": [
+   {
+    "cite": "42 U.S.C. 1395w-4(c)",
+    "url": "https://www.law.cornell.edu/uscode/text/42/1395w-4",
+    "what": "how relative values for physician services are set"
+   }
+  ],
+  "confidence": {
+   "level": "high",
+   "why": "A recent GAO report that updates its own earlier work. The dollar effect of the problem has not been measured."
+  },
+  "sources": {
+   "gao27": {
+    "title": "Medicare Payment Rates: CMS Has Not Fully Addressed Known Issues in Its Process for Valuing Clinician Services (GAO-27-108512)",
+    "publisher": "GAO",
+    "date": "2026-12-18",
+    "url": "https://www.gao.gov/products/gao-27-108512"
+   },
+   "niskanen": {
+    "title": "Public comment: Physician fee schedule proposed revisions",
+    "publisher": "Niskanen Center",
+    "kind": "think-tank",
+    "date": "2026-09-15",
+    "url": "https://www.niskanencenter.org/public-comment-physician-fee-schedule-proposed-revisions/"
+   }
+  },
+  "needs_review": [],
+  "proposals": [
+   {
+    "view": "supports",
+    "text": "Set up an independent technical panel, working alongside the existing committee, whose experts have no financial stake in the services.",
+    "source": "niskanen",
+    "quote": "independent, technical panel to provide CMS with unbiased valuation recommendations, staffed by experts without a financial stake in the services being valued. This panel would not replace the RUC"
+   }
+  ],
+  "approved": "2026-12-19",
+  "short": "How Medicare sets doctors’ pay"
+ },
+ {
+  "id": "medicare-hospital-owned-clinics",
+  "title": "Medicare often pays more for the same visit when a hospital owns the clinic",
+  "summary": "The same service can cost Medicare more in a hospital outpatient department than in an independent doctor’s office. Patients and taxpayers pay the difference, and hospitals have a reason to buy physician practices.",
+  "themes": [
+   "spending",
+   "competition",
+   "health"
+  ],
+  "known_since": 2015,
+  "status": {
+   "label": "partly-fixed",
+   "text": "Congress and Medicare have equalized some payments at off-campus departments, most recently for some imaging starting in 2027. Departments on hospital campuses can still be paid more.",
+   "as_of": "2026-12-19",
+   "source": "gao16",
+   "quote": "In order to fully implement this recommendation, Medicare payment rates for evaluation and management services should be equalized for all hospital outpatient departments, regardless of whether they are deemed on-campus or off-campus."
+  },
+  "mechanism": "Medicare uses one payment system for doctors’ offices and another, usually higher, for hospital outpatient departments. When a hospital buys a practice, the same visits can be billed as hospital services. The higher rate rewards the purchase even if nothing about the care changes.",
+  "claims": [
+   {
+    "text": "Medicare often pays more when the same service is done in a hospital outpatient department instead of a doctor’s office.",
+    "source": "gao16",
+    "quote": "Medicare often pays providers at a higher rate when the same service is performed in an HOPD rather than in a physician office."
+   },
+   {
+    "text": "From 2007 through 2013, the number of physicians consolidated with hospitals nearly doubled, from about 96,000 to 182,000.",
+    "source": "gao16",
+    "quote": "The number of vertically consolidated hospitals and physicians increased from 2007 through 2013. Specifically, the number of vertically consolidated hospitals increased from about 1,400 to 1,700, while the number of vertically consolidated physicians nearly doubled from about 96,000 to 182,000."
+   },
+   {
+    "text": "In 2013, counties with the most consolidation had a larger share of office visits in hospital departments: a median of 14.1 percent, against 4.1 percent in counties with the least.",
+    "source": "gao16",
+    "quote": "the median percentage of E/M office visits performed in HOPDs in counties with the lowest levels of vertical consolidation was 4.1 percent in 2013. In contrast, this rate was 14.1 percent for counties with the highest levels of consolidation."
+   },
+   {
+    "text": "Medicare estimates that equalizing pay for some off-campus imaging will save $260 million in 2027, including $70 million for patients.",
+    "source": "cms27",
+    "quote": "For CY 2027, the estimated savings were $260 million, with $190 million of the savings accruing to Medicare, and $70 million saved by Medicare"
+   }
+  ],
+  "cost": {
+   "amount": "$51",
+   "label": "more per visit for a mid-level office visit in 2013 when it took place in a hospital outpatient department.",
+   "source": "gao16",
+   "quote": "in 2013, the total Medicare payment rate for a mid-level E/M office visit for an established patient was $51 higher when the service was performed in an HOPD instead of a physician office."
+  },
+  "counterargument": {
+   "text": "Hospitals say their outpatient departments carry costs that a doctor’s office does not, such as regulatory requirements, staffing, and emergency and standby capacity.",
+   "source": "cms27",
+   "quote": "commenters stated that hospital outpatient departments incur costs and maintain capabilities that are not reflected in physician office payment rates, including regulatory and accreditation requirements, staffing and equipment, emergency and standby capacity, and other hospital infrastructure."
+  },
+  "fixes": [
+   {
+    "text": "Pay the same rate for office visits, and other suitable services, in both settings.",
+    "source": "gao16",
+    "quote": "Congress should consider directing the Secretary of the Department of Health and Human Services (HHS) to equalize payment rates between settings for E/M office visits—and other services that the Secretary deems appropriate—and to return the associated savings to the Medicare program."
+   },
+   {
+    "text": "Pay for standby and emergency capacity directly, so hospitals that need it, especially rural ones, don’t depend on higher clinic prices."
+   }
+  ],
+  "who_can_fix": [
+   "Congress, for departments on hospital campuses: House Ways and Means, House Energy and Commerce, and Senate Finance committees",
+   "Centers for Medicare & Medicaid Services, for some off-campus services"
+  ],
+  "law": [
+   {
+    "cite": "42 U.S.C. 1395l(t)",
+    "url": "https://www.law.cornell.edu/uscode/text/42/1395l",
+    "what": "Medicare’s payment system for hospital outpatient departments"
+   }
+  ],
+  "confidence": {
+   "level": "high",
+   "why": "GAO’s findings and Medicare’s own rule agree on the payment gap. GAO’s consolidation data ends in 2013, and it shows an association, not proof that the price gap caused the purchases."
+  },
+  "sources": {
+   "cms27": {
+    "title": "Hospital Outpatient Prospective Payment System, final rule for 2027 (91 FR 70284)",
+    "publisher": "Centers for Medicare & Medicaid Services, Federal Register",
+    "date": "2026-11-06",
+    "url": "https://www.federalregister.gov/d/2026-22739",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2026/11/06/2026-22739.txt"
+   },
+   "gao16": {
+    "title": "Medicare: Increasing Hospital-Physician Consolidation Highlights Need for Payment Reform (GAO-16-189)",
+    "publisher": "GAO",
+    "date": "2015-12-18",
+    "url": "https://www.gao.gov/products/gao-16-189"
+   },
+   "paragon": {
+    "title": "CMS Finalizes 2027 Outpatient and Physician Payment Rules",
+    "publisher": "Paragon Health Institute",
+    "kind": "think-tank",
+    "date": "2026-11-06",
+    "url": "https://paragoninstitute.org/paragon-prognosis/cms-finalizes-2027-outpatient-and-physician-payment-rules/"
+   },
+   "niskanen": {
+    "title": "CMS takes another step toward higher-value, lower-cost outpatient care",
+    "publisher": "Niskanen Center",
+    "kind": "think-tank",
+    "date": "2026-09-01",
+    "url": "https://www.niskanencenter.org/cms-takes-another-step-toward-higher-value-lower-cost-outpatient-care/"
+   }
+  },
+  "needs_review": [],
+  "proposals": [
+   {
+    "view": "supports",
+    "text": "Extend equal rates to imaging with contrast and other services commonly done in doctors’ offices.",
+    "source": "paragon",
+    "quote": "extend site-neutral rates to imaging with contrast and other services commonly furnished in physician offices."
+   },
+   {
+    "view": "supports",
+    "text": "Until Congress acts, Medicare should keep expanding equal payment under the authority it already has.",
+    "source": "niskanen",
+    "quote": "In the absence of comprehensive congressional action, CMS should continue to use its regulatory authority to expand site-neutral payment"
+   }
+  ],
+  "approved": "2026-12-19",
+  "short": "Higher prices at hospital-owned clinics"
+ },
+ {
+  "id": "flood-insurance-waits-for-collapse",
+  "title": "Federal flood insurance pays after a beach house collapses, but not to remove it first",
+  "summary": "Some oceanfront homes are certain to fall into the sea. Federal flood insurance can pay once they do, but not for tearing them down or moving them beforehand. Owners have a reason to wait, and the public pays to clean the beach.",
+  "themes": [
+   "spending",
+   "environment"
+  ],
+  "known_since": 2024,
+  "status": {
+   "label": "open",
+   "text": "A bill to allow payment before collapse, H.R. 3161, was sent to a House committee in May 2025 and has not moved since.",
+   "as_of": "2026-12-19",
+   "source": "status",
+   "quote": "Referred to the House Committee on Financial Services."
+  },
+  "mechanism": "The federal flood program covers flood damage, not slow erosion. An owner who demolishes a doomed house pays for it and gives up the claim. An owner who waits for the waves may collect up to the policy limit. When the house falls, debris spreads along public beaches.",
+  "claims": [
+   {
+    "text": "A house insured by the federal flood program cannot get a full claim until it collapses.",
+    "source": "wg",
+    "quote": "a property insured through the NFIP is not eligible for a full claim until the structure collapses."
+   },
+   {
+    "text": "The National Park Service counts 32 private houses that have collapsed on Cape Hatteras National Seashore beaches since 2020.",
+    "source": "nps",
+    "quote": "32 privately-owned houses have collapsed on Seashore beaches since 2020."
+   },
+   {
+    "text": "North Carolina’s governor and insurance commissioner say the program can make it pay for owners not to act.",
+    "source": "gov",
+    "quote": "the NFIP provides a perverse incentive to homeowners, where it can be in their financial interest to avoid taking proactive action to protect their own property and their community."
+   },
+   {
+    "text": "Federal and state taxpayers pay for cleanup. The Seashore hauled away more than 400 truckloads of debris in about two months of 2025.",
+    "source": "gov",
+    "quote": "Federal and state taxpayer dollars are then used to clean up the aftermath. Since September this year, the Cape Hatteras National Seashore has had to haul more than 400 truckloads of debris from fallen houses."
+   },
+   {
+    "text": "In 2020 images, more than 750 of about 8,777 oceanfront structures in North Carolina were at risk from erosion.",
+    "source": "wg",
+    "quote": "Based on a DCM review of 2020 imagery, over 750 of approximately 8,777 oceanfront structures were considered at risk from oceanfront erosion"
+   }
+  ],
+  "cost": {
+   "amount": "32 houses",
+   "label": "have collapsed on Cape Hatteras National Seashore beaches since 2020.",
+   "source": "nps",
+   "quote": "32 privately-owned houses have collapsed on Seashore beaches since 2020."
+  },
+  "counterargument": {
+   "text": "Congress tried this once. A 1987 law paid before collapse and was ended in 1994. Paying early can reward building in risky places, and nobody has shown that it saves the program money.",
+   "source": "wg",
+   "quote": "the Upton Jones Amendment (UJA) to the NFIP, which Congress passed in 1987. ... the program was discontinued by Congress in 1994 ... no comprehensive evaluation of the UJA outcomes has been undertaken and costs of relocation and removal have significantly increased since the 1980s and 90s."
+  },
+  "fixes": [
+   {
+    "text": "Pay for demolition or relocation once a state or local authority condemns the house, up to $250,000, with nothing for contents and no later flood coverage for that house.",
+    "source": "bill",
+    "quote": "the amount paid under a flood insurance contract in connection with any claim under this subsection may not exceed the lesser of-- ``(i) the amount of coverage under the flood insurance contract for the structure; or ``(ii) $250,000."
+   },
+   {
+    "text": "Require any early payments to cost the program nothing extra.",
+    "source": "wg",
+    "quote": "Ensure that claims under this program are revenue neutral or provide net cost savings to the NFIP."
+   },
+   {
+    "text": "Tell buyers about erosion history before they purchase.",
+    "source": "wg",
+    "quote": "Consider additional disclosure requirements so that potential property owners are informed about property history and risks."
+   }
+  ],
+  "who_can_fix": [
+   "Congress: House Financial Services and Senate Banking committees",
+   "FEMA, which says it needs a change in law",
+   "States, through disclosure and removal rules"
+  ],
+  "law": [
+   {
+    "cite": "42 U.S.C. 4013",
+    "url": "https://www.law.cornell.edu/uscode/text/42/4013",
+    "what": "What federal flood insurance covers"
+   }
+  ],
+  "confidence": {
+   "level": "medium",
+   "why": "The payment rule, the collapses and the cleanup are well documented. How much early payment would save or cost is not known, and the evidence here comes mostly from one state."
+  },
+  "sources": {
+   "wg": {
+    "title": "Managing Threatened Oceanfront Structures: Ideas from an Interagency Work Group",
+    "publisher": "N.C. Department of Environmental Quality and National Park Service",
+    "date": "2024-08-26",
+    "url": "https://deq.nc.gov/managing-threatened-oceanfront-structures-ideas-interagency-work-group/open"
+   },
+   "nps": {
+    "title": "Threatened Oceanfront Structures",
+    "publisher": "National Park Service, Cape Hatteras National Seashore",
+    "date": "2026-12-19",
+    "url": "https://www.nps.gov/caha/learn/news/threatened-oceanfront-structures.htm"
+   },
+   "gov": {
+    "title": "Letter to the House Financial Services Committee on H.R. 3161",
+    "publisher": "Governor and Insurance Commissioner of North Carolina",
+    "date": "2025-11-14",
+    "url": "https://governor.nc.gov/november-14-2025-letter-governor-stein-house-financial-services-committee/open"
+   },
+   "bill": {
+    "title": "H.R. 3161, Preventing Environmental Hazards Act of 2025, as introduced",
+    "publisher": "U.S. Congress, Government Publishing Office",
+    "date": "2025-05-01",
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr3161ih/html/BILLS-119hr3161ih.htm"
+   },
+   "status": {
+    "title": "H.R. 3161 bill status",
+    "publisher": "U.S. Congress, Government Publishing Office",
+    "date": "2025-05-01",
+    "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3161.xml"
+   },
+   "npr": {
+    "title": "People’s houses are collapsing into the ocean. FEMA gives them no other option",
+    "publisher": "NPR",
+    "kind": "journalism",
+    "date": "2026-09-17",
+    "url": "https://www.wxxinews.org/npr-news/2026-09-17/peoples-houses-are-collapsing-into-the-ocean-fema-gives-them-no-other-option"
+   }
+  },
+  "reporting": [
+   {
+    "text": "NPR used FEMA records to show that more than 400 homes in 27 states were demolished or moved under the earlier law, and reported concerns that some owners still waited.",
+    "source": "npr",
+    "quote": "More than 400 homes in 27 states were demolished or moved under the policy. ... some property owners were purposely waiting to remove their houses."
+   }
+  ],
+  "needs_review": [],
+  "approved": "2026-12-19",
+  "short": "Flood insurance for collapsing beach houses"
+ },
+ {
+  "id": "federal-well-cleanup-bonds",
+  "title": "Cleanup deposits for oil and gas wells on federal land could drop back to 1950s and 1960s levels",
+  "summary": "Operators post bonds so that taxpayers don’t pay to clean up abandoned wells. The minimums were raised in 2024 after GAO found most bonds too small, and the Bureau of Land Management has now proposed going back to the old amounts.",
+  "themes": [
+   "environment",
+   "spending"
+  ],
+  "known_since": 2019,
+  "status": {
+   "label": "at-risk",
+   "text": "The higher minimums are still in the rules, but existing bonds do not have to meet them until June 22, 2027. The proposal to cut them was published on June 24, 2026, and comments closed on August 24, 2026. We found no final rule in the Federal Register.",
+   "as_of": "2026-12-19",
+   "source": "blm26",
+   "quote": "Send your comments on this proposed rule to the BLM on or before August 24, 2026."
+  },
+  "mechanism": "A bond works like a security deposit: if the operator walks away, the government uses it to plug the well and restore the land. When the bond is much smaller than the cleanup bill, walking away can be cheaper than cleaning up, and the public pays the difference.",
+  "claims": [
+   {
+    "text": "GAO found that 84 percent of the bonds it could link to wells were likely too low to clean up all the wells they cover.",
+    "source": "gao19",
+    "quote": "GAO's analysis indicates that most bonds (84 percent) that are linked to wells in BLM data are likely too low to reclaim all the wells they cover."
+   },
+   {
+    "text": "The old minimums had not been adjusted for inflation since the 1950s and 1960s.",
+    "source": "gao19",
+    "quote": "Bonds generally do not reflect reclamation costs because most bonds are set at their regulatory minimum values, and these minimums have not been adjusted since the 1950s and 1960s to account for inflation"
+   },
+   {
+    "text": "After GAO’s report, the bureau published a rule raising the minimums on April 23, 2024.",
+    "source": "blm25",
+    "quote": "The BLM published a final rule on April 23, 2024 (89 FR 30916) that, among other topics, updated bonding requirements for Federal onshore oil and gas operations, including increases to the minimum bond amounts"
+   },
+   {
+    "text": "The minimums are now $150,000 for one lease and $500,000 for all of an operator’s leases in a state.",
+    "source": "blm26",
+    "quote": "The minimum bond amounts are currently $150,000 for individual lease bonds, and $500,000 for statewide bonds."
+   },
+   {
+    "text": "Operators have until June 22, 2027 to bring existing statewide bonds up to the new minimum. The bureau moved the deadline back a year.",
+    "source": "blm25",
+    "quote": "This rule extends that deadline to June 22, 2027, aligning it with the phase-in date for individual lease bonds."
+   },
+   {
+    "text": "The Bureau of Land Management proposes returning to $10,000 and $25,000.",
+    "source": "blm26",
+    "quote": "The BLM is proposing to reduce the minimum oil and gas bond amounts back to the prior values of $10,000 for individual lease bonds and $25,000 for statewide bonds."
+   },
+   {
+    "text": "The bureau’s own notice says lower bonds could delay the cleanup of orphaned wells.",
+    "source": "blm26",
+    "quote": "reducing the minimum bonding amounts could delay reclamation of orphaned wells by an estimated 1,440 to 2,400 days annually, leading to nonmonetized environmental costs such as postponed improvements in soil stability, water quality, and habitat recovery."
+   }
+  ],
+  "cost": {
+   "amount": "$46 million",
+   "label": "in potential cleanup costs for orphaned and at-risk wells, as identified by bureau offices in 2018.",
+   "source": "gao19",
+   "quote": "BLM offices identified to GAO about $46 million in estimated potential reclamation costs associated with orphaned wells and with inactive wells that officials deemed to be at risk of becoming orphaned in 2018."
+  },
+  "counterargument": {
+   "text": "The bureau says the higher amounts are out of reach for many small operators and discourage production, and that it can still require larger bonds from companies that look risky.",
+   "source": "blm26",
+   "quote": "Many small operators may not have the necessary creditworthiness to obtain bonds at reasonable rates, making it difficult for them to secure the necessary bonds were they to remain at the higher rates."
+  },
+  "fixes": [
+   {
+    "text": "Keep minimum bonds close to expected cleanup costs, and account for inflation and the number and type of wells.",
+    "source": "gao19",
+    "quote": "The Director of BLM should take steps to adjust bond levels to more closely reflect expected reclamation costs, such as by increasing regulatory minimums to reflect inflation and incorporating consideration of the number of wells on each bond and their characteristics."
+   },
+   {
+    "text": "Give the bureau authority to collect cleanup money from operators.",
+    "source": "gao19",
+    "quote": "Congress should consider giving BLM the authority to obtain funds from operators to reclaim orphaned wells, and requiring BLM to implement a mechanism to obtain sufficient funds from operators for reclaiming orphaned wells."
+   },
+   {
+    "text": "To help small operators, phase in higher bonds or let them pay in over time instead of lowering the minimum for everyone."
+   }
+  ],
+  "who_can_fix": [
+   "Bureau of Land Management, Department of the Interior",
+   "House Natural Resources Committee",
+   "Senate Energy and Natural Resources Committee"
+  ],
+  "law": [
+   {
+    "cite": "30 U.S.C. 226(g)",
+    "url": "https://www.law.cornell.edu/uscode/text/30/226",
+    "what": "requires an adequate bond before work begins on a lease"
+   },
+   {
+    "cite": "43 CFR 3104.1",
+    "url": "https://www.ecfr.gov/current/title-43/section-3104.1",
+    "what": "sets the minimum bond amounts"
+   }
+  ],
+  "confidence": {
+   "level": "high",
+   "why": "Based on GAO’s audit and the bureau’s own proposal. The cost figure is from 2018 and may be out of date."
+  },
+  "sources": {
+   "blm26": {
+    "title": "Oil and Gas Leasing, proposed rule (91 FR 38084)",
+    "publisher": "Bureau of Land Management, Federal Register",
+    "date": "2026-06-24",
+    "url": "https://www.federalregister.gov/documents/2026/06/24/2026-12734/oil-and-gas-leasing",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2026/06/24/2026-12734.txt"
+   },
+   "gao19": {
+    "title": "Oil and Gas: Bureau of Land Management Should Address Risks from Insufficient Bonds to Reclaim Wells (GAO-19-615)",
+    "publisher": "GAO",
+    "date": "2019-09-18",
+    "url": "https://www.gao.gov/products/gao-19-615"
+   },
+   "blm25": {
+    "title": "Federal Onshore Oil and Gas Statewide Bonds; Extension of Phase-In Deadline (90 FR 59069)",
+    "publisher": "Bureau of Land Management, Federal Register",
+    "date": "2025-12-18",
+    "url": "https://www.federalregister.gov/d/2025-23228",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2025/12/18/2025-23228.txt"
+   },
+   "tcs": {
+    "title": "Modernized Oil and Gas Bonding Protects American Taxpayers",
+    "publisher": "Taxpayers for Common Sense",
+    "kind": "think-tank",
+    "date": "2026-07-28",
+    "url": "https://www.taxpayer.net/energy-natural-resources/modernized-oil-and-gas-bonding-protects-american-taxpayers/"
+   },
+   "propublica": {
+    "title": "New Federal Rule Won’t Cover the Full Cost of Oil Well Cleanup, by Mark Olalde and Nick Bowlin",
+    "publisher": "ProPublica and Capital & Main",
+    "kind": "journalism",
+    "date": "2024-04-22",
+    "url": "https://www.propublica.org/article/oil-companies-must-set-aside-more-money-to-plug-wells-a-new-rule-says-but-it-wont-be-enough"
+   }
+  },
+  "needs_review": [],
+  "proposals": [
+   {
+    "view": "supports",
+    "text": "Keep the higher minimums. By its own estimate, lower ones could expose taxpayers to $6.2 billion in future cleanup costs.",
+    "source": "tcs",
+    "quote": "These laxer requirements could leave taxpayers exposed to an estimated $6.2 billion in future cleanup liabilities if operators fail to meet their reclamation obligations."
+   }
+  ],
+  "reporting": [
+   {
+    "text": "Reporters who reviewed agency data found that, over five years, oil companies ignored the bureau’s demands for bigger bonds more than 40 percent of the time.",
+    "source": "propublica",
+    "quote": "over the most recent five-year period, oil companies ignored the Bureau of Land Management’s demands to increase their bonds more than 40% of the time, a ProPublica and Capital & Main review of agency data found."
+   }
+  ],
+  "approved": "2026-12-19",
+  "short": "Oil and gas well cleanup"
+ },
+ {
+  "id": "donor-advised-funds-no-deadline",
+  "region": "us",
+  "title": "Donors get a tax break right away for money that charities may not see for years",
+  "summary": "A donor can put money in a donor-advised fund, deduct it now, and decide later which charities get it. Federal law sets no deadline for passing the money on. Private foundations do have a yearly minimum.",
+  "themes": [
+   "tax"
+  ],
+  "known_since": 2012,
+  "status": {
+   "label": "open",
+   "text": "A 2021 Senate bill would have taxed money left in these funds too long. It did not become law, and we found no law since then that sets a deadline.",
+   "as_of": "2026-12-19"
+  },
+  "mechanism": "A donor-advised fund is an account at a charity, often one set up by a financial firm. The donor takes the deduction when the money goes in. The charity legally owns the money but usually follows the donor’s advice on when and where to give it. The money can stay invested, tax free, for as long as the donor and the charity like.",
+  "claims": [
+   {
+    "text": "Private foundations have to pay out a minimum each year. Donor-advised funds do not.",
+    "source": "crs20",
+    "quote": "foundations and certain supporting organizations have minimum payout requirements, while DAFs do not."
+   },
+   {
+    "text": "That means people may be getting deductions for money that is not yet doing charitable work.",
+    "source": "crs12",
+    "quote": "Thus, taxpayers may be claiming tax deductions for donated funds that are not immediately serving charitable purposes."
+   },
+   {
+    "text": "A charity’s average can hide idle accounts. Among charities running a single such account in 2008, more than 70% paid out less than 5%, and 53% made no grants.",
+    "source": "crs12",
+    "quote": "sponsoring organizations that reportedly maintained only one DAF account in 2008 are analyzed separately. Although the average payout rate was over 10%, more than 70% of DAF sponsoring organizations with a single DAF account paid out less than 5%, and 53% had no grants."
+   },
+   {
+    "text": "In fiscal year 2020 there were more than 1.005 million of these accounts, holding $159.83 billion.",
+    "source": "crs22",
+    "quote": "more than 1.005 million individual DAFs, with contributions of $47.85 billion, assets of $159.83 billion"
+   }
+  ],
+  "counterargument": {
+   "text": "Most accounts do give. In a large 2024 study, 78% made at least one grant over three years, and the average yearly payout was 18%, well above the 5% foundations must meet. Some donors use the accounts to save for a large gift. A strict minimum could also become the amount people aim for.",
+   "source": "study",
+   "quote": "78% of all DAFs made at least one grant. b. The median payout for all accounts was 9%; the median for all accounts that made grants (that is, removing inactive accounts) was 15%. c. The mean (average) payout rate for all DAF accounts was 18%."
+  },
+  "fixes": [
+   {
+    "text": "Set a minimum payout or a deadline for each account. A minimum for the whole charity would miss the idle ones.",
+    "source": "crs12",
+    "quote": "This suggests that a minimum payout rate for sponsors would not be effective; an effective minimum payout requirement would need to be applied to individual DAF accounts."
+   },
+   {
+    "text": "Tax money that stays too long. The 2021 bill would have charged the charity 50 percent of what was left after the deadline.",
+    "source": "ace",
+    "quote": "there is hereby imposed a tax equal to 50 percent of so much of the portion of such contribution (and any earnings attributable thereto) as has not been distributed"
+   },
+   {
+    "text": "Have charities report how many accounts made no grants, so the public can see the size of the problem."
+   }
+  ],
+  "who_can_fix": [
+   "Congress: House Ways and Means and Senate Finance committees",
+   "Treasury Department and IRS, for reporting"
+  ],
+  "law": [
+   {
+    "cite": "26 U.S.C. 4942",
+    "url": "https://www.law.cornell.edu/uscode/text/26/4942",
+    "what": "The yearly minimum for private foundations"
+   },
+   {
+    "cite": "26 U.S.C. 4966",
+    "url": "https://www.law.cornell.edu/uscode/text/26/4966",
+    "what": "Tax on improper payments from donor-advised funds"
+   }
+  ],
+  "confidence": {
+   "level": "medium",
+   "why": "The missing deadline is clear in law. How much money sits idle is less clear. The official account figures are old, and the newer study is not official. Its data was volunteered by the funds, and many of its idle accounts were new."
+  },
+  "sources": {
+   "crs12": {
+    "title": "An Analysis of Charitable Giving and Donor Advised Funds (R42595)",
+    "publisher": "Congressional Research Service, via EveryCRSReport",
+    "date": "2012-07-11",
+    "url": "https://www.everycrsreport.com/reports/R42595.html"
+   },
+   "crs20": {
+    "title": "Tax Issues Relating to Charitable Contributions and Organizations (R45922)",
+    "publisher": "Congressional Research Service, via EveryCRSReport",
+    "date": "2020-08-04",
+    "url": "https://www.everycrsreport.com/reports/R45922.html"
+   },
+   "crs22": {
+    "title": "Donor-Advised Funds (DAFs): Proposed Legislation (IF12126)",
+    "publisher": "Congressional Research Service, via EveryCRSReport",
+    "date": "2022-06-03",
+    "url": "https://www.everycrsreport.com/reports/IF12126.html"
+   },
+   "ace": {
+    "title": "S. 1981, Accelerating Charitable Efforts Act, as introduced",
+    "publisher": "U.S. Senate, Government Publishing Office",
+    "date": "2021-06-09",
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-117s1981is/html/BILLS-117s1981is.htm"
+   },
+   "study": {
+    "title": "National Study on Donor Advised Funds: key findings",
+    "publisher": "Donor Advised Fund Research Collaborative",
+    "date": "2024-02-15",
+    "url": "https://johnsoncenter.org/wp-content/uploads/2024/02/DAFRC_Executive_Summary_Key_Findings.pdf"
+   }
+  },
+  "needs_review": [],
+  "approved": "2026-12-19",
+  "short": "Donor-advised funds with no deadline"
+ },
+ {
+  "id": "crop-insurance-company-returns",
+  "title": "Taxpayers pay crop insurance companies more than the market rate, and a 2014 law blocks savings",
+  "summary": "Private companies sell federal crop insurance to farmers, and the government pays them to do it. Auditors found the companies earned well above a market return. The 2014 farm bill keeps the government from saving money by renegotiating their profits.",
+  "themes": [
+   "corporate",
+   "spending"
+  ],
+  "known_since": 2017,
+  "status": {
+   "label": "open",
+   "text": "GAO asked Congress to repeal the provision in 2017. GAO still listed the matter as open in February 2026. The farm bill Congress passed in December 2026 does not repeal it, and adds $182 million a year in payments for insurers and agents. When we last checked, that bill was waiting for the president’s signature.",
+   "as_of": "2026-12-19",
+   "source": "gao17",
+   "quote": "As of February 2026, Congress has not taken action to implement this matter."
+  },
+  "mechanism": "The Department of Agriculture pays insurers’ operating costs and shares gains and losses on the policies with them under one standard agreement. It can renegotiate that agreement, but the 2014 farm bill says a new one cannot lower the companies’ total expected gains. If market returns fall, the companies’ pay does not have to follow.",
+  "claims": [
+   {
+    "text": "From 2011 through 2022, companies earned an average yearly return of 16.8 percent on the premiums they kept, against a market-based rate of 10.2 percent.",
+    "source": "gao24",
+    "quote": "From 2011 through 2022, companies received an annual rate of return on retained premiums of 16.8 percent on average (about $1.4 billion in underwriting gains per year), which exceeded a market-based rate of return (10.2 percent), according to GAO’s analysis."
+   },
+   {
+    "text": "In 2022, the government paid the companies about $3.7 billion to run the program.",
+    "source": "gao24",
+    "quote": "In 2022, of the program’s total cost of $17.3 billion, the government paid insurance companies about $3.7 billion to deliver the program."
+   },
+   {
+    "text": "The 2014 farm bill bars new agreements from reducing the companies’ total future gains.",
+    "source": "gao24",
+    "quote": "A provision in the 2014 farm bill prevents the government from realizing any savings through changes to the reinsurance agreements. Specifically, the provision requires that any changes negotiated in new reinsurance agreements cannot reduce the total future underwriting gains for all insurance companies."
+   },
+   {
+    "text": "The farm bill Congress passed in December 2026 raises payments to insurers and agents by $182 million a year, starting with the 2026 reinsurance year.",
+    "source": "fb26",
+    "quote": "Beginning with the 2026 reinsurance year, and for each reinsurance year thereafter, ... the total amount of administrative and operating expense reimbursements to approved insurance providers and agents required for a reinsurance year under this subtitle or under the Standard Reinsurance Agreement shall be increased by $182,000,000."
+   },
+   {
+    "text": "GAO found the government could save and still give companies a reason to take part.",
+    "source": "gao24",
+    "quote": "GAO’s analysis shows the government could achieve such savings while still providing financial incentives for companies to participate."
+   }
+  ],
+  "cost": {
+   "amount": "$3.8 billion",
+   "label": "a year in projected payments to the companies, on average, from 2024 through 2033. GAO says matching market returns could save hundreds of millions of dollars a year of that.",
+   "source": "gao24",
+   "quote": "The compensation the government pays participating companies is projected to average $3.8 billion yearly from 2024 through 2033."
+  },
+  "counterargument": {
+   "text": "Crop insurance is risky, and company results swing with the weather. In a severe drought, payments to farmers can far exceed what the companies are paid, so higher average returns can be seen as the price of keeping private insurers in the program.",
+   "source": "gao23",
+   "quote": "in other years, such as 2012, which saw historic droughts, payments to farmers far exceeded compensation to insurance companies."
+  },
+  "fixes": [
+   {
+    "text": "Repeal the 2014 provision and set the companies’ target return to match market conditions in the next agreement.",
+    "source": "gao17",
+    "quote": "Congress should consider repealing the 2014 farm bill requirement that any revision to the standard reinsurance agreement not reduce insurance companies' expected underwriting gains"
+   }
+  ],
+  "who_can_fix": [
+   "Congress: House and Senate Agriculture committees",
+   "Department of Agriculture’s Risk Management Agency, once the law allows it"
+  ],
+  "law": [
+   {
+    "cite": "7 U.S.C. 1508(k)(8)",
+    "url": "https://www.law.cornell.edu/uscode/text/7/1508",
+    "what": "Rules for renegotiating the standard reinsurance agreement"
+   }
+  ],
+  "confidence": {
+   "level": "high",
+   "why": "GAO reached the same finding in two reviews several years apart. What counts as a fair market return is an estimate, and the newest return data ends in 2022."
+  },
+  "sources": {
+   "gao24": {
+    "title": "Crop Insurance: Update on Opportunities to Reduce Program Costs (GAO-24-106086)",
+    "publisher": "GAO",
+    "date": "2023-11-07",
+    "url": "https://www.gao.gov/products/gao-24-106086"
+   },
+   "fb26": {
+    "title": "H.R. 11270, Farm, Food, and National Security Act of 2026, as sent to the president",
+    "publisher": "U.S. Congress, Government Publishing Office",
+    "date": "2026-12-18",
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11270enr/html/BILLS-119hr11270enr.htm"
+   },
+   "gao23": {
+    "title": "Farm Bill: Reducing Crop Insurance Costs Could Fund Other Priorities (GAO-23-106228)",
+    "publisher": "GAO",
+    "date": "2023-02-16",
+    "url": "https://www.gao.gov/products/gao-23-106228"
+   },
+   "gao17": {
+    "title": "Crop Insurance: Opportunities Exist to Improve Program Delivery and Reduce Costs (GAO-17-501)",
+    "publisher": "GAO",
+    "date": "2017-07-26",
+    "url": "https://www.gao.gov/products/gao-17-501"
+   }
+  },
+  "needs_review": [],
+  "approved": "2026-12-19",
+  "short": "Crop insurance company profits",
+  "chart": {
+   "title": "Average yearly return on the premiums companies kept, 2011 through 2022",
+   "bars": [
+    {
+     "amount": "10.2 percent",
+     "label": "market-based rate, according to GAO",
+     "source": "gao24",
+     "quote": "From 2011 through 2022, companies received an annual rate of return on retained premiums of 16.8 percent on average (about $1.4 billion in underwriting gains per year), which exceeded a market-based rate of return (10.2 percent), according to GAO’s analysis."
+    },
+    {
+     "amount": "16.8 percent",
+     "label": "what the companies earned",
+     "source": "gao24",
+     "quote": "From 2011 through 2022, companies received an annual rate of return on retained premiums of 16.8 percent on average (about $1.4 billion in underwriting gains per year), which exceeded a market-based rate of return (10.2 percent), according to GAO’s analysis."
+    }
+   ]
+  }
+ }
+]

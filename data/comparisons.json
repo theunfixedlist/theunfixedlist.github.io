@@ -1,0 +1,1020 @@
+[
+ {
+  "id": "charity-registration",
+  "region": "tx",
+  "themes": [
+   "tax",
+   "spending"
+  ],
+  "as_of": "2026-12-19",
+  "title": "Most Texas charities don’t have to register with the state. Three other large states require it",
+  "summary": "California, New York and Florida make most charities register and report their finances. Texas does not. Oregon and Florida can also take away a state tax benefit from charities that break certain rules.",
+  "here": [
+   {
+    "text": "Most Texas charities do not have to register.",
+    "source": "txag",
+    "quote": "Under Texas law, most charities or nonprofit organizations are not required to register with the State."
+   },
+   {
+    "text": "Federal checks are thin. The IRS examines less than 1 percent of tax-exempt groups each year.",
+    "source": "tigta",
+    "quote": "less than 1 percent of tax-exempt organizations are examined each year."
+   },
+   {
+    "text": "The Treasury’s inspector general found that the IRS’s short application can let in groups that don’t qualify.",
+    "source": "tigta",
+    "quote": "Without sufficient information on the streamlined application, the IRS may approve tax exemption for organizations that do not meet the legal requirements, and could allow unscrupulous individuals to use the exemption for illegal activities."
+   },
+   {
+    "text": "Texas is stricter with nonprofit hospitals. One way they can meet state law is to give charity care and care for the poor worth at least four percent of patient revenue, as part of a five percent total for community benefits.",
+    "source": "hosp",
+    "quote": "charity care and community benefits are provided in a combined amount equal to at least five percent of the hospital's or hospital system's net patient revenue, provided that charity care and government-sponsored indigent health care are provided in an amount equal to at least four percent of net patient revenue."
+   }
+  ],
+  "rows": [
+   {
+    "state": "California",
+    "when": "In force",
+    "text": "Charities must register and file yearly financial reports, with limited exceptions.",
+    "source": "ca",
+    "quote": "All charities and fundraisers are required to register and file annual financial disclosure reports with the Registry, subject to limited exceptions."
+   },
+   {
+    "state": "New York",
+    "when": "In force",
+    "text": "Charities must register and file yearly financial reports. The public can search them.",
+    "source": "ny",
+    "quote": "Charitable organizations operating in the state of New York are required by law to register and file annual financial reports with our office."
+   },
+   {
+    "state": "Florida",
+    "when": "In force",
+    "text": "Anyone asking for donations must register and renew every year, with some exemptions.",
+    "source": "fl",
+    "quote": "requires anyone who solicits donations in or from Florida to register with the Florida Department of Agriculture and Consumer Services (FDACS) and to renew annually.",
+    "also": [
+     {
+      "text": "The state can take away the sales tax exemption of a charity that commits certain violations.",
+      "source": "fllaw",
+      "quote": "the department may issue an order to disqualify a charitable organization or sponsor from receiving any sales tax exemption certificate issued by the Department of Revenue if the department finds a violation"
+     }
+    ]
+   },
+   {
+    "state": "Oregon",
+    "when": "In force",
+    "text": "The attorney general can end the state tax deduction for gifts to a charity that spends less than 30 percent of its budget on its programs, averaged over three years.",
+    "source": "or",
+    "quote": "the organization has failed to expend at least 30 percent of the organization’s total annual functional expenses on program services when those expenses are averaged over the most recent three fiscal years",
+    "also": [
+     {
+      "text": "It publishes the names, and those charities must tell donors.",
+      "source": "ordoj",
+      "quote": "Donations made more than 30 days after the publication of each charity’s status are not deductible as charitable contributions for Oregon income tax purposes. Such charities are required to include this information in their solicitations."
+     }
+    ]
+   }
+  ],
+  "gap": "Texas has no general list where a donor can check whether a charity is registered and how it spends its money. It also gives nonprofits a sales tax break without a spending test like Oregon’s.",
+  "caution": "A low share spent on programs does not prove fraud. New groups and groups with unusual accounting can fall short for honest reasons. Donors can already look up most charities’ federal filings. Texas’s attorney general can investigate charities even though most do not register.",
+  "counterargument": {
+   "text": "Registration adds paperwork and fees, which weigh most on small and volunteer-run charities. Dishonest groups may simply not register. Religious groups may object to state oversight."
+  },
+  "actions": [
+   {
+    "who": "Legislature",
+    "text": "Require larger charities that ask the public for money to register and file a yearly financial summary, with exemptions for small groups."
+   },
+   {
+    "who": "Legislature",
+    "text": "Let the state suspend a charity’s sales tax exemption after a finding and a hearing, as Florida does. Oregon’s method would not carry over directly, because Texas has no personal income tax to deduct gifts from."
+   },
+   {
+    "who": "Congress and the IRS",
+    "text": "Ask for more information on the short application, Form 1023-EZ, before approving a group.",
+    "source": "tigta",
+    "quote": "The IRS relies on a Form 1023-EZ examination strategy to detect noncompliance after organizations are approved"
+   }
+  ],
+  "what_if": [
+   {
+    "question": "What if Texas suspended the sales tax exemption for a small share of nonprofits?",
+    "shows": "Sales tax collected in a year",
+    "inputs": {
+     "value": {
+      "label": "Texas sales tax exemption on sales to nonprofits in fiscal 2028, in millions of dollars",
+      "value": "133.1",
+      "source": "comp",
+      "quote": "Religious, educational and public service organizations Sales to non-profits 129.3 133.1 137.1 141.2 145.5 149.9",
+      "columns": "Value of Sales Tax Exemptions Fiscal 2027 to 2032 – In millions of dollars"
+     }
+    },
+    "assumptions": {
+     "share": {
+      "label": "Percent of the exemption’s value that goes to suspended groups",
+      "value": "1"
+     }
+    },
+    "formula": "value * 1000000 * share / 100",
+    "says": "The yearly value of the exemption times the share suspended.",
+    "cases": [
+     {
+      "label": "1% suspended",
+      "set": {
+       "share": "1"
+      }
+     },
+     {
+      "label": "5% suspended",
+      "set": {
+       "share": "5"
+      }
+     }
+    ],
+    "limits": "The amounts are small, so this is not mainly a way to raise money. The larger gain would be protecting donors. The total includes churches and schools, and nobody has measured what share would fail a test."
+   },
+   {
+    "question": "What happens to a $1,000 gift at Oregon’s limit?",
+    "shows": "Share of the gift",
+    "inputs": {
+     "limit": {
+      "label": "Oregon’s minimum share for programs, in percent",
+      "value": "30",
+      "source": "or",
+      "quote": "the organization has failed to expend at least 30 percent of the organization’s total annual functional expenses on program services when those expenses are averaged over the most recent three fiscal years"
+     }
+    },
+    "assumptions": {
+     "gift": {
+      "label": "The gift, in dollars",
+      "value": "1,000"
+     }
+    },
+    "formula": "gift * limit / 100",
+    "says": "The gift times Oregon’s minimum, and what is left over.",
+    "cases": [
+     {
+      "label": "Spent on programs"
+     },
+     {
+      "label": "Spent on fundraising and overhead",
+      "formula": "gift * (100 - limit) / 100"
+     }
+    ],
+    "limits": "This shows how low Oregon’s limit is. A charity can meet it while most of each gift goes to something other than its programs."
+   },
+   {
+    "question": "What would registration cost Texas?",
+    "cannot": "We have not found an official estimate. A bill on this would normally get one from the Legislative Budget Board."
+   }
+  ],
+  "states_checked": [
+   "California",
+   "Florida",
+   "New York",
+   "Oregon"
+  ],
+  "sources": {
+   "txag": {
+    "title": "Charitable trusts: registration and filings",
+    "publisher": "Texas Attorney General",
+    "date": "2026-12-19",
+    "url": "https://www.texasattorneygeneral.gov/divisions/charitable-trusts/registration-and-filings"
+   },
+   "tigta": {
+    "title": "More Information Is Needed to Make Informed Decisions on Streamlined Applications for Tax Exemption",
+    "publisher": "Treasury Inspector General for Tax Administration",
+    "date": "2022-10-03",
+    "url": "https://www.tigta.gov/sites/default/files/reports/2022-10/202310001fr.pdf"
+   },
+   "hosp": {
+    "title": "Texas Health and Safety Code, Chapter 311",
+    "publisher": "Texas Legislature",
+    "date": "2026-12-19",
+    "url": "https://tcss.legis.texas.gov/resources/HS/htm/HS.311.htm"
+   },
+   "ca": {
+    "title": "Registry of Charities and Fundraisers",
+    "publisher": "California Attorney General",
+    "date": "2026-12-19",
+    "url": "https://oag.ca.gov/charities"
+   },
+   "ny": {
+    "title": "Charities, nonprofits and fundraisers",
+    "publisher": "New York Attorney General",
+    "date": "2026-12-19",
+    "url": "https://ag.ny.gov/resources/organizations/charities-nonprofits-fundraisers"
+   },
+   "fl": {
+    "title": "Solicitation of Contributions",
+    "publisher": "Florida Department of Agriculture and Consumer Services",
+    "date": "2026-12-19",
+    "url": "https://www.fdacs.gov/Business-Services/Solicitation-of-Contributions"
+   },
+   "fllaw": {
+    "title": "Florida Statutes 496.430",
+    "publisher": "Florida Legislature",
+    "date": "2026-12-19",
+    "url": "https://www.flsenate.gov/Laws/Statutes/2025/496.430"
+   },
+   "or": {
+    "title": "ORS 128.760",
+    "publisher": "Oregon Revised Statutes, via Public.Law",
+    "date": "2026-12-19",
+    "url": "https://oregon.public.law/statutes/ors_128.760"
+   },
+   "ordoj": {
+    "title": "Disqualified Oregon charities",
+    "publisher": "Oregon Department of Justice",
+    "date": "2026-12-19",
+    "url": "https://doj.state.or.us/charitable-activities/wise-giving/disqualified-oregon-charities"
+   },
+   "comp": {
+    "title": "Tax Exemptions & Tax Incidence, December 2026",
+    "publisher": "Texas Comptroller of Public Accounts",
+    "date": "2026-12-18",
+    "url": "https://comptroller.texas.gov/transparency/reports/tax-exemptions-and-incidence/2026/96-463.pdf"
+   }
+  },
+  "needs_review": [],
+  "approved": "2026-12-19"
+ },
+ {
+  "id": "checking-whether-tax-breaks-work",
+  "region": "tx",
+  "themes": [
+   "corporate",
+   "tax",
+   "spending"
+  ],
+  "as_of": "2026-12-19",
+  "title": "Three states require checks on whether tax breaks work. In Texas it is optional",
+  "summary": "Texas law requires an estimate of what each tax break costs. It does not require anyone to ask whether the break does what it was meant to do. Louisiana, Colorado and Washington require regular reviews.",
+  "here": [
+   {
+    "text": "The Comptroller’s report “may” say whether a tax break is meeting its purpose. It does not have to.",
+    "source": "g403",
+    "quote": "The report may include: (1) an assessment of the intended purpose of the provision and whether the provision is achieving that objective"
+   },
+   {
+    "text": "The latest report makes no recommendations on any of them.",
+    "source": "comp",
+    "quote": "This report makes no recommendations for retaining, eliminating or amending any provisions of the law."
+   },
+   {
+    "text": "Exemptions from state taxes are worth an estimated $75.21 billion in fiscal 2027.",
+    "source": "comp",
+    "quote": "For fiscal 2027, aggregate exemptions, exclusions and other deductions for the revenue sources included in this report will total an estimated $104.68 billion. Of this amount, the exemptions related to state taxes will account for $75.21 billion"
+   }
+  ],
+  "rows": [
+   {
+    "state": "Louisiana",
+    "when": "2025",
+    "text": "The legislative auditor must review each tax incentive and economic development program every four years.",
+    "source": "la",
+    "quote": "New law requires the LLA to make evaluations and to publish quadrennial reports on each tax incentive and economic development program administered by a state agency",
+    "also": [
+     {
+      "text": "The bill’s listed cost to the state was $43,000.",
+      "source": "labill",
+      "quote": "Requires the Louisiana Legislative Auditor to evaluate state tax incentives (EN +$43,000 GF EX See Note)"
+     }
+    ]
+   },
+   {
+    "state": "Colorado",
+    "when": "2016",
+    "text": "The state auditor must review every tax break at least once every five years.",
+    "source": "co",
+    "quote": "so long as each tax expenditure is reviewed at least once every five years."
+   },
+   {
+    "state": "Washington",
+    "when": "2006",
+    "text": "A citizen commission must schedule a review of tax breaks at least once every ten years.",
+    "source": "walaw",
+    "quote": "must develop a schedule to accomplish an orderly review of tax preferences at least once every ten years."
+   }
+  ],
+  "gap": "Texas already has the report and the legal authority. What it lacks is the requirement.",
+  "caution": "Some Texas tax breaks get checked in other ways, such as an expiry date or a one-time audit. This page compares only laws that require a regular review. The three states also define a tax break differently, and some allow exceptions for small ones.",
+  "counterargument": {
+   "text": "Reviews cost money and may not give clear answers. The Comptroller says reliable estimates are often not possible.",
+   "source": "comp",
+   "quote": "Meaningful and reliable estimates are often unfeasible"
+  },
+  "actions": [
+   {
+    "who": "Legislature",
+    "text": "Change “may” to “must” in Government Code 403.014(c), or give the job to the State Auditor."
+   },
+   {
+    "who": "Comptroller",
+    "text": "Include an assessment in the next report. The law already allows it, so no bill is needed."
+   },
+   {
+    "who": "Committee chair",
+    "text": "When a bill on a tax break reaches your committee, request a letter analysis from the Legislative Budget Board.",
+    "source": "g403",
+    "quote": "the Legislative Budget Board with the assistance, as requested, of the comptroller shall prepare a letter analysis of the effect on the state's tax revenues that would result from the passage of the bill or resolution."
+   }
+  ],
+  "what_if": [
+   {
+    "question": "What if reviews led Texas lawmakers to trim a small share of these breaks?",
+    "shows": "Value trimmed in a year",
+    "inputs": {
+     "total": {
+      "label": "State tax exemptions in fiscal 2027, in billions of dollars",
+      "value": "75.21",
+      "source": "comp",
+      "quote": "Of this amount, the exemptions related to state taxes will account for $75.21 billion"
+     },
+     "other": {
+      "label": "Sales tax exemptions for items already taxed under another law, in billions of dollars",
+      "value": "27.38",
+      "source": "comp",
+      "quote": "$27.38 billion of the estimated fiscal 2027 amounts — is accounted for by exemptions to the sales tax for items that are taxable under other law."
+     }
+    },
+    "assumptions": {
+     "share": {
+      "label": "Percent trimmed",
+      "value": "1"
+     }
+    },
+    "formula": "(total - other) * 1000000000 * share / 100",
+    "says": "The total, minus items taxed under another law, times the share trimmed.",
+    "cases": [
+     {
+      "label": "0.5% trimmed",
+      "set": {
+       "share": "0.5"
+      }
+     },
+     {
+      "label": "1% trimmed",
+      "set": {
+       "share": "1"
+      }
+     },
+     {
+      "label": "2% trimmed",
+      "set": {
+       "share": "2"
+      }
+     }
+    ],
+    "limits": "A review saves nothing by itself; lawmakers would have to act on it. The shares are examples to show scale, not predictions. Much of the total is everyday exemptions, such as groceries, that lawmakers may want to keep."
+   },
+   {
+    "question": "What would the reviews cost Texas?",
+    "cannot": "We have not found an official estimate. Louisiana’s figure can’t simply be applied, because Texas has a different set of tax breaks and a different auditor’s office."
+   }
+  ],
+  "states_checked": [
+   "Colorado",
+   "Louisiana",
+   "Washington"
+  ],
+  "sources": {
+   "comp": {
+    "title": "Tax Exemptions & Tax Incidence, December 2026",
+    "publisher": "Texas Comptroller of Public Accounts",
+    "date": "2026-12-18",
+    "url": "https://comptroller.texas.gov/transparency/reports/tax-exemptions-and-incidence/2026/96-463.pdf"
+   },
+   "g403": {
+    "title": "Texas Government Code 403.014",
+    "publisher": "Texas Legislature",
+    "date": "2026-12-19",
+    "url": "https://tcss.legis.texas.gov/resources/GV/htm/GV.403.htm"
+   },
+   "la": {
+    "title": "Résumé digest, Act 377 (HB 535), 2025 Regular Session",
+    "publisher": "Louisiana Legislature",
+    "date": "2026-12-19",
+    "url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1430219"
+   },
+   "labill": {
+    "title": "HB 535, 2025 Regular Session",
+    "publisher": "Louisiana Legislature",
+    "date": "2026-12-19",
+    "url": "https://www.legis.la.gov/legis/BillInfo.aspx?s=25RS&b=HB535&sbi=y"
+   },
+   "co": {
+    "title": "Senate Bill 16-203, signed act (2016)",
+    "publisher": "Colorado General Assembly",
+    "date": "2016-08-10",
+    "url": "https://content.leg.colorado.gov/sites/default/files/2016a_203_signed.pdf"
+   },
+   "walaw": {
+    "title": "RCW 43.136.045",
+    "publisher": "Washington State Legislature",
+    "date": "2026-12-19",
+    "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=43.136.045"
+   }
+  },
+  "needs_review": [],
+  "approved": "2026-12-19"
+ },
+ {
+  "id": "data-center-tax-breaks",
+  "region": "tx",
+  "entry": "texas-data-center-sales-tax-exemption",
+  "themes": [
+   "corporate",
+   "tax"
+  ],
+  "as_of": "2026-12-19",
+  "title": "Five states changed how they tax data centers in 2026",
+  "summary": "North Carolina, Nebraska and Washington ended part or all of a sales tax break. Arizona stopped taking new applicants for three years. Virginia kept its break but now taxes the electricity data centers use.",
+  "here": [
+   {
+    "text": "Texas exempts what qualifying data centers buy from state sales tax. The Comptroller expects that to be worth about $4.0 billion in fiscal 2028 and $1.9 billion in fiscal 2029.",
+    "millions": [
+     "3,971.0",
+     "1,866.0"
+    ],
+    "source": "comp",
+    "quote": "Property used in certain data centers; temporary exemption *** 2,615.0 3,971.0 1,866.0 2,349.0 2,649.0 2,272.0",
+    "columns": "Value of Sales Tax Exemptions Fiscal 2027 to 2032 – In millions of dollars"
+   }
+  ],
+  "rows": [
+   {
+    "state": "North Carolina",
+    "when": "July 2026",
+    "text": "Ended the exemption for electricity used at certified data centers.",
+    "source": "nc",
+    "quote": "Session Law 2026-41 repeals the Electricity Exemptions. As a result, after the effective date, sales and use tax is due on the sale of electricity sold for use at Certified Datacenters."
+   },
+   {
+    "state": "Nebraska",
+    "when": "July 2026",
+    "text": "Repealed its exemption for property bought by data centers that serve users outside the state.",
+    "source": "ne",
+    "quote": "As of July 1, 2026, the following sales and use tax exemptions are repealed ... Any tangible personal property acquired by a person operating a data center",
+    "also": [
+     {
+      "text": "The state had valued that break at $5,667,000, far less than the Texas one.",
+      "source": "neter",
+      "quote": "to be assembled, engineered, processed, fabricated, manufactured into, attached to, or incorporated into other tangible personal property for subsequent use outside of Nebraska. Estimate: $5,667,000"
+     }
+    ]
+   },
+   {
+    "state": "Washington",
+    "when": "July 2026",
+    "text": "Ended the exemption for replacement servers.",
+    "source": "wa",
+    "quote": "Replacement server equipment is removed from the definition of eligible server equipment, making purchases of replacement server equipment ineligible for a retail sales and use tax exemption."
+   },
+   {
+    "state": "Arizona",
+    "when": "July 2026",
+    "text": "Stopped accepting applications for new data centers until June 30, 2029.",
+    "source": "az",
+    "quote": "Prohibits the ACA, beginning July 1, 2026, through June 30, 2029, from accepting applications for any new computer data center."
+   },
+   {
+    "state": "Virginia",
+    "when": "July 2026",
+    "text": "Added a tax of $0.011 per kilowatt-hour on electricity used by data centers, until July 1, 2028.",
+    "source": "va",
+    "quote": "Beginning on and after July 1, 2026, but before July 1, 2028, there is hereby levied and imposed upon every data center operator, in addition to all other taxes and fees of every kind now imposed by law, an electricity consumption tax at the rate of $0.011/kWh of all electricity consumed at each data center per month.",
+    "also": [
+     {
+      "text": "It kept its sales tax exemption, which is set to expire July 1, 2035.",
+      "source": "vasub",
+      "quote": "exemption is set to expire July 1, 2035."
+     }
+    ]
+   }
+  ],
+  "gap": "The Texas Legislature did not hold a regular session in 2026, so the session that starts in January is its first chance to respond. A bill to repeal the break, Senate Bill 293, has been filed.",
+  "caution": "The breaks were not the same to begin with. Texas exempts servers, electricity and cooling equipment, while Nebraska’s rule was much narrower. All of these changes are only months old, so nobody knows yet whether data centers moved, stayed or built less.",
+  "counterargument": {
+   "text": "Most states still offer a break like this one, so Texas could lose projects by ending it.",
+   "source": "reason",
+   "quote": "repeal would now place Texas in the minority of states that don’t offer similar exemptions, likely leading to at least some loss of new activity in the state."
+  },
+  "actions": [
+   {
+    "who": "Legislature",
+    "text": "Choose among repeal, a pause on new applicants as in Arizona, or ending only part of the break as in North Carolina and Washington."
+   },
+   {
+    "who": "Committee chair",
+    "text": "When a bill on the exemption reaches your committee, request a letter analysis from the Legislative Budget Board. State law requires the board to prepare one.",
+    "source": "g403",
+    "quote": "the Legislative Budget Board with the assistance, as requested, of the comptroller shall prepare a letter analysis of the effect on the state's tax revenues that would result from the passage of the bill or resolution."
+   },
+   {
+    "who": "Comptroller",
+    "text": "Report electricity and equipment separately, and give an estimate for planned data centers."
+   }
+  ],
+  "what_if": [
+   {
+    "question": "What if Texas ended the break for the next two-year budget?",
+    "shows": "Extra state sales tax, fiscal 2028 and 2029 together",
+    "inputs": {
+     "a": {
+      "label": "Value of the break in fiscal 2028, in millions of dollars",
+      "value": "3,971.0",
+      "millions": [
+       "3,971.0"
+      ],
+      "source": "comp",
+      "quote": "Property used in certain data centers; temporary exemption *** 2,615.0 3,971.0 1,866.0 2,349.0 2,649.0 2,272.0",
+      "columns": "Value of Sales Tax Exemptions Fiscal 2027 to 2032 – In millions of dollars"
+     },
+     "b": {
+      "label": "Value in fiscal 2029, in millions of dollars",
+      "value": "1,866.0",
+      "millions": [
+       "1,866.0"
+      ],
+      "source": "comp",
+      "quote": "Property used in certain data centers; temporary exemption *** 2,615.0 3,971.0 1,866.0 2,349.0 2,649.0 2,272.0",
+      "columns": "Value of Sales Tax Exemptions Fiscal 2027 to 2032 – In millions of dollars"
+     }
+    },
+    "assumptions": {
+     "leave": {
+      "label": "Percent of data center purchases that would leave Texas",
+      "value": "0"
+     }
+    },
+    "formula": "(a + b) * 1000000 * (100 - leave) / 100",
+    "says": "Both years added together, minus the share of purchases that leaves Texas.",
+    "cases": [
+     {
+      "label": "No purchases leave Texas",
+      "set": {
+       "leave": "0"
+      }
+     },
+     {
+      "label": "25% leave",
+      "set": {
+       "leave": "25"
+      }
+     },
+     {
+      "label": "50% leave",
+      "set": {
+       "leave": "50"
+      }
+     }
+    ],
+    "limits": "This is not a forecast. The Comptroller warns that ending an exemption would not necessarily bring in the amounts in the report. If data centers already approved kept their break, Texas would collect far less. Other taxes and jobs lost with departing projects are not counted."
+   },
+   {
+    "question": "What if Texas taxed data center electricity as Virginia does?",
+    "shows": "Tax collected in a year",
+    "inputs": {
+     "rate": {
+      "label": "Virginia’s tax, in dollars per kilowatt-hour",
+      "value": "0.011",
+      "source": "va",
+      "quote": "an electricity consumption tax at the rate of $0.011/kWh of all electricity consumed at each data center per month."
+     },
+     "grid": {
+      "label": "For scale only: all electricity used on the main Texas grid in 2025, in terawatt-hours",
+      "value": "488",
+      "source": "ercot",
+      "quote": "added to the 488 TWh ERCOT customers used in 2025, that would roughly triple total ERCOT consumption."
+     }
+    },
+    "assumptions": {
+     "use": {
+      "label": "Terawatt-hours used by Texas data centers in a year (one terawatt-hour is a billion kilowatt-hours)",
+      "value": "20"
+     }
+    },
+    "formula": "rate * use * 1000000000",
+    "says": "Virginia’s rate times the electricity used.",
+    "cases": [
+     {
+      "label": "Data centers use 20 terawatt-hours a year",
+      "set": {
+       "use": "20"
+      }
+     },
+     {
+      "label": "50 terawatt-hours",
+      "set": {
+       "use": "50"
+      }
+     },
+     {
+      "label": "100 terawatt-hours",
+      "set": {
+       "use": "100"
+      }
+     }
+    ],
+    "limits": "We have not found an official figure for how much electricity Texas data centers use today, so the three amounts are only examples. The tax could also lead some projects to use less power or build elsewhere."
+   },
+   {
+    "question": "What if Texas stopped taking new applicants, as Arizona did?",
+    "cannot": "This can’t be estimated from official figures. The Comptroller’s estimate leaves out data centers that are planned but not yet approved, which are the ones a pause would affect."
+   },
+   {
+    "question": "What if Texas ended the break only for electricity, as North Carolina did?",
+    "cannot": "This can’t be estimated from official figures. The Comptroller’s report gives one total and does not separate electricity from equipment."
+   }
+  ],
+  "states_checked": [
+   "Arizona",
+   "Nebraska",
+   "North Carolina",
+   "Virginia",
+   "Washington"
+  ],
+  "sources": {
+   "comp": {
+    "title": "Tax Exemptions & Tax Incidence, December 2026",
+    "publisher": "Texas Comptroller of Public Accounts",
+    "date": "2026-12-18",
+    "url": "https://comptroller.texas.gov/transparency/reports/tax-exemptions-and-incidence/2026/96-463.pdf"
+   },
+   "g403": {
+    "title": "Texas Government Code 403.014",
+    "publisher": "Texas Legislature",
+    "date": "2026-12-19",
+    "url": "https://tcss.legis.texas.gov/resources/GV/htm/GV.403.htm"
+   },
+   "sb293": {
+    "title": "Senate Bill 293, 90th Legislature, as introduced",
+    "publisher": "Texas Legislature",
+    "date": "2026-11-09",
+    "url": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00293I.htm"
+   },
+   "nc": {
+    "title": "Important Notice: Repeal of Exemptions for Electricity Used at Datacenters",
+    "publisher": "North Carolina Department of Revenue",
+    "date": "2026-07-23",
+    "url": "https://www.ncdor.gov/taxes-forms/sales-and-use-tax/other-sales-and-use-tax-resources/important-notice-repeal-exemptions-electricity-used-datacenters"
+   },
+   "ne": {
+    "title": "2026 Nebraska Legislative Changes",
+    "publisher": "Nebraska Department of Revenue",
+    "date": "2026-12-19",
+    "url": "https://revenue.nebraska.gov/node/1580"
+   },
+   "neter": {
+    "title": "2025 Interim Tax Expenditure Report",
+    "publisher": "Nebraska Department of Revenue",
+    "date": "2026-12-19",
+    "url": "https://revenue.nebraska.gov/sites/default/files/doc/research/tax-expenditure/2025_Tax_Expenditure_Report.pdf"
+   },
+   "wa": {
+    "title": "Final Bill Report, ESSB 6231, as enacted",
+    "publisher": "Washington State Senate",
+    "date": "2026-12-19",
+    "url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/6231-S.E%20SBR%20FBR%2026.htm"
+   },
+   "az": {
+    "title": "Fact sheet for H.B. 4168 and S.B. 1861, as enacted",
+    "publisher": "Arizona State Senate",
+    "date": "2026-12-19",
+    "url": "https://www.azleg.gov/legtext/57leg/2R/summary/S.4168-1861ATT_ASENACTED.DOCX.htm"
+   },
+   "va": {
+    "title": "2026 budget, Item 3-5.24, Data Center Electricity Consumption Tax",
+    "publisher": "Virginia General Assembly",
+    "date": "2026-12-19",
+    "url": "https://budget.lis.virginia.gov/item/2026/2/HB30/Chapter/3/3-5.24/"
+   },
+   "vasub": {
+    "title": "Overview for the Joint Subcommittee on Tax Policy: data centers",
+    "publisher": "Virginia Senate Finance and Appropriations Committee",
+    "date": "2026-08-19",
+    "url": "https://sfac.virginia.gov/pdf/Tax%20Policy/2026/08192026_No2_Overview%20Jt.%20Tax%20Sub%20Data%20Center.pdf"
+   },
+   "ercot": {
+    "title": "Data Center State and Community Impact Report 2026",
+    "publisher": "ERCOT",
+    "date": "2026-12-10",
+    "url": "https://www.ercot.com/files/docs/2026/12/10/ERCOT-Data-Center-State-and-Community-Impact-Report-2026-.pdf"
+   },
+   "reason": {
+    "title": "Texas’ data center tax exemptions are good tax policy",
+    "publisher": "Reason Foundation",
+    "kind": "think-tank",
+    "date": "2026-07-26",
+    "url": "https://reason.org/testimony/texas-data-center-tax-exemptions-are-good-tax-policy/"
+   }
+  },
+  "needs_review": [],
+  "approved": "2026-12-19"
+ },
+ {
+  "id": "employers-with-workers-on-medicaid",
+  "region": "tx",
+  "themes": [
+   "corporate",
+   "spending",
+   "health"
+  ],
+  "as_of": "2026-12-19",
+  "title": "New Jersey passed a fee on large employers whose workers rely on Medicaid",
+  "summary": "Some full-time workers earn so little that taxpayers cover their health care. Under a 2026 law, larger employers in New Jersey owe a yearly fee for each worker on Medicaid.",
+  "here": [
+   {
+    "text": "We found no Texas law that charges these employers, or that reports how many of their workers are on Medicaid.",
+    "not_found": true
+   },
+   {
+    "text": "Texas has not expanded Medicaid to most low-income adults, so few working adults qualify.",
+    "source": "cms",
+    "quote": "Texas 198% 144% 133% 201% 198% N/A 12%($) No"
+   },
+   {
+    "text": "Nationally, about two-thirds of working adults on Medicaid or food assistance worked full time.",
+    "source": "gao",
+    "quote": "about two-thirds of these adults in each program worked full-time (35 hours or more a week)."
+   },
+   {
+    "text": "GAO asked every state which employers these people work for. Agencies in only 11 states could give reliable data.",
+    "source": "gaopdf",
+    "quote": "We determined that only the 15 agencies in 11 states could do so."
+   }
+  ],
+  "rows": [
+   {
+    "state": "New Jersey",
+    "when": "July 2026",
+    "text": "Employers with 500 or more workers on Medicaid pay $725 a year for each of them, and for each dependent on Medicaid.",
+    "source": "nj",
+    "quote": "for an employer with 500 or more employees who receive health benefits coverage through the State Medicaid program pursuant to P.L.1968, c.413 (C.30:4D-1 et seq.), $725 for each employee",
+    "also": [
+     {
+      "text": "Employers with at least 50 but fewer than 250 such workers pay $325 for each one.",
+      "source": "nj",
+      "quote": "for an employer with at least 50 but fewer than 250 employees who receive health benefits coverage through the State Medicaid program pursuant to P.L.1968, c.413 (C.30:4D-1 et seq.), $325 for each employee"
+     },
+     {
+      "text": "Payments are due by April 15 each year.",
+      "source": "nj",
+      "quote": "All payments and filings shall be due on or before April 15."
+     }
+    ]
+   }
+  ],
+  "gap": "Texas lawmakers can’t see which employers rely most on public programs. GAO could get reliable data of this kind from only 11 states.",
+  "caution": "We found only one state that has done this, and its law took effect in July 2026, so there are no results yet. Because Texas covers few low-income adults, the same fee would raise much less per worker employed, and much of the cost of low pay falls on hospitals and on workers without insurance instead.",
+  "counterargument": {
+   "text": "A fee on workers who use Medicaid could make employers less willing to hire people with low incomes, or push them to cut hours."
+  },
+  "actions": [
+   {
+    "who": "Legislature",
+    "text": "Start with a yearly public report of the employers with the most workers on Medicaid and food assistance."
+   },
+   {
+    "who": "Texas Health and Human Services Commission",
+    "text": "Say whether it can match enrollment records with employer records, as agencies in 11 states have done for GAO."
+   }
+  ],
+  "what_if": [
+   {
+    "question": "What would one large Texas employer pay under New Jersey’s law?",
+    "shows": "Fee owed in a year",
+    "inputs": {
+     "fee": {
+      "label": "New Jersey’s yearly fee per worker for the largest employers, in dollars",
+      "value": "725",
+      "source": "nj",
+      "quote": "$725 for each employee, and for each of the employee"
+     }
+    },
+    "assumptions": {
+     "workers": {
+      "label": "The employer’s workers on Medicaid",
+      "value": "1,000"
+     }
+    },
+    "formula": "fee * workers",
+    "says": "The fee times the number of workers on Medicaid.",
+    "cases": [
+     {
+      "label": "500 workers on Medicaid",
+      "set": {
+       "workers": "500"
+      }
+     },
+     {
+      "label": "1,000 workers",
+      "set": {
+       "workers": "1,000"
+      }
+     },
+     {
+      "label": "5,000 workers",
+      "set": {
+       "workers": "5,000"
+      }
+     }
+    ],
+    "limits": "These are example employers, not real ones. Dependents would add to the fee and are not counted here."
+   },
+   {
+    "question": "What would the fee raise across Texas?",
+    "cannot": "This can’t be estimated. We have found no public count of Texas workers on Medicaid by employer."
+   }
+  ],
+  "states_checked": [
+   "New Jersey"
+  ],
+  "sources": {
+   "nj": {
+    "title": "P.L. 2026, Chapter 23",
+    "publisher": "New Jersey Legislature",
+    "date": "2026-06-30",
+    "url": "https://pub.njleg.gov/Bills/2026/PL26/23_.HTM"
+   },
+   "gao": {
+    "title": "Millions of Workers Continue to Rely on Medicaid and SNAP (GAO-26-108703)",
+    "publisher": "GAO",
+    "date": "2026-07-22",
+    "url": "https://www.gao.gov/products/gao-26-108703"
+   },
+   "gaopdf": {
+    "title": "GAO-26-108703, full report",
+    "publisher": "GAO",
+    "date": "2026-08-24",
+    "url": "https://www.gao.gov/assets/gao-26-108703.pdf"
+   },
+   "cms": {
+    "title": "Medicaid, CHIP and Basic Health Program eligibility levels",
+    "publisher": "Centers for Medicare & Medicaid Services",
+    "date": "2026-12-19",
+    "url": "https://www.medicaid.gov/medicaid/national-medicaid-chip-program-information/medicaid-childrens-health-insurance-program-basic-health-program-eligibility-levels"
+   }
+  },
+  "needs_review": [],
+  "approved": "2026-12-19"
+ },
+ {
+  "id": "penalties-for-unpaid-wages",
+  "region": "tx",
+  "themes": [
+   "spending"
+  ],
+  "as_of": "2026-12-19",
+  "title": "Withholding pay costs an employer less in Texas than in some other states",
+  "summary": "When an employer withholds pay in bad faith, the Texas Workforce Commission can add a penalty of $1,000 at most. Workers who win in court in Massachusetts and Arizona can get three times the pay they are owed.",
+  "here": [
+   {
+    "text": "The state penalty can’t be more than the unpaid wages or $1,000, whichever is less.",
+    "source": "lab",
+    "quote": "An administrative penalty assessed under this section may not exceed the lesser of: (1) the amount of the wages in question or claimed; or (2) $1,000."
+   },
+   {
+    "text": "Workers have 180 days to file a claim with the state.",
+    "source": "lab",
+    "quote": "A wage claim must be filed not later than the 180th day after the date the wages claimed became due for payment."
+   },
+   {
+    "text": "Federal law covers Texas workers too. For unpaid minimum wage or overtime, it can double what the employer owes.",
+    "source": "flsa",
+    "quote": "in the amount of their unpaid minimum wages, or their unpaid overtime compensation, as the case may be, and in an additional equal amount as liquidated damages."
+   }
+  ],
+  "rows": [
+   {
+    "state": "Massachusetts",
+    "when": "In force",
+    "text": "A worker who wins in court gets triple the lost wages, plus legal fees.",
+    "source": "ma",
+    "quote": "shall be awarded treble damages, as liquidated damages, for any lost wages and other benefits and shall also be awarded the costs of the litigation and reasonable attorneys' fees."
+   },
+   {
+    "state": "Arizona",
+    "when": "In force",
+    "text": "A worker can recover triple the unpaid wages in court.",
+    "source": "az",
+    "quote": "the employee may recover in a civil action against an employer or former employer an amount that is treble the amount of the unpaid wages."
+   },
+   {
+    "state": "New Jersey",
+    "when": "2019",
+    "text": "A worker can recover the wages plus up to 200 percent more.",
+    "source": "nj",
+    "quote": "plus an amount of liquidated damages equal to not more than 200 percent of the wages lost or of the wages due",
+    "also": [
+     {
+      "text": "A first violation can be excused if it was an honest mistake and the employer pays within 30 days.",
+      "source": "nj",
+      "quote": "an inadvertent error made in good faith and that the employer had reasonable grounds for believing that the act or omission was not a violation, and the employer acknowledges that the employer violated the law and pays the amount owed within 30 days of notice of the violation."
+     }
+    ]
+   }
+  ],
+  "gap": "In Texas the state penalty stops growing at $1,000, so the more an employer withholds, the smaller the penalty is in proportion.",
+  "caution": "This sets a Texas state claim beside lawsuits in other states. A state claim is usually simpler for a worker than going to court. Texas workers may also have other claims in court that this page does not cover.",
+  "counterargument": {
+   "text": "Large penalties can punish honest payroll mistakes and encourage lawsuits over small errors."
+  },
+  "actions": [
+   {
+    "who": "Legislature",
+    "text": "Raise the $1,000 limit in Labor Code 61.053, or tie the penalty to the amount withheld. New Jersey’s exception for honest mistakes is one way to protect careful employers."
+   },
+   {
+    "who": "Legislature",
+    "text": "Give workers more than 180 days to file."
+   },
+   {
+    "who": "Texas Workforce Commission",
+    "text": "Publish each year how much it orders employers to pay and how much workers actually receive."
+   }
+  ],
+  "what_if": [
+   {
+    "question": "What could an employer owe for withholding $3,000 in pay?",
+    "shows": "Most the employer could owe",
+    "inputs": {
+     "cap": {
+      "label": "Largest Texas state penalty, in dollars",
+      "value": "1,000",
+      "source": "lab",
+      "quote": "An administrative penalty assessed under this section may not exceed the lesser of: (1) the amount of the wages in question or claimed; or (2) $1,000."
+     },
+     "extra": {
+      "label": "New Jersey’s largest added damages, as a percent of the wages",
+      "value": "200",
+      "source": "nj",
+      "quote": "plus an amount of liquidated damages equal to not more than 200 percent of the wages lost or of the wages due"
+     }
+    },
+    "assumptions": {
+     "wages": {
+      "label": "Wages withheld, in dollars",
+      "value": "3,000"
+     }
+    },
+    "formula": "wages + cap",
+    "says": "The unpaid wages plus the most that each state’s rule adds. Triple damages means three times the wages.",
+    "cases": [
+     {
+      "label": "Texas state claim, with the largest penalty"
+     },
+     {
+      "label": "Massachusetts or Arizona, if the worker wins in court",
+      "formula": "wages * 3"
+     },
+     {
+      "label": "New Jersey, at the maximum",
+      "formula": "wages + wages * extra / 100"
+     }
+    ],
+    "limits": "This compares legal limits for one example, not what workers usually receive. A court order or state decision is not the same as being paid. Legal fees, interest and federal claims are left out."
+   }
+  ],
+  "states_checked": [
+   "Arizona",
+   "Massachusetts",
+   "New Jersey"
+  ],
+  "sources": {
+   "lab": {
+    "title": "Texas Labor Code, Chapter 61 (Sections 61.051 and 61.053)",
+    "publisher": "Texas Legislature",
+    "date": "2026-12-19",
+    "url": "https://tcss.legis.texas.gov/resources/LA/htm/LA.61.htm"
+   },
+   "flsa": {
+    "title": "29 U.S.C. 216(b), Fair Labor Standards Act",
+    "publisher": "U.S. Code, via Cornell Law School",
+    "date": "2026-12-19",
+    "url": "https://www.law.cornell.edu/uscode/text/29/216"
+   },
+   "ma": {
+    "title": "General Laws, Chapter 149, Section 150",
+    "publisher": "Massachusetts Legislature",
+    "date": "2026-12-19",
+    "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXI/Chapter149/Section150"
+   },
+   "az": {
+    "title": "A.R.S. 23-355",
+    "publisher": "Arizona Legislature",
+    "date": "2026-12-19",
+    "url": "https://www.azleg.gov/ars/23/00355.htm"
+   },
+   "nj": {
+    "title": "P.L. 2019, Chapter 212",
+    "publisher": "New Jersey Legislature",
+    "date": "2026-12-19",
+    "url": "https://pub.njleg.gov/Bills/2018/PL19/212_.HTM"
+   }
+  },
+  "needs_review": [],
+  "approved": "2026-12-19"
+ }
+]
