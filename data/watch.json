@@ -1,5 +1,77 @@
 [
  {
+  "title": "How a Politically Connected Alaska Company Shaped a Law Boosting Telecom Subsidies by 65%",
+  "url": "https://www.propublica.org/article/alaska-telecom-gci-lawmakers-schools",
+  "date": "2026-12-21",
+  "source": "ProPublica",
+  "role": "news",
+  "region": "us",
+  "themes": [
+   "spending",
+   "corporate"
+  ],
+  "investigation": true,
+  "records": [
+   "https://www.fec.gov/data/receipts/?committee_id=C00944272&two_year_transaction_period=2026&cycle=2026&line_number=F3X-11AI&data_type=processed",
+   "https://docs.fcc.gov/public/attachments/DOC-425841A1.pdf"
+  ]
+ },
+ {
+  "title": "Trump Is Paying Farmers $8 Billion for a Diesel Spike His War Helped Cause",
+  "url": "https://reason.com/2026/12/21/an-8-billion-bailout-for-farmers/",
+  "date": "2026-12-21",
+  "source": "Reason",
+  "role": "news",
+  "region": "us",
+  "themes": [
+   "spending",
+   "corporate"
+  ],
+  "entry": "crop-insurance-company-returns",
+  "investigation": false
+ },
+ {
+  "title": "States look to fine Walmart, Amazon for low-wage workers on Medicaid",
+  "url": "https://ohiocapitaljournal.com/2026/12/21/repub/states-look-to-fine-walmart-amazon-for-low-wage-workers-on-medicaid/",
+  "date": "2026-12-21",
+  "source": "Ohio Capital Journal",
+  "role": "news",
+  "region": "states",
+  "themes": [
+   "spending",
+   "corporate"
+  ],
+  "investigation": false
+ },
+ {
+  "title": "Floating solar is on the rise on Ohio reservoirs",
+  "url": "https://ohiocapitaljournal.com/2026/12/21/floating-solar-is-on-the-rise-on-ohio-reservoirs/",
+  "date": "2026-12-21",
+  "source": "Ohio Capital Journal",
+  "role": "news",
+  "region": "states",
+  "themes": [
+   "environment",
+   "competition"
+  ],
+  "investigation": false
+ },
+ {
+  "title": "Bottoms reaffirms pledge to pause data centers as Georgia advocates press for action",
+  "url": "https://georgiarecorder.com/2026/12/21/bottoms-reaffirms-pledge-to-pause-data-centers-as-georgia-advocates-press-for-action/",
+  "date": "2026-12-21",
+  "source": "Georgia Recorder",
+  "role": "news",
+  "region": "states",
+  "themes": [
+   "spending",
+   "environment",
+   "corporate"
+  ],
+  "entry": "texas-data-center-sales-tax-exemption",
+  "investigation": false
+ },
+ {
   "title": "Texas Companies Report ‘Significant Reductions’ in Unpermitted Air Pollution",
   "url": "https://insideclimatenews.org/news/20122026/texas-unpermitted-air-pollution-decline/",
   "date": "2026-12-20",
