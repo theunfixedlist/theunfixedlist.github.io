@@ -1,5 +1,31 @@
 [
  {
+  "title": "The year data centers dominated Wisconsin headlines",
+  "url": "https://wisconsinwatch.org/2026/12/the-year-data-centers-dominated-wisconsin-headlines/",
+  "date": "2026-12-22",
+  "source": "Wisconsin Watch",
+  "role": "news",
+  "region": "states",
+  "themes": [
+   "tax",
+   "corporate"
+  ],
+  "entry": "texas-data-center-sales-tax-exemption",
+  "investigation": false
+ },
+ {
+  "title": "NV Energy seeks to overhaul how it recoups costs from customers — but it's mum on details",
+  "url": "https://thenevadaindependent.com/article/nv-energy-seeks-to-overhaul-how-it-recoups-costs-from-customers-but-its-mum-on-details",
+  "date": "2026-12-22",
+  "source": "Nevada Independent",
+  "role": "news",
+  "region": "states",
+  "themes": [
+   "spending"
+  ],
+  "investigation": false
+ },
+ {
   "title": "How a Politically Connected Alaska Company Shaped a Law Boosting Telecom Subsidies by 65%",
   "url": "https://www.propublica.org/article/alaska-telecom-gci-lawmakers-schools",
   "date": "2026-12-21",
@@ -17,6 +43,54 @@
   ]
  },
  {
+  "title": "Medicare: Updates to Physician Fee Schedule Have Done Little to Control Program Spending",
+  "url": "https://www.gao.gov/products/gao-27-109030",
+  "date": "2026-12-21",
+  "source": "GAO",
+  "role": "evidence",
+  "region": "us",
+  "themes": [
+   "spending",
+   "corporate"
+  ]
+ },
+ {
+  "title": "FTC Order Puts Private Equity Roll-up to Sleep by Requiring U.S. Anesthesia Partners to Unwind Acquisition Spree in Texas",
+  "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-order-puts-private-equity-roll-sleep-requiring-us-anesthesia-partners-unwind-acquisition-spree",
+  "date": "2026-12-21",
+  "source": "FTC",
+  "role": "evidence",
+  "region": "us",
+  "themes": [
+   "competition",
+   "corporate"
+  ]
+ },
+ {
+  "title": "The Mining Act of 1872 and the Bipartisan American Affordability and Jobs Act",
+  "url": "https://www.EveryCRSReport.com/reports/R49540.html",
+  "date": "2026-12-21",
+  "source": "CRS",
+  "role": "evidence",
+  "region": "us",
+  "themes": [
+   "environment",
+   "corporate"
+  ]
+ },
+ {
+  "title": "EPA Greenhouse Gas Regulations for Power Plants: Regulatory History, Current Standards, and Policy Considerations",
+  "url": "https://www.EveryCRSReport.com/reports/R49538.html",
+  "date": "2026-12-21",
+  "source": "CRS",
+  "role": "evidence",
+  "region": "us",
+  "themes": [
+   "environment",
+   "spending"
+  ]
+ },
+ {
   "title": "Trump Is Paying Farmers $8 Billion for a Diesel Spike His War Helped Cause",
   "url": "https://reason.com/2026/12/21/an-8-billion-bailout-for-farmers/",
   "date": "2026-12-21",
@@ -28,6 +102,20 @@
    "corporate"
   ],
   "entry": "crop-insurance-company-returns",
+  "investigation": false
+ },
+ {
+  "title": "Federal Judge Weighs Shutting Down Vantage, VoltaGrid Data Center Power Plants",
+  "url": "https://publichealthwatch.org/2026/12/21/federal-judge-weighs-shutting-down-vantage-voltagrid-data-center-power-plants/",
+  "date": "2026-12-21",
+  "source": "Public Health Watch",
+  "role": "news",
+  "region": "us",
+  "themes": [
+   "environment",
+   "corporate"
+  ],
+  "entry": "texas-power-plant-fund-batteries-secrecy",
   "investigation": false
  },
  {
@@ -57,6 +145,34 @@
   "investigation": false
  },
  {
+  "title": "Data Centers Are Coming to a Drought-Prone Texas County. How Much Water Will They Need?",
+  "url": "https://insideclimatenews.org/news/21122026/data-centers-are-coming-to-a-drought-prone-texas-county-how-much-water-will-they-need/",
+  "date": "2026-12-21",
+  "source": "Inside Climate News",
+  "role": "news",
+  "region": "us",
+  "themes": [
+   "environment",
+   "corporate"
+  ],
+  "entry": "texas-data-center-sales-tax-exemption",
+  "investigation": false,
+  "same_as": "https://feeds.texastribune.org/link/16799/17571647/texas-data-center-water-use-power-closed-loop-cooling-caldwell"
+ },
+ {
+  "title": "Texas Now Forecasts $209 Billion in State and Local Tax Revenue Losses to Data Centers and Cryptomining",
+  "url": "https://goodjobsfirst.org/texas-now-forecasts-209-billion-in-state-and-local-tax-revenue-losses-to-data-centers-and-cryptomining/",
+  "date": "2026-12-21",
+  "source": "Good Jobs First",
+  "role": "proposal",
+  "region": "us",
+  "themes": [
+   "tax",
+   "corporate"
+  ],
+  "entry": "texas-data-center-sales-tax-exemption"
+ },
+ {
   "title": "Bottoms reaffirms pledge to pause data centers as Georgia advocates press for action",
   "url": "https://georgiarecorder.com/2026/12/21/bottoms-reaffirms-pledge-to-pause-data-centers-as-georgia-advocates-press-for-action/",
   "date": "2026-12-21",
@@ -69,6 +185,18 @@
    "corporate"
   ],
   "entry": "texas-data-center-sales-tax-exemption",
+  "investigation": false
+ },
+ {
+  "title": "City of Austin sues Comptroller Don Huffines to stop rule change ending tax on streaming services",
+  "url": "https://feeds.texastribune.org/link/16799/17574561/texas-comptroller-don-huffines-austin-lawsuit-streaming-tax",
+  "date": "2026-12-21",
+  "source": "Texas Tribune",
+  "role": "news",
+  "region": "tx",
+  "themes": [
+   "tax"
+  ],
   "investigation": false
  },
  {
@@ -124,6 +252,18 @@
    "corporate"
   ],
   "entry": "federal-well-cleanup-bonds"
+ },
+ {
+  "title": "Reject Arctic Development to Protect Taxpayers",
+  "url": "https://www.taxpayer.net/energy-natural-resources/reject-arctic-development-to-protect-taxpayers/",
+  "date": "2026-12-18",
+  "source": "Taxpayers for Common Sense",
+  "role": "proposal",
+  "region": "us",
+  "themes": [
+   "environment",
+   "spending"
+  ]
  },
  {
   "title": "Lawmakers Calling on the Administration to Reject Arctic Development Protect Taxpayers",
@@ -240,6 +380,28 @@
   "investigation": false
  },
  {
+  "title": "Four data centers are coming to this drought-prone Texas county. How much water will they need?",
+  "url": "https://www.texastribune.org/2026/12/17/texas-data-center-water-use-power-closed-loop-cooling-caldwell/",
+  "date": "2026-12-17",
+  "source": "Texas Tribune Investigations",
+  "role": "news",
+  "region": "tx",
+  "themes": [
+   "environment",
+   "corporate"
+  ],
+  "entry": "texas-data-center-sales-tax-exemption",
+  "investigation": true,
+  "records": [
+   "https://www.drought.gov/states/texas/county/caldwell",
+   "https://www.census.gov/quickfacts/caldwellcountytexas",
+   "https://www.twdb.texas.gov/waterplanning/rwp/outreach/doc/caldwell.pdf",
+   "https://www.martindale.texas.gov/DocumentCenter/View/4031/Edged-US-Project-Ranger---Martindale-RFIs-111826",
+   "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00338I.htm"
+  ],
+  "same_as": "https://feeds.texastribune.org/link/16799/17571647/texas-data-center-water-use-power-closed-loop-cooling-caldwell"
+ },
+ {
   "title": "STAT+: Trump administration will restrict 340B eligibility for clinics serving people with STDs and tuberculosis",
   "url": "https://www.statnews.com/pharmalot/2026/12/17/trump-administration-will-restrict-340b-eligibility-for-clinics-serving-people-with-stds-and-tb/?utm_campaign=rss",
   "date": "2026-12-17",
@@ -302,6 +464,17 @@
   "themes": [
    "tax",
    "corporate"
+  ]
+ },
+ {
+  "title": "An Audit of Financial Processes and Performance Measures at the State Commission on Judicial Conduct",
+  "url": "https://sao.texas.gov/SAOReports/ReportNumber?id=27-022",
+  "date": "2026-12-17",
+  "source": "Texas State Auditor",
+  "role": "evidence",
+  "region": "tx",
+  "themes": [
+   "spending"
   ]
  },
  {
