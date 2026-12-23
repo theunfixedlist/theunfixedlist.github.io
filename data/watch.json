@@ -1,5 +1,57 @@
 [
  {
+  "title": "Ohio regulators OK two new data center tariffs",
+  "url": "https://ohiocapitaljournal.com/2026/12/23/ohio-regulators-ok-two-new-data-center-tariffs/",
+  "date": "2026-12-23",
+  "source": "Ohio Capital Journal",
+  "role": "news",
+  "region": "states",
+  "themes": [
+   "corporate",
+   "spending"
+  ],
+  "entry": "texas-data-center-sales-tax-exemption",
+  "investigation": false
+ },
+ {
+  "title": "How many data centers will actually be built in Texas? Grid officials are still trying to find out.",
+  "url": "https://feeds.texastribune.org/link/16799/17575462/how-many-data-centers-are-coming-to-texas",
+  "date": "2026-12-23",
+  "source": "Texas Tribune",
+  "role": "news",
+  "region": "tx",
+  "themes": [
+   "spending"
+  ],
+  "entry": "texas-data-center-sales-tax-exemption",
+  "investigation": false
+ },
+ {
+  "title": "STAT+: FTC forces anesthesia giant backed by Welsh Carson to scale back operations in Texas",
+  "url": "https://www.statnews.com/2026/12/22/ftc-settlement-us-anesthesia-partners-texas-hospitals/?utm_campaign=rss",
+  "date": "2026-12-22",
+  "source": "STAT",
+  "role": "news",
+  "region": "us",
+  "themes": [
+   "competition",
+   "health"
+  ],
+  "investigation": false
+ },
+ {
+  "title": "Child Care: Options to Address Potential Benefits and Risks from Growth of Investor-Backed Providers",
+  "url": "https://www.gao.gov/products/gao-27-108109",
+  "date": "2026-12-22",
+  "source": "GAO",
+  "role": "evidence",
+  "region": "us",
+  "themes": [
+   "corporate",
+   "spending"
+  ]
+ },
+ {
   "title": "The year data centers dominated Wisconsin headlines",
   "url": "https://wisconsinwatch.org/2026/12/the-year-data-centers-dominated-wisconsin-headlines/",
   "date": "2026-12-22",
@@ -24,6 +76,31 @@
    "spending"
   ],
   "investigation": false
+ },
+ {
+  "title": "Trump administration loosens chemical safety reviews",
+  "url": "https://thehill.com/policy/energy-environment/6298373-epa-loosens-chemical-safety-reviews/",
+  "date": "2026-12-22",
+  "source": "The Hill",
+  "role": "news",
+  "region": "us",
+  "themes": [
+   "environment",
+   "health"
+  ],
+  "investigation": false
+ },
+ {
+  "title": "The Biggest Corporate Giveaway in America",
+  "url": "https://goodjobsfirst.org/the-biggest-corporate-giveaway-in-america/",
+  "date": "2026-12-22",
+  "source": "Good Jobs First",
+  "role": "proposal",
+  "region": "us",
+  "themes": [
+   "corporate",
+   "spending"
+  ]
  },
  {
   "title": "How a Politically Connected Alaska Company Shaped a Law Boosting Telecom Subsidies by 65%",
@@ -198,6 +275,19 @@
    "tax"
   ],
   "investigation": false
+ },
+ {
+  "title": "KJZZ 91.5 Phoenix: Oil and gas lease sales on Arizona Strip could waste taxpayer money, watchdog says",
+  "url": "https://www.taxpayer.net/energy-natural-resources/kjzz-91-5-phoenix-oil-and-gas-lease-sales-on-arizona-strip-could-waste-taxpayer-money-watchdog-says/",
+  "date": "2026-12-20",
+  "source": "Taxpayers for Common Sense",
+  "role": "proposal",
+  "region": "us",
+  "themes": [
+   "environment",
+   "corporate"
+  ],
+  "entry": "federal-well-cleanup-bonds"
  },
  {
   "title": "Texas Companies Report ‘Significant Reductions’ in Unpermitted Air Pollution",
