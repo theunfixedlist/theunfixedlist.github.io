@@ -1,5 +1,116 @@
 [
  {
+  "title": "CT lawmakers say they must confront data center issues in 2027",
+  "url": "https://ctmirror.org/2026/12/24/data-center-legislation-ct-2027/",
+  "date": "2026-12-24",
+  "source": "CT Mirror",
+  "role": "news",
+  "region": "states",
+  "themes": [
+   "spending",
+   "environment"
+  ],
+  "entry": "texas-data-center-sales-tax-exemption",
+  "investigation": false
+ },
+ {
+  "title": "WATCH: Trump signs 5-year farm bill to expand ethanol in gasoline and delay SNAP changes",
+  "url": "https://www.pbs.org/newshour/politics/watch-live-trump-expected-to-sign-farm-bill-at-mar-a-lago",
+  "date": "2026-12-23",
+  "source": "PBS NewsHour",
+  "role": "news",
+  "region": "us",
+  "themes": [
+   "spending",
+   "corporate"
+  ],
+  "entry": "crop-insurance-company-returns",
+  "investigation": false,
+  "same_as": "https://stateline.org/2026/12/08/repub/latest-farm-bill-includes-more-e15-sales-conservation-efforts-but-cuts-save-our-bacon-act/"
+ },
+ {
+  "title": "Texas Conservatives Race To Greenlight Big Tech And Big Oil Before Democrats Take Over",
+  "url": "https://www.levernews.com/texas-conservatives-race-to-greenlight-big-tech-and-big-oil-before-democrats-take-over/",
+  "date": "2026-12-23",
+  "source": "The Lever",
+  "role": "news",
+  "region": "us",
+  "themes": [
+   "tax",
+   "corporate"
+  ],
+  "entry": "texas-data-center-sales-tax-exemption",
+  "investigation": false
+ },
+ {
+  "title": "Deferred Maintenance of Federal Land Management Agencies: FY2016-FY2025 Estimates and Issues",
+  "url": "https://www.EveryCRSReport.com/reports/R43997.html",
+  "date": "2026-12-23",
+  "source": "CRS",
+  "role": "evidence",
+  "region": "us",
+  "themes": [
+   "spending",
+   "environment"
+  ]
+ },
+ {
+  "title": "Federal regulators approve Wisconsin utility’s plan to bill Microsoft for data center grid upgrades",
+  "url": "https://wisconsinwatch.org/2026/12/federal-regulators-approve-wisconsin-utilitys-plan-to-bill-microsoft-for-data-center-grid-upgrades/",
+  "date": "2026-12-23",
+  "source": "Wisconsin Watch",
+  "role": "news",
+  "region": "states",
+  "themes": [
+   "spending",
+   "corporate"
+  ],
+  "entry": "texas-data-center-sales-tax-exemption",
+  "investigation": false
+ },
+ {
+  "title": "Kathy Hochul Is on the Verge of Gutting Her Data Center Moratorium",
+  "url": "https://theintercept.com/2026/12/23/kathy-hochul-data-center-moratorium-new-york/",
+  "date": "2026-12-23",
+  "source": "The Intercept",
+  "role": "news",
+  "region": "us",
+  "themes": [
+   "corporate",
+   "spending"
+  ],
+  "entry": "texas-data-center-sales-tax-exemption",
+  "investigation": false
+ },
+ {
+  "title": "Live updates: Trump courts farmers as he signs farm bill; US, China extend trade deal",
+  "url": "https://thehill.com/homenews/administration/6298710-live-updates-trump-farm-bill-dc-red-cross/",
+  "date": "2026-12-23",
+  "source": "The Hill",
+  "role": "news",
+  "region": "us",
+  "themes": [
+   "spending",
+   "corporate"
+  ],
+  "entry": "crop-insurance-company-returns",
+  "investigation": false,
+  "same_as": "https://stateline.org/2026/12/08/repub/latest-farm-bill-includes-more-e15-sales-conservation-efforts-but-cuts-save-our-bacon-act/"
+ },
+ {
+  "title": "Trump signs farm bill, along with order weakening food assistance provision",
+  "url": "https://stateline.org/2026/12/23/repub/trump-signs-farm-bill-along-with-order-weakening-food-assistance-provision/",
+  "date": "2026-12-23",
+  "source": "Stateline",
+  "role": "news",
+  "region": "us",
+  "themes": [
+   "spending"
+  ],
+  "investigation": false,
+  "same_as": "https://stateline.org/2026/12/08/repub/latest-farm-bill-includes-more-e15-sales-conservation-efforts-but-cuts-save-our-bacon-act/"
+ },
+ {
   "title": "Ohio regulators OK two new data center tariffs",
   "url": "https://ohiocapitaljournal.com/2026/12/23/ohio-regulators-ok-two-new-data-center-tariffs/",
   "date": "2026-12-23",
