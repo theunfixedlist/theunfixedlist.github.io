@@ -1,5 +1,30 @@
 [
  {
+  "title": "TCS Statement on the signing of H.R. 11270, the Farm, Food, and National Security Act of 2026",
+  "url": "https://www.taxpayer.net/agriculture/tcs-statement-on-the-signing-of-h-r-11270-the-farm-food-and-national-security-act-of-2026/",
+  "date": "2026-12-24",
+  "source": "Taxpayers for Common Sense",
+  "role": "proposal",
+  "region": "us",
+  "themes": [
+   "spending",
+   "corporate"
+  ],
+  "entry": "crop-insurance-company-returns"
+ },
+ {
+  "title": "DoD seeks to overhaul contractor profit policy",
+  "url": "https://federalnewsnetwork.com/acquisition-policy/2026/12/dod-seeks-to-overhaul-contractor-profit-policy/",
+  "date": "2026-12-24",
+  "source": "Federal News Network",
+  "role": "news",
+  "region": "us",
+  "themes": [
+   "spending"
+  ],
+  "investigation": false
+ },
+ {
   "title": "CT lawmakers say they must confront data center issues in 2027",
   "url": "https://ctmirror.org/2026/12/24/data-center-legislation-ct-2027/",
   "date": "2026-12-24",
