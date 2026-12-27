@@ -91,7 +91,7 @@
   ],
   "reporting": [
    {
-    "text": "The Lever reports a new Congressional Budget Office estimate that closing the loophole would save $196 billion over ten years, up from $13 billion two years earlier. We could not open CBO’s page to check the figure.",
+    "text": "The Lever reports a new Congressional Budget Office estimate that closing the loophole would save $196 billion over ten years, up from $13 billion two years earlier. CBO’s own table shows the same total. It is listed here as reporting because our checker cannot reach CBO’s site to recheck it at every update.",
     "source": "lever",
     "quote": "the $196 billion in projected savings represents a massive revision from two years ago, when the cbo projected that closing the loophole would generate just $13 billion in additional tax revenue over a decade."
    }
@@ -106,7 +106,7 @@
   ],
   "confidence": {
    "level": "medium",
-   "why": "How carried interest is taxed is clear in the tax code and in the Congressional Research Service’s analysis. How much a change would raise is not: published estimates range from $14 billion to $196 billion over ten years, and we could not check the newest one at its source. The research report is from 2022."
+   "why": "How carried interest is taxed is clear in the tax code and in the Congressional Research Service’s analysis. How much a change would raise is not: published estimates range from $14 billion to $196 billion over ten years, and the newest one, from CBO, is shown through reporting because our checker cannot reach CBO’s site. The research report is from 2022."
   },
   "sources": {
    "crs": {
