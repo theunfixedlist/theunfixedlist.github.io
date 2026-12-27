@@ -1,5 +1,145 @@
 [
  {
+  "id": "carried-interest-capital-gains",
+  "region": "us",
+  "title": "Private equity and hedge fund managers’ pay is taxed at a lower rate than wages",
+  "short": "Carried interest",
+  "summary": "Fund managers are usually paid a share of their funds’ profits, called carried interest. If the fund held the investment for more than three years, that pay is taxed as a capital gain, often at 20%, instead of at rates of up to 37% for wages. Congress has debated it since 2007 and has only lengthened the holding period, in 2017.",
+  "themes": [
+   "tax",
+   "corporate"
+  ],
+  "known_since": 2007,
+  "status": {
+   "label": "open",
+   "text": "The 2017 tax law lengthened the holding period to three years, and that rule is still in the tax code. Bills to tax carried interest as ordinary income have been introduced in several Congresses, and none has become law.",
+   "as_of": "2026-12-27",
+   "source": "usc1061",
+   "quote": "by substituting \"3 years\" for \"1 year\""
+  },
+  "mechanism": "Most private equity, venture capital and hedge funds are partnerships. Investors put in the money; the managers run the fund for a yearly fee plus a share of the profits. That share is treated as the managers’ part of the fund’s investment gains, not as pay for their work, so it gets the lower tax rate for long-term capital gains instead of the rates for wages. Other workers paid for performance, such as with bonuses or commissions, pay the ordinary rates.",
+  "claims": [
+   {
+    "text": "Fund managers commonly receive a yearly fee of 2% of the money invested plus 20% of the profits. The profit share is the carried interest.",
+    "source": "crs",
+    "quote": "general partners receive a management fee equal to 2% of the invested assets plus a 20% share in profits as carried interest."
+   },
+   {
+    "text": "Carried interest is generally taxed as a capital gain or qualified dividend, often at a rate of 20%.",
+    "source": "crs",
+    "quote": "the net result of these interactions is that carried interest is generally taxed as a capital gain or qualified dividend, often at a rate of 20%."
+   },
+   {
+    "text": "Only carried interest held less than three years is taxed as ordinary income, at up to 37%.",
+    "source": "crs",
+    "quote": "carried interest held less than three years is taxed as ordinary income at a maximum rate of 37%."
+   },
+   {
+    "text": "The 2017 tax law lengthened the holding period for the lower rate from one year to three.",
+    "source": "crs",
+    "quote": "the 2017 tax revision (p.l. 115-97, commonly known as the tax cuts and jobs act or tcja) lengthened-from one year to three years-the period for which an investment fund is required to hold assets for the carried interest to be taxed as a long-term capital gain at a rate of 20%."
+   },
+   {
+    "text": "Congressional researchers note that this taxes managers’ performance pay less than other pay, which distorts decisions about jobs, business structure and compensation.",
+    "source": "crs",
+    "quote": "under the current characterization of carried interest, general partners' performance fees are taxed less heavily than other forms of compensation, leading to distortions in employment, organizational form, and compensation decisions."
+   },
+   {
+    "text": "Congress’s interest in the question goes back to hearings in 2007.",
+    "source": "crs",
+    "quote": "this interest dates back to a series of hearings on the topic in 2007."
+   }
+  ],
+  "cost": {
+   "amount": "$14 billion",
+   "label": "over 2019 to 2028 from taxing carried interest as ordinary income, by an older CBO estimate. Newer estimates are far larger (see the reporting below).",
+   "source": "crs",
+   "quote": "according to the congressional budget office, a prior version of this option would have raised $14 billion in tax revenues over the 2019-2028 budget window."
+  },
+  "counterargument": {
+   "text": "The industry says higher taxes would discourage entrepreneurship and investment. Others say returns would fall for investors, including pension funds. Some economists argue that no treatment is clearly right, because the managers’ share mixes pay for work with a return on investment.",
+   "source": "crs",
+   "quote": "others assert that increasing the taxation of carried interest would result in a reduction in the rate of return to investors-including pension funds and other institutional investors. in addition, some have argued that the issue is more nuanced than it initially appears and that an economically optimal treatment is not possible."
+  },
+  "fixes": [
+   {
+    "text": "Tax carried interest as ordinary income, as the Carried Interest Fairness Act (S. 1598 and H.R. 1068) proposed in the 117th Congress.",
+    "source": "crs",
+    "quote": "in the 117th congress, the carried interest fairness act (s. 1598 and h.r. 1068) has proposed this change."
+   },
+   {
+    "text": "The current version is the Carried Interest Fairness Act of 2025, introduced in the House in February 2025 with a matching Senate bill. It has not passed, and bills that don’t pass die when a Congress ends, so it would have to be introduced again in the new one.",
+    "source": "yale",
+    "quote": "in february 2025, reps. beyer and gluesenkamp perez introduced the carried interest fairness act of 2025, with sen. baldwin introducing an identical companion bill in the senate."
+   },
+   {
+    "text": "Lengthen the holding period to five years and widen what counts as carried interest, as a draft of the Inflation Reduction Act of 2022 would have. That provision was dropped before the law passed.",
+    "source": "crs",
+    "quote": "inflation reduction act of 2022 would increase the holding period for carried interest to qualify for long-term capital gains tax treatment to five years"
+   }
+  ],
+  "who_can_fix": [
+   "Congress: House Ways and Means and Senate Finance committees",
+   "Joint Committee on Taxation, for revenue estimates"
+  ],
+  "law": [
+   {
+    "cite": "26 U.S.C. 1061",
+    "url": "https://www.law.cornell.edu/uscode/text/26/1061",
+    "what": "the three-year holding period for carried interest"
+   }
+  ],
+  "reporting": [
+   {
+    "text": "The Lever reports a new Congressional Budget Office estimate that closing the loophole would save $196 billion over ten years, up from $13 billion two years earlier. We could not open CBO’s page to check the figure.",
+    "source": "lever",
+    "quote": "the $196 billion in projected savings represents a massive revision from two years ago, when the cbo projected that closing the loophole would generate just $13 billion in additional tax revenue over a decade."
+   }
+  ],
+  "proposals": [
+   {
+    "view": "supports",
+    "text": "Yale’s Budget Lab argues that older estimating methods undercount the revenue, and that a broad change could raise $100 billion over ten years, and more after that.",
+    "source": "yale",
+    "quote": "a broad carried interest proposal could raise $100 billion over ten years, with substantially more revenue raised after that."
+   }
+  ],
+  "confidence": {
+   "level": "medium",
+   "why": "How carried interest is taxed is clear in the tax code and in the Congressional Research Service’s analysis. How much a change would raise is not: published estimates range from $14 billion to $196 billion over ten years, and we could not check the newest one at its source. The research report is from 2022."
+  },
+  "sources": {
+   "crs": {
+    "title": "Taxation of Carried Interest (R46447)",
+    "publisher": "Congressional Research Service, via EveryCRSReport",
+    "date": "2022-08-04",
+    "url": "https://www.everycrsreport.com/reports/R46447.html"
+   },
+   "usc1061": {
+    "title": "26 U.S.C. 1061, Partnership interests held in connection with performance of services",
+    "publisher": "U.S. Code, via Legal Information Institute",
+    "date": "2026-12-27",
+    "url": "https://www.law.cornell.edu/uscode/text/26/1061"
+   },
+   "lever": {
+    "title": "Wall Street’s Special Tax Break Is Bigger Than We Thought",
+    "publisher": "The Lever",
+    "kind": "journalism",
+    "date": "2026-12-17",
+    "url": "https://www.levernews.com/wall-streets-special-tax-break-is-bigger-than-we-thought/"
+   },
+   "yale": {
+    "title": "Refining Revenue Estimates: Taxing Carried Interest",
+    "publisher": "The Budget Lab at Yale",
+    "kind": "think-tank",
+    "date": "2026-05-05",
+    "url": "https://budgetlab.yale.edu/research/refining-revenue-estimates-taxing-carried-interest"
+   }
+  },
+  "needs_review": [],
+  "approved": "2026-12-27"
+ },
+ {
   "id": "texas-power-plant-fund-batteries-secrecy",
   "region": "tx",
   "title": "Texas’s power plant fund shuts out batteries and keeps company applications secret",
@@ -1332,8 +1472,8 @@
   "known_since": 2015,
   "status": {
    "label": "partly-fixed",
-   "text": "Medicare began applying an efficiency adjustment in 2026, but two of GAO’s 2015 recommendations are still not fully implemented.",
-   "as_of": "2026-12-19",
+   "text": "Medicare began applying an efficiency adjustment in 2026, but two of GAO’s 2015 recommendations are still not fully implemented. A second GAO report in December 2026 found that the yearly updates have done little to control spending.",
+   "as_of": "2026-12-27",
    "source": "gao27",
    "quote": "However, CMS has not fully implemented two of the recommendations in GAO’s 2015 report."
   },
@@ -1358,6 +1498,16 @@
     "text": "Medicare agreed with GAO’s earlier recommendations for independent input and better documentation.",
     "source": "gao27",
     "quote": "Second, GAO recommended that CMS better document the process and methods the agency uses to set relative values for specific services to ensure consistent reviews and establish accurate relative values. CMS agreed with these recommendations."
+   },
+   {
+    "text": "A second GAO report found that the yearly rule meant to keep updates from raising spending does not control total spending. From 2013 through 2024, spending per beneficiary grew substantially faster than a measure of physicians’ costs.",
+    "source": "gao27fee",
+    "quote": "From 2013 through 2024, traditional Medicare PFS spending per beneficiary grew substantially faster than the Medicare Economic Index (a measure of changes in physicians' costs), and the conversion factor."
+   },
+   {
+    "text": "In six of those 12 years, that rule would have required across-the-board rate cuts, and Congress changed the law to stop them.",
+    "source": "gao27fee",
+    "quote": "In six of the 12 years from 2013 to 2024, the budget neutrality calculations would have necessitated reductions to the conversion factor. Those reductions were averted by statutory changes."
    }
   ],
   "cost": {
@@ -1409,6 +1559,12 @@
     "kind": "think-tank",
     "date": "2026-09-15",
     "url": "https://www.niskanencenter.org/public-comment-physician-fee-schedule-proposed-revisions/"
+   },
+   "gao27fee": {
+    "title": "Medicare: Updates to Physician Fee Schedule Have Done Little to Control Program Spending (GAO-27-109030)",
+    "publisher": "GAO",
+    "date": "2026-12-21",
+    "url": "https://www.gao.gov/products/gao-27-109030"
    }
   },
   "needs_review": [],
