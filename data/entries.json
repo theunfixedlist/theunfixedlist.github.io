@@ -1964,8 +1964,8 @@
   "known_since": 2017,
   "status": {
    "label": "open",
-   "text": "GAO asked Congress to repeal the provision in 2017. GAO still listed the matter as open in February 2026. The farm bill Congress passed in December 2026 does not repeal it, and adds $182 million a year in payments for insurers and agents. When we last checked, that bill was waiting for the president’s signature.",
-   "as_of": "2026-12-19",
+   "text": "GAO asked Congress to repeal the provision in 2017. GAO still listed the matter as open in February 2026. The farm bill Congress passed in December 2026 does not repeal it, and adds $182 million a year in payments for insurers and agents. The president signed it into law later that month.",
+   "as_of": "2026-12-27",
    "source": "gao17",
    "quote": "As of February 2026, Congress has not taken action to implement this matter."
   },
