@@ -1,5 +1,84 @@
 [
  {
+  "title": "Texas data centers are set to receive billions in tax breaks. Some lawmakers want to change that.",
+  "url": "https://www.kut.org/politics/2026-12-29/texas-data-centers-tax-exemptions-austin-tax-tx-lege",
+  "date": "2026-12-29",
+  "source": "KUT",
+  "role": "news",
+  "region": "tx",
+  "themes": [
+   "tax",
+   "corporate"
+  ],
+  "entry": "texas-data-center-sales-tax-exemption",
+  "investigation": false,
+  "same_as": "https://feeds.texastribune.org/link/16799/17572976/texas-data-centers-sales-tax-exemption-estimate-2027-2028"
+ },
+ {
+  "title": "Health Insurance Execs’ Pay Disclosures Kept Secret",
+  "url": "https://www.civilbeat.org/2026/12/health-insurance-execs-pay-disclosures-kept-secret/",
+  "date": "2026-12-28",
+  "source": "Honolulu Civil Beat",
+  "role": "news",
+  "region": "states",
+  "themes": [
+   "tax",
+   "health"
+  ],
+  "entry": "nonprofit-contractor-pay-and-leases",
+  "investigation": false
+ },
+ {
+  "title": "Ethylene Oxide Emissions Standards for Commercial Sterilization Facilities",
+  "url": "https://www.EveryCRSReport.com/reports/IN12770.html",
+  "date": "2026-12-28",
+  "source": "CRS",
+  "role": "evidence",
+  "region": "us",
+  "themes": [
+   "environment",
+   "health",
+   "corporate"
+  ]
+ },
+ {
+  "title": "Environmental Review of HUD-Assisted Projects: Recent Actions",
+  "url": "https://www.EveryCRSReport.com/reports/IN12769.html",
+  "date": "2026-12-28",
+  "source": "CRS",
+  "role": "evidence",
+  "region": "us",
+  "themes": [
+   "environment",
+   "spending"
+  ]
+ },
+ {
+  "title": "Two bills headed for Gov. DeWine could make it harder to sue polluters in Ohio",
+  "url": "https://ohiocapitaljournal.com/2026/12/28/two-bills-headed-for-gov-dewine-could-make-it-harder-to-sue-polluters-in-ohio/",
+  "date": "2026-12-28",
+  "source": "Ohio Capital Journal",
+  "role": "news",
+  "region": "states",
+  "themes": [
+   "environment"
+  ],
+  "investigation": false
+ },
+ {
+  "title": "Life Near America’s Deadliest Coal Plant",
+  "url": "https://insideclimatenews.org/news/28122026/life-near-americas-deadliest-coal-plant/",
+  "date": "2026-12-28",
+  "source": "Inside Climate News",
+  "role": "news",
+  "region": "us",
+  "themes": [
+   "environment",
+   "health"
+  ],
+  "investigation": false
+ },
+ {
   "title": "US wildlife officials were left in the dark when Trump upended an endangered species law",
   "url": "https://federalnewsnetwork.com/management/2026/12/us-wildlife-officials-were-left-in-the-dark-when-trump-upended-an-endangered-species-law/",
   "date": "2026-12-28",
@@ -13,6 +92,20 @@
   "entry": "federal-well-cleanup-bonds",
   "investigation": false,
   "same_as": "https://www.pbs.org/newshour/nation/u-s-wildlife-officials-were-left-in-the-dark-when-trump-upended-the-endangered-species-act"
+ },
+ {
+  "title": "New law aims to protect Californians from an AI doom loop. Here’s how",
+  "url": "https://calmatters.org/economy/technology/2026/12/new-law-aims-to-protect-californians-from-data-center-costs/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
+  "date": "2026-12-28",
+  "source": "CalMatters",
+  "role": "news",
+  "region": "states",
+  "themes": [
+   "spending",
+   "corporate"
+  ],
+  "entry": "texas-data-center-sales-tax-exemption",
+  "investigation": false
  },
  {
   "title": "Licensing Laws Protect Doctors From Competition. Patients Pay the Price.",
