@@ -1,5 +1,65 @@
 [
  {
+  "title": "Booming data centers, ICE detention, a Dem trifecta, and Pa.’s other biggest stories in 2026",
+  "url": "https://www.spotlightpa.org/news/2026/12/pennsylvania-2026-year-in-review-data-centers-immigration-measles-capitol/",
+  "date": "2026-12-30",
+  "source": "Spotlight PA",
+  "role": "news",
+  "region": "states",
+  "themes": [
+   "tax",
+   "corporate",
+   "environment"
+  ],
+  "entry": "texas-data-center-sales-tax-exemption",
+  "investigation": false
+ },
+ {
+  "title": "A Private School Network Created Its Own Accreditor. It’s Now Unlocked Millions in Taxpayer Dollars.",
+  "url": "https://www.propublica.org/article/private-schools-accreditation-conflicts-acton-academies",
+  "date": "2026-12-30",
+  "source": "ProPublica",
+  "role": "news",
+  "region": "us",
+  "themes": [
+   "spending",
+   "corporate"
+  ],
+  "entry": "nonprofit-contractor-pay-and-leases",
+  "investigation": true,
+  "records": [
+   "https://www.documentcloud.org/documents/29045732-990-n-filings-for-ialds/",
+   "https://comptroller.texas.gov/transparency/open-data/tableau/tefa.php"
+  ]
+ },
+ {
+  "title": "The Environmental Consequences of Desalination in Corpus Christi",
+  "url": "https://insideclimatenews.org/news/30122026/the-environmental-consequences-of-desalination-in-corpus-christi/",
+  "date": "2026-12-30",
+  "source": "Inside Climate News",
+  "role": "news",
+  "region": "us",
+  "themes": [
+   "environment"
+  ],
+  "entry": "federal-well-cleanup-bonds",
+  "investigation": false
+ },
+ {
+  "title": "How BAAJA Weakens State and Tribal Water Protection Powers",
+  "url": "https://insideclimatenews.org/news/30122026/bipartisan-american-affordability-weakens-water-protection/",
+  "date": "2026-12-30",
+  "source": "Inside Climate News",
+  "role": "news",
+  "region": "us",
+  "themes": [
+   "environment",
+   "spending"
+  ],
+  "entry": "federal-well-cleanup-bonds",
+  "investigation": false
+ },
+ {
   "title": "Texas data centers are set to receive billions in tax breaks. Some lawmakers want to change that.",
   "url": "https://www.kut.org/politics/2026-12-29/texas-data-centers-tax-exemptions-austin-tax-tx-lege",
   "date": "2026-12-29",
@@ -13,6 +73,67 @@
   "entry": "texas-data-center-sales-tax-exemption",
   "investigation": false,
   "same_as": "https://feeds.texastribune.org/link/16799/17572976/texas-data-centers-sales-tax-exemption-estimate-2027-2028"
+ },
+ {
+  "title": "A Last-Minute Farm Bill Deal Protects SNAP’s $10 Billion Error Problem",
+  "url": "https://www.heritage.org/welfare/commentary/last-minute-farm-bill-deal-protects-snaps-10-billion-error-problem",
+  "date": "2026-12-29",
+  "source": "Heritage Foundation",
+  "role": "proposal",
+  "region": "us",
+  "themes": [
+   "spending"
+  ]
+ },
+ {
+  "title": "EPA Loosens California’s Grip on the Aftermarket Auto Parts Industry",
+  "url": "https://www.heritage.org/government-regulation/commentary/epa-loosens-californias-grip-the-aftermarket-auto-parts-industry",
+  "date": "2026-12-29",
+  "source": "Heritage Foundation",
+  "role": "proposal",
+  "region": "us",
+  "themes": [
+   "competition"
+  ]
+ },
+ {
+  "title": "Railway Noise: Actions Would Help DOT More Effectively Address Community Impacts",
+  "url": "https://www.gao.gov/products/gao-27-108875",
+  "date": "2026-12-29",
+  "source": "GAO",
+  "role": "evidence",
+  "region": "us",
+  "themes": [
+   "health",
+   "spending"
+  ]
+ },
+ {
+  "title": "Power auction spells higher bills for Ohio utility customers",
+  "url": "https://ohiocapitaljournal.com/2026/12/29/power-auction-spells-higher-bills-for-ohio-utility-customers/",
+  "date": "2026-12-29",
+  "source": "Ohio Capital Journal",
+  "role": "news",
+  "region": "states",
+  "themes": [
+   "spending"
+  ],
+  "entry": "texas-power-plant-fund-batteries-secrecy",
+  "investigation": false
+ },
+ {
+  "title": "Data centers, deer, energy: 5 Michigan environment stories to watch in 2027",
+  "url": "https://bridgemi.com/outdoors-life/data-centers-deer-energy-5-michigan-environment-stories-to-watch-in-2027/",
+  "date": "2026-12-29",
+  "source": "Bridge Michigan",
+  "role": "news",
+  "region": "states",
+  "themes": [
+   "environment",
+   "corporate"
+  ],
+  "entry": "texas-data-center-sales-tax-exemption",
+  "investigation": false
  },
  {
   "title": "Health Insurance Execs’ Pay Disclosures Kept Secret",
