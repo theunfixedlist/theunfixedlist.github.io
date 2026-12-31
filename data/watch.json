@@ -1,5 +1,48 @@
 [
  {
+  "title": "GOP senator proposes package of strict data center regulations ahead of General Assembly session",
+  "url": "https://virginiamercury.com/2026/12/31/gop-senator-proposes-package-of-strict-data-center-regulations-ahead-of-general-assembly-session/",
+  "date": "2026-12-31",
+  "source": "Virginia Mercury",
+  "role": "news",
+  "region": "states",
+  "themes": [
+   "environment",
+   "corporate"
+  ],
+  "entry": "texas-data-center-sales-tax-exemption",
+  "investigation": false
+ },
+ {
+  "title": "How Big Is Texas’ Data-Center Plan? We’ll Show You",
+  "url": "https://www.wsj.com/tech/how-big-is-texas-data-center-plan-well-show-you-f5163565?mod=pls_whats_news_us_business_f",
+  "date": "2026-12-30",
+  "source": "Wall Street Journal",
+  "role": "news",
+  "region": "us",
+  "themes": [
+   "spending",
+   "environment",
+   "corporate"
+  ],
+  "entry": "texas-data-center-sales-tax-exemption",
+  "investigation": false
+ },
+ {
+  "title": "NRG Energy Plans $3.2 Billion Gas Plant for Hyperscaler Data Center",
+  "url": "https://www.wsj.com/business/energy-oil/nrg-energy-plans-3-2-billion-gas-plant-for-hyperscaler-data-center-1b0070d2?mod=pls_whats_news_us_business_f",
+  "date": "2026-12-30",
+  "source": "Wall Street Journal",
+  "role": "news",
+  "region": "us",
+  "themes": [
+   "corporate",
+   "spending"
+  ],
+  "entry": "texas-power-plant-fund-batteries-secrecy",
+  "investigation": false
+ },
+ {
   "title": "Booming data centers, ICE detention, a Dem trifecta, and Pa.’s other biggest stories in 2026",
   "url": "https://www.spotlightpa.org/news/2026/12/pennsylvania-2026-year-in-review-data-centers-immigration-measles-capitol/",
   "date": "2026-12-30",
@@ -33,6 +76,33 @@
   ]
  },
  {
+  "title": "Vermont lawmakers will try again to pass data center regulations",
+  "url": "https://vtdigger.org/2026/12/30/vermont-lawmakers-will-try-again-to-pass-data-center-regulations/",
+  "date": "2026-12-30",
+  "source": "VTDigger",
+  "role": "news",
+  "region": "states",
+  "themes": [
+   "spending",
+   "corporate"
+  ],
+  "entry": "texas-data-center-sales-tax-exemption",
+  "investigation": false
+ },
+ {
+  "title": "Phil Scott opts Vermont into Trump’s school choice tax credit",
+  "url": "https://vtdigger.org/2026/12/30/phil-scott-opts-vermont-into-trumps-school-choice-tax-credit/",
+  "date": "2026-12-30",
+  "source": "VTDigger",
+  "role": "news",
+  "region": "states",
+  "themes": [
+   "tax"
+  ],
+  "investigation": false,
+  "same_as": "https://www.spotlightpa.org/news/2026/12/education-shapiro-trump-school-scholarships-tax-credits-hed/"
+ },
+ {
   "title": "The Environmental Consequences of Desalination in Corpus Christi",
   "url": "https://insideclimatenews.org/news/30122026/the-environmental-consequences-of-desalination-in-corpus-christi/",
   "date": "2026-12-30",
@@ -57,6 +127,18 @@
    "spending"
   ],
   "entry": "federal-well-cleanup-bonds",
+  "investigation": false
+ },
+ {
+  "title": "GAO finds gaps in how agencies identify fraud risks in state-administered programs",
+  "url": "https://federalnewsnetwork.com/agency-oversight/2026/12/gao-finds-gaps-in-how-agencies-identify-fraud-risks-in-state-administered-programs/",
+  "date": "2026-12-30",
+  "source": "Federal News Network",
+  "role": "news",
+  "region": "us",
+  "themes": [
+   "spending"
+  ],
   "investigation": false
  },
  {
@@ -172,6 +254,18 @@
   "themes": [
    "environment",
    "spending"
+  ]
+ },
+ {
+  "title": "An Audit of the Broadband Development Office at the Office of the Comptroller of Public Accounts",
+  "url": "https://sao.texas.gov/SAOReports/ReportNumber?id=27-026",
+  "date": "2026-12-28",
+  "source": "Texas State Auditor",
+  "role": "evidence",
+  "region": "tx",
+  "themes": [
+   "spending",
+   "corporate"
   ]
  },
  {
