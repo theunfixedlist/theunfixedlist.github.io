@@ -1,5 +1,20 @@
 [
  {
+  "title": "House Democrats Map Out Bipartisan Climate Agenda for 2027",
+  "url": "https://insideclimatenews.org/news/01012027/house-democrats-2027-bipartisan-climate-agenda/",
+  "date": "2027-01-01",
+  "source": "Inside Climate News",
+  "role": "news",
+  "region": "us",
+  "themes": [
+   "environment"
+  ],
+  "investigation": true,
+  "records": [
+   "https://min.house.gov/media/press-releases/representatives-min-and-olszewski-introduce-community-disaster-protection-act"
+  ]
+ },
+ {
   "title": "GOP senator proposes package of strict data center regulations ahead of General Assembly session",
   "url": "https://virginiamercury.com/2026/12/31/gop-senator-proposes-package-of-strict-data-center-regulations-ahead-of-general-assembly-session/",
   "date": "2026-12-31",
@@ -12,6 +27,28 @@
   ],
   "entry": "texas-data-center-sales-tax-exemption",
   "investigation": false
+ },
+ {
+  "title": "Is Virginia Required to Participate in Federal School-Choice Tax Credit Program?",
+  "url": "https://reason.com/volokh/2026/12/31/is-virginia-required-to-participate-in-federal-school-choice-tax-credit-program/",
+  "date": "2026-12-31",
+  "source": "Reason",
+  "role": "news",
+  "region": "us",
+  "themes": [
+   "tax"
+  ]
+ },
+ {
+  "title": "Despite Trump's Tariffs, America's Trade Deficit Hit a Record High",
+  "url": "https://reason.com/2026/12/31/despite-trumps-tariffs-americas-trade-deficit-hit-a-record-high/",
+  "date": "2026-12-31",
+  "source": "Reason",
+  "role": "news",
+  "region": "us",
+  "themes": [
+   "spending"
+  ]
  },
  {
   "title": "How Big Is Texas’ Data-Center Plan? We’ll Show You",
